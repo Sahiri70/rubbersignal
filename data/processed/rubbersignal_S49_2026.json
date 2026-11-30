@@ -1,0 +1,3853 @@
+{
+  "meta": {
+    "date_collecte": "2026-11-30",
+    "semaine": 49,
+    "annee": 2026,
+    "source": "rubbersignal.com",
+    "version": "4.3"
+  },
+  "prix": {
+    "synthese": {
+      "prix_actuel": null,
+      "periode": "2026-11",
+      "date_source": "2026-11-30",
+      "statut_fraicheur": "frais",
+      "age_jours": 0,
+      "prix_hebdo": {
+        "valeur": null,
+        "unite": "USD/kg",
+        "source": "MRB SMR20 FOB Jan 2027 (via rtas.sg)",
+        "date_source": "2026-11-30",
+        "methode": "Cotation quotidienne lue le jour de collecte (priorite LGM > MRB via rtas.sg > SGX > IndexMundi) ; perimee au-dela de 14 jours",
+        "indice": "MRB_SMR20",
+        "statut": "frais",
+        "age_jours": 0,
+        "periode": "2026-11-30",
+        "publiable": false,
+        "licence": "sous licence",
+        "nature": "O",
+        "version_methode": "Prix hebdo v1",
+        "date_effet_methode": "2026-11-03"
+      },
+      "taux_usd_chf": {
+        "valeur": 0.8402,
+        "unite": "CHF/USD",
+        "source": "Frankfurter (taux de reference BCE)",
+        "date_source": "2026-11-30",
+        "methode": "EUR/CHF BCE / EUR/USD BCE du jour de collecte"
+      },
+      "source": "MRB SMR20 FOB Jan 2027 (via rtas.sg)",
+      "indice": "MRB_SMR20",
+      "variation_pct": null,
+      "tendance": "non publiée (licence)",
+      "moyenne_3m": null,
+      "moyenne_6m": null,
+      "min_12m": null,
+      "max_12m": null,
+      "semaines_historique": 1,
+      "note_historique": "Variation = vs semaine precedente ; moyennes/min/max sur historique reel (NA tant que l'historique est trop court)",
+      "prix_chf": null
+    },
+    "reference_mensuelle": {
+      "fmi_prubbusdm": {
+        "valeur": 2.7574,
+        "unite": "USD/kg",
+        "source": "FMI, Global price of Rubber (FRED, serie PRUBBUSDM)",
+        "date_source": "2026-09-01",
+        "methode": "Moyenne mensuelle FMI ; conversion USD/kg = cents/lb x 2.20462 / 100",
+        "periode": "2026-09",
+        "valeur_orig": 125.075,
+        "unite_orig": "US cents/lb",
+        "url": "https://fred.stlouisfed.org/series/PRUBBUSDM",
+        "statut": "perime",
+        "age_jours_fin_periode": 61,
+        "serie": "FMI_PRUBBUSDM",
+        "publiable": true,
+        "licence": "donnees publiques",
+        "nature": "T",
+        "version_methode": "Références mensuelles v1",
+        "date_effet_methode": "2026-11-03"
+      },
+      "bm_tsr20": {
+        "valeur": 2.55,
+        "unite": "USD/kg",
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "date_source": "2026-10-01",
+        "methode": "Moyenne mensuelle Banque mondiale (SGX TSR20) ; fichier CMO-Historical-Data-Monthly.xlsx - Updated on November 03, 2026",
+        "periode": "2026-10",
+        "valeur_orig": null,
+        "unite_orig": null,
+        "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+        "statut": "derniere_valeur_disponible",
+        "age_jours_fin_periode": 30,
+        "serie": "BM_TSR20",
+        "publiable": true,
+        "licence": "CC BY 4.0",
+        "nature": "T",
+        "version_methode": "Références mensuelles v1",
+        "date_effet_methode": "2026-11-03"
+      },
+      "note": "Dernieres moyennes mensuelles publiees (sources libres). Fraicheur mesuree depuis la fin du mois (seuil 45 jours)."
+    },
+    "bord_champ_ci": {
+      "prix_fcfa": 578,
+      "prix_usd": 0.9599,
+      "mois": "2026-11",
+      "type_prix": "carreau usine",
+      "statut": "ok",
+      "age_mois": 0,
+      "mois_courant": "2026-11",
+      "mois_courant_manquant": false,
+      "alerte": null,
+      "origine": "saisie",
+      "source": "KOACI, article du 02/11/2026 (confirme par Business & Actuality du 01/11/2026)",
+      "source_url": "https://www.koaci.com/article/2026/11/02/cote-divoire/economie/cote-divoire-caoutchouc-le-prix-dachat-fixe-a-578-fcfakg-au-mois-de-novembre_202206.html",
+      "date_publication": "2026-11-02",
+      "fichier_saisie": "data/reference/prix_apromac.csv",
+      "historique": [
+        {
+          "mois": "2025-10",
+          "prix_fcfa": 349,
+          "type": "bord champ (avant reforme du 01/05/2026)",
+          "source": "gouv.ci, communique APROMAC (novembre 2025 = octobre - 2 FCFA)",
+          "url": "https://www.gouv.ci/uploads/publications/176216524282.pdf",
+          "date_publication": "2025-11-02",
+          "origine": "saisie"
+        },
+        {
+          "mois": "2025-11",
+          "prix_fcfa": 347,
+          "type": "bord champ (avant reforme du 01/05/2026)",
+          "source": "gouv.ci, communique APROMAC du 02/11/2025",
+          "url": "https://www.gouv.ci/uploads/publications/176216524282.pdf",
+          "date_publication": "2025-11-02",
+          "origine": "saisie"
+        },
+        {
+          "mois": "2026-01",
+          "prix_fcfa": 352,
+          "type": "bord champ (avant reforme du 01/05/2026)",
+          "source": "gouv.ci, communique APROMAC (fevrier 2026 = janvier + 16 FCFA)",
+          "url": "https://www.gouv.ci/uploads/publications/177010801737.pdf",
+          "date_publication": "2026-02-03",
+          "origine": "saisie"
+        },
+        {
+          "mois": "2026-02",
+          "prix_fcfa": 368,
+          "type": "bord champ (avant reforme du 01/05/2026)",
+          "source": "gouv.ci, communique APROMAC (a verifier : une source cite 336)",
+          "url": "https://www.gouv.ci/uploads/publications/177010801737.pdf",
+          "date_publication": "2026-02-03",
+          "origine": "saisie"
+        },
+        {
+          "mois": "2026-04",
+          "prix_fcfa": 401,
+          "type": "a confirmer",
+          "source": "erooamba.com (blog, source faible, non officielle)",
+          "url": "https://erooamba.com/posts/prix-hevea-caoutchouc-cote-ivoire-2026",
+          "date_publication": "",
+          "origine": "saisie"
+        },
+        {
+          "mois": "2026-05",
+          "prix_fcfa": 439,
+          "type": "carreau usine",
+          "source": "erooamba.com (blog, source faible, non officielle) - a confirmer APROMAC",
+          "url": "https://erooamba.com/posts/prix-hevea-caoutchouc-cote-ivoire-2026",
+          "date_publication": "",
+          "origine": "saisie"
+        },
+        {
+          "mois": "2026-06",
+          "prix_fcfa": 474,
+          "type": "carreau usine",
+          "source": "FratMat, \"Caoutchouc/ Prix Apromac juin 2026: 474 F CFA/ Kg\"",
+          "url": "https://www.fratmat.info/article/2642261/flash-info/caoutchouc-prix-apromac-juin-2026-474-f-cfa-kg",
+          "date_publication": "2026-06-01",
+          "origine": "saisie"
+        },
+        {
+          "mois": "2026-07",
+          "prix_fcfa": 493,
+          "type": "carreau usine",
+          "source": "AIP",
+          "url": "https://www.aip.ci/?p=386489",
+          "date_publication": "2026-07-03",
+          "origine": "saisie"
+        },
+        {
+          "mois": "2026-09",
+          "prix_fcfa": 484,
+          "type": "carreau usine",
+          "source": "Business & Actuality TV, article du 02/09/2026 (confirme par 7info.ci)",
+          "url": "https://businessactuality.com/cote-divoire-prix-du-caoutchouc-484-fcfa-kg-en-septembre-2026/",
+          "date_publication": "2026-09-02",
+          "origine": "saisie"
+        },
+        {
+          "mois": "2026-10",
+          "prix_fcfa": 526,
+          "type": "carreau usine",
+          "source": "KOACI, article du 02/11/2026 (SOURCE UNIQUE : exception acceptee par l evaluateur le 29/11/2026 ; regle desormais : 2 sources)",
+          "url": "https://www.koaci.com/article/2026/11/02/cote-divoire/economie/cote-divoire-caoutchouc-le-prix-dachat-fixe-a-578-fcfakg-au-mois-de-novembre_202206.html",
+          "date_publication": "2026-11-02",
+          "origine": "saisie"
+        },
+        {
+          "mois": "2026-11",
+          "prix_fcfa": 578,
+          "type": "carreau usine",
+          "source": "KOACI, article du 02/11/2026 (confirme par Business & Actuality du 01/11/2026)",
+          "url": "https://www.koaci.com/article/2026/11/02/cote-divoire/economie/cote-divoire-caoutchouc-le-prix-dachat-fixe-a-578-fcfakg-au-mois-de-novembre_202206.html",
+          "date_publication": "2026-11-02",
+          "origine": "saisie"
+        }
+      ],
+      "fcfa_par_usd": 602.13,
+      "taux_eur_usd": 1.0894,
+      "taux_date": "2026-11-30",
+      "spread_export_usd": 1.511,
+      "spread_export_pct": 61.2,
+      "note": "Spread confidentiel — publication prevue RubberSignal V2",
+      "valeur": 578,
+      "unite": "FCFA/kg",
+      "periode": "2026-11",
+      "date_source": "2026-11-02",
+      "date_source_type": "date de publication",
+      "publiable": true,
+      "nature": "O",
+      "version_methode": "APROMAC v1",
+      "date_effet_methode": "2026-11-03"
+    },
+    "rsci": {
+      "mois_rsci": "2026-11",
+      "drc_officiel": 0.6,
+      "drc_statut": "a confirmer apres reforme 2026",
+      "mecanisme_officiel_pct": 66,
+      "mecanisme_date_effet": "2026-05-01",
+      "mecanisme_source": "Accord interprofessionnel du 16/02/2026, enterine par le CHPC le 29/04/2026 : 66 % du prix de reference net, decote de 2 FCFA/kg supprimee, reference SGX-SICOM TSR20 du mois precedent, prix APROMAC = prix carreau usine, marge intermediaire plafonnee a 20 FCFA/kg",
+      "mecanisme_url": "https://www.ecofinagency.com/news-agriculture/2606-56831-ivory-coast-raises-natural-rubber-growers-share-of-reference-price-for-2026 https://www.sikafinance.com/marches/cote-d-ivoire-fin-de-la-decote-et-meilleure-remuneration-des-planteurs-la-campagne-heveicole-2026-demarre-sous-de-bons-auspices_62460",
+      "historique_mecanisme": [
+        {
+          "date_effet": null,
+          "part_planteur_pct": 61,
+          "reference": "Regime anterieur a mai 2022 : 61 % (date de debut non documentee)",
+          "url": null
+        },
+        {
+          "date_effet": "2022-05-01",
+          "part_planteur_pct": 63,
+          "reference": "Decision provisoire CHPH n.0037 (mai 2022) : 63 % planteurs / 37 % transformateurs",
+          "url": null
+        },
+        {
+          "date_effet": "2026-05-01",
+          "part_planteur_pct": 66,
+          "reference": "Accord interprofessionnel du 16/02/2026, enterine par le CHPC le 29/04/2026 : 66 % du prix de reference net, decote de 2 FCFA/kg supprimee, reference SGX-SICOM TSR20 du mois precedent, prix APROMAC = prix carreau usine, marge intermediaire plafonnee a 20 FCFA/kg",
+          "url": "https://www.ecofinagency.com/news-agriculture/2606-56831-ivory-coast-raises-natural-rubber-growers-share-of-reference-price-for-2026 https://www.sikafinance.com/marches/cote-d-ivoire-fin-de-la-decote-et-meilleure-remuneration-des-planteurs-la-campagne-heveicole-2026-demarre-sous-de-bons-auspices_62460"
+        }
+      ],
+      "prix_planteur_sec_usd": 1.645,
+      "rsci_pct": 64.5,
+      "ecart_pts": -1.5,
+      "statut_donnee": "ok",
+      "mois_apromac_utilise": "2026-11",
+      "prix_apromac": {
+        "valeur": 578,
+        "unite": "FCFA/kg",
+        "source": "KOACI, article du 02/11/2026 (confirme par Business & Actuality du 01/11/2026)",
+        "date_source": "2026-11-02",
+        "methode": "Prix officiel APROMAC du mois 2026-11 (carreau usine)",
+        "url": "https://www.koaci.com/article/2026/11/02/cote-divoire/economie/cote-divoire-caoutchouc-le-prix-dachat-fixe-a-578-fcfakg-au-mois-de-novembre_202206.html",
+        "origine": "saisie",
+        "periode": "2026-11",
+        "nature": "O",
+        "version_methode": "APROMAC v1",
+        "date_effet_methode": "2026-11-03"
+      },
+      "reference_tsr20": {
+        "valeur": 2.55,
+        "unite": "USD/kg",
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "date_source": "2026-10-01",
+        "methode": "Moyenne mensuelle du mois precedant le prix APROMAC (regle du mecanisme 2026 : cotations SGX-SICOM TSR20 du mois precedent)",
+        "periode": "2026-10",
+        "nature": "T",
+        "version_methode": "Références mensuelles v1",
+        "date_effet_methode": "2026-11-03"
+      },
+      "taux_change": {
+        "valeur": 1.1202,
+        "unite": "USD/EUR",
+        "source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+        "date_source": "2026-10-01",
+        "methode": "Moyenne mensuelle BCE du mois de reference TSR20 (RSCI v2.1) ; FCFA/USD = 655,957 FCFA/EUR (parite fixe) / USD par EUR",
+        "periode": "2026-10",
+        "fcfa_par_usd": 585.59,
+        "source_secondaire": false,
+        "nature": "O",
+        "version_methode": "RSCI v2.1",
+        "date_effet_methode": "2026-11-09"
+      },
+      "cause_non_calcul": null,
+      "cadre_legal": "Loi N.2017-540 du 03/08/2017 - CHPH",
+      "drc_source": "DRC reference 60% (fonds de tasse), a confirmer apres reforme 2026 - debat en cours sur DRC reel et grade TSR10 vs TSR20",
+      "methode": "RSCI = (prix APROMAC du mois / taux FCFA-USD / DRC) / TSR20 Banque mondiale du mois precedent x 100 ; taux FCFA-USD = moyenne mensuelle BCE du mois de reference TSR20 ; compare au taux officiel en vigueur au mois du prix APROMAC.",
+      "note": "RSCI = part du prix planteur (corrige DRC) dans le prix de reference TSR20 du mois precedent.",
+      "valeur": 64.5,
+      "unite": "%",
+      "periode": "2026-11",
+      "source": "Calcul RubberSignal Technologies (APROMAC, Banque mondiale, BCE)",
+      "date_source": "2026-11-30",
+      "publiable": true,
+      "nature": "E",
+      "version_methode": "RSCI v2.1",
+      "date_effet_methode": "2026-11-09"
+    },
+    "marches_mondiaux": {
+      "date_cours": "2026-11-29",
+      "spread_sicom_lgm": null,
+      "lgm": {
+        "grade": "TSR20/SMR20",
+        "bourse": "MRB/LGM (Malaisie)",
+        "prix_usd": null,
+        "source": "MRB SMR20 FOB Jan 2027 (via rtas.sg)",
+        "date_source": "2026-11-30",
+        "statut_fraicheur": "frais"
+      },
+      "sicom": {
+        "grade": "TSR20",
+        "bourse": "SGX/SICOM (Singapour)",
+        "ticker": "TF",
+        "contrat": "Dec 2026",
+        "prix_orig": null,
+        "unite_orig": "USD cts/kg",
+        "prix_usd": null,
+        "statut": "auto"
+      },
+      "tocom": {
+        "grade": "RSS3",
+        "bourse": "JPX/TOCOM (Tokyo)",
+        "ticker": "TRB",
+        "prix_orig": null,
+        "unite_orig": "JPY/kg",
+        "taux_jpy_usd": 0.0063,
+        "prix_usd": null,
+        "statut": "non_collecte_auto"
+      },
+      "shfe": {
+        "grade": "SCR WF / RSS3",
+        "bourse": "SHFE (Shanghai)",
+        "ticker": "RU",
+        "prix_orig": null,
+        "unite_orig": "CNY/tonne",
+        "taux_cny_usd": 0.1503,
+        "prix_usd": null,
+        "statut": "non_collecte_auto"
+      }
+    },
+    "historique_bm": [
+      {
+        "periode": "2026-10",
+        "prix_usd": 2.55,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2026-10-01"
+      },
+      {
+        "periode": "2026-09",
+        "prix_usd": 2.41,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2026-09-01"
+      },
+      {
+        "periode": "2026-08",
+        "prix_usd": 2.24,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2026-08-01"
+      },
+      {
+        "periode": "2026-07",
+        "prix_usd": 2.14,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2026-07-01"
+      },
+      {
+        "periode": "2026-06",
+        "prix_usd": 2.25,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2026-06-01"
+      },
+      {
+        "periode": "2026-05",
+        "prix_usd": 2.21,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2026-05-01"
+      },
+      {
+        "periode": "2026-04",
+        "prix_usd": 2.06,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2026-04-01"
+      },
+      {
+        "periode": "2026-03",
+        "prix_usd": 1.95,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2026-03-01"
+      },
+      {
+        "periode": "2026-02",
+        "prix_usd": 1.93,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2026-02-01"
+      },
+      {
+        "periode": "2026-01",
+        "prix_usd": 1.84,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2026-01-01"
+      },
+      {
+        "periode": "2025-12",
+        "prix_usd": 1.74,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2025-12-01"
+      },
+      {
+        "periode": "2025-11",
+        "prix_usd": 1.71,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2025-11-01"
+      },
+      {
+        "periode": "2025-10",
+        "prix_usd": 1.71,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2025-10-01"
+      },
+      {
+        "periode": "2025-09",
+        "prix_usd": 1.74,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2025-09-01"
+      },
+      {
+        "periode": "2025-08",
+        "prix_usd": 1.71,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2025-08-01"
+      },
+      {
+        "periode": "2025-07",
+        "prix_usd": 1.68,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2025-07-01"
+      },
+      {
+        "periode": "2025-06",
+        "prix_usd": 1.61,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2025-06-01"
+      },
+      {
+        "periode": "2025-05",
+        "prix_usd": 1.7,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2025-05-01"
+      },
+      {
+        "periode": "2025-04",
+        "prix_usd": 1.71,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2025-04-01"
+      },
+      {
+        "periode": "2025-03",
+        "prix_usd": 1.98,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2025-03-01"
+      },
+      {
+        "periode": "2025-02",
+        "prix_usd": 2.01,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2025-02-01"
+      },
+      {
+        "periode": "2025-01",
+        "prix_usd": 1.93,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2025-01-01"
+      },
+      {
+        "periode": "2024-12",
+        "prix_usd": 1.99,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2024-12-01"
+      },
+      {
+        "periode": "2024-11",
+        "prix_usd": 1.93,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2024-11-01"
+      },
+      {
+        "periode": "2024-10",
+        "prix_usd": 2.01,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2024-10-01"
+      },
+      {
+        "periode": "2024-09",
+        "prix_usd": 1.91,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2024-09-01"
+      },
+      {
+        "periode": "2024-08",
+        "prix_usd": 1.74,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2024-08-01"
+      },
+      {
+        "periode": "2024-07",
+        "prix_usd": 1.65,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2024-07-01"
+      },
+      {
+        "periode": "2024-06",
+        "prix_usd": 1.75,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2024-06-01"
+      },
+      {
+        "periode": "2024-05",
+        "prix_usd": 1.69,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2024-05-01"
+      },
+      {
+        "periode": "2024-04",
+        "prix_usd": 1.63,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2024-04-01"
+      },
+      {
+        "periode": "2024-03",
+        "prix_usd": 1.65,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2024-03-01"
+      },
+      {
+        "periode": "2024-02",
+        "prix_usd": 1.56,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2024-02-01"
+      },
+      {
+        "periode": "2024-01",
+        "prix_usd": 1.53,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2024-01-01"
+      },
+      {
+        "periode": "2023-12",
+        "prix_usd": 1.46,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2023-12-01"
+      },
+      {
+        "periode": "2023-11",
+        "prix_usd": 1.48,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2023-11-01"
+      },
+      {
+        "periode": "2023-10",
+        "prix_usd": 1.45,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2023-10-01"
+      },
+      {
+        "periode": "2023-09",
+        "prix_usd": 1.42,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2023-09-01"
+      },
+      {
+        "periode": "2023-08",
+        "prix_usd": 1.29,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2023-08-01"
+      },
+      {
+        "periode": "2023-07",
+        "prix_usd": 1.3,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2023-07-01"
+      },
+      {
+        "periode": "2023-06",
+        "prix_usd": 1.32,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2023-06-01"
+      },
+      {
+        "periode": "2023-05",
+        "prix_usd": 1.35,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2023-05-01"
+      },
+      {
+        "periode": "2023-04",
+        "prix_usd": 1.36,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2023-04-01"
+      },
+      {
+        "periode": "2023-03",
+        "prix_usd": 1.36,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2023-03-01"
+      },
+      {
+        "periode": "2023-02",
+        "prix_usd": 1.4,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2023-02-01"
+      },
+      {
+        "periode": "2023-01",
+        "prix_usd": 1.41,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2023-01-01"
+      },
+      {
+        "periode": "2022-12",
+        "prix_usd": 1.35,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2022-12-01"
+      },
+      {
+        "periode": "2022-11",
+        "prix_usd": 1.27,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2022-11-01"
+      },
+      {
+        "periode": "2022-10",
+        "prix_usd": 1.29,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2022-10-01"
+      },
+      {
+        "periode": "2022-09",
+        "prix_usd": 1.32,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2022-09-01"
+      },
+      {
+        "periode": "2022-08",
+        "prix_usd": 1.46,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2022-08-01"
+      },
+      {
+        "periode": "2022-07",
+        "prix_usd": 1.56,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2022-07-01"
+      },
+      {
+        "periode": "2022-06",
+        "prix_usd": 1.64,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2022-06-01"
+      },
+      {
+        "periode": "2022-05",
+        "prix_usd": 1.62,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2022-05-01"
+      },
+      {
+        "periode": "2022-04",
+        "prix_usd": 1.7,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2022-04-01"
+      },
+      {
+        "periode": "2022-03",
+        "prix_usd": 1.75,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2022-03-01"
+      },
+      {
+        "periode": "2022-02",
+        "prix_usd": 1.79,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2022-02-01"
+      },
+      {
+        "periode": "2022-01",
+        "prix_usd": 1.78,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2022-01-01"
+      },
+      {
+        "periode": "2021-12",
+        "prix_usd": 1.72,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2021-12-01"
+      },
+      {
+        "periode": "2021-11",
+        "prix_usd": 1.74,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2021-11-01"
+      },
+      {
+        "periode": "2021-10",
+        "prix_usd": 1.73,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "unite": "USD/kg",
+        "date_source": "2021-10-01"
+      }
+    ],
+    "historique_hebdo_mensuel": [],
+    "historique_indexmundi": []
+  },
+  "controle_qualite": {
+    "statut_global": "degrade",
+    "alertes": [
+      "FMI, Global price of Rubber (FRED, serie PRUBBUSDM) : derniere valeur 2026-09, plus de 45 jours apres la fin du mois"
+    ],
+    "tsr20": {
+      "source": "MRB SMR20 FOB Jan 2027 (via rtas.sg)",
+      "indice": "MRB_SMR20",
+      "nb_sources": 2,
+      "divergence_max_pct": 8.5,
+      "candidats": {
+        "mrb": {
+          "usd": null,
+          "source": "MRB SMR20 FOB Jan 2027 (via rtas.sg)",
+          "indice": "MRB_SMR20",
+          "date_source": "2026-11-30"
+        },
+        "sgx": {
+          "usd": null,
+          "source": "SGX TSR20 FOB Dec 2026 (reglement de la veille, via rtas.sg)",
+          "indice": "SGX_TSR20",
+          "date_source": "2026-11-30"
+        }
+      }
+    },
+    "taux_change": {
+      "source": "Frankfurter (taux de reference BCE)",
+      "date": "2026-11-30"
+    },
+    "apromac": {
+      "statut": "ok",
+      "mois": "2026-11",
+      "age_mois": 0,
+      "mois_courant_manquant": false,
+      "origine": "saisie",
+      "articles_examines": 193,
+      "prix_trouves": 1
+    },
+    "fraicheur": {
+      "tsr20_hebdo": "frais",
+      "tsr20_date_source": "2026-11-30",
+      "seuil_hebdo_jours": 14,
+      "seuil_mensuel_jours": 45
+    }
+  },
+  "actualites": {
+    "date_collecte": "2026-11-30",
+    "statut": "ok",
+    "raison": null,
+    "version": "Actualités v2 (flux RSS, 18/11/2026)",
+    "source": "Flux RSS : Google News (titres et liens vers les éditeurs) et flux de recherche d'éditeurs",
+    "fenetre_jours": 7,
+    "sources": [
+      {
+        "id": "gn_fr_ci",
+        "statut": "ok",
+        "items": 56,
+        "message": null
+      },
+      {
+        "id": "gn_en_marche",
+        "statut": "ok",
+        "items": 46,
+        "message": null
+      },
+      {
+        "id": "gn_en_afrique",
+        "statut": "ok",
+        "items": 27,
+        "message": null
+      },
+      {
+        "id": "gn_en_eudr",
+        "statut": "ok",
+        "items": 2,
+        "message": null
+      },
+      {
+        "id": "ba_hevea",
+        "statut": "ok",
+        "items": 10,
+        "message": null
+      },
+      {
+        "id": "ba_caoutchouc",
+        "statut": "ok",
+        "items": 10,
+        "message": null
+      }
+    ],
+    "n_bruts": 151,
+    "n_semaine": 129,
+    "total_articles": 43,
+    "n_tension": 3,
+    "top_newsletter": [
+      {
+        "titre": "Caoutchouc naturel : Michelin annonce en avoir fini avec la déforestation",
+        "source": "Auto Infos",
+        "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYWZ4WjZ4Z1E5d002V2JSdnRWM0ktRG9vVnpVZkhsdDV0c01sNG0yWk1rQUN1VS1LSTBDNUVKbzdqSF9CVDRHWUh5SkFZckVRNWJuU1dONTBMYWtIOS1RMHVSTElfUXNJVnMxTVZhb1laR3p3V1FWUF85Z2dhNTR3QUU5QkJUblQ3UXFId2JJSXdsd2ZVRGhNcWQtMGprUm1xdkNpbS0tZ3BCYTI2UDQyU0FR?oc=5",
+        "date": "2026-11-30",
+        "date_fr": "30/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_fr_ci"
+      },
+      {
+        "titre": "Natural rubber: Michelin announces zero-deforestation sourcing worldwide",
+        "source": "WebWire",
+        "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MQUMzcTJneENnLUlVcHphU2Z4V01DN2hyT3JEVE1IYi1tb3pwSU1FWFdObzV4VzU0blExaVVXS1dmb3pnSDMzMU5IQ0lMMTJ3MXhKSVJUczBTSWtfdlZJaw?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Michelin Sourcing All Natural Rubber from Deforestation-Free Areas Worldwide",
+        "source": "Tyre & Rubber Recycling",
+        "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmJLbDVOaV9KZGtyTjd6aHRvalRtT1NPY0l2U3ZjOE5nc0NqbEFOMHJWS3Z4UG01Ry1sNnF5aXIxOWRUXzFHRUx3VUhnZVlnQWRrbHFkb09aRGxCanFvV1NVeUZnMy1MbmRZU1E3eWVkY2s4YkRhWTBnTWJVbDI2QWQ2TFBsY1I4SEQ5d05sVUM5REQyRTYwLU1DOUhnUjIzaXg3SmJtSlh2WjdHaVktanlDdkRFRzJmVWgyOUwwZXdvMzN3TmI4ZDZtNDNZZnkxUTlF?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Michelin généralise l'approvisionnement en caoutchouc naturel zéro déforestation à l'échelle mondiale",
+        "source": "Boursorama",
+        "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRExnQzBFSjJLLTR6NjVLdks1VElHamQ1Yko4eC1tZWpJbVpkWVV6UlhsaVpvRGJtenJVVnFBUWZMbGJ5SFkxbE5OMWI2ZjZOUXVFV0c0SG5fR2tpaTJ1VElTejJ4X09WUldiMHBFblpEaDhKUGxSUjBFUzh3dHp4YXM5TTlqX18yb2VqcVNpMVViWFFGUm1WbjZaSmlub3FZT2dOcFpjMVNLNmN3U2NvOHRDSVg2bnpYaUFNNVY2d2x0am1iV01OX1kzdHhDd0hUdkRZZUk3OXRMTm8xT1BkLVI0M2hKMzVWX1Fjc0M0SGd4OG9yTVF4VnEyRTJXSHl1b3Q0V1RBUjRLM09hYkxGZNIBkAJBVV95cUxPRExnQzBFSjJLLTR6NjVLdks1VElHamQ1Yko4eC1tZWpJbVpkWVV6UlhsaVpvRGJtenJVVnFBUWZMbGJ5SFkxbE5OMWI2ZjZOUXVFV0c0SG5fR2tpaTJ1VElTejJ4X09WUldiMHBFblpEaDhKUGxSUjBFUzh3dHp4YXM5TTlqX18yb2VqcVNpMVViWFFGUm1WbjZaSmlub3FZT2dOcFpjMVNLNmN3U2NvOHRDSVg2bnpYaUFNNVY2d2x0am1iV01OX1kzdHhDd0hUdkRZZUk3OXRMTm8xT1BkLVI0M2hKMzVWX1Fjc0M0SGd4OG9yTVF4VnEyRTJXSHl1b3Q0V1RBUjRLM09hYkxGZA?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_fr_ci"
+      },
+      {
+        "titre": "Michelin now \"exclusively\" sourcing deforestation-free natural rubber",
+        "source": "European Rubber Journal",
+        "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR0hMa2JuOFU5dnc1ZEs3WFNxWjFkbjdjdkxSNWhMTm5DUTFJY2dZSVdRM1FGLWJKM2IwZWFHeThpYks1WEFRVnZzczhFdXVmbUJINmJiaGppd21IMUtvVmJoZFJxTGNrRkRheXF4QmRiQ0JsY25kZnV5MHRzaV9peTlJbmttRHEtRXNWV29DX29SLVRwUGdNTlZzdURJSkx6ZzVhenU2SGpvRzRtOXZkOWFLS3loZnI1dEJ4bGhleUZtdw?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_en_marche"
+      }
+    ],
+    "tous_articles": [
+      {
+        "titre": "Caoutchouc naturel : Michelin annonce en avoir fini avec la déforestation",
+        "source": "Auto Infos",
+        "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYWZ4WjZ4Z1E5d002V2JSdnRWM0ktRG9vVnpVZkhsdDV0c01sNG0yWk1rQUN1VS1LSTBDNUVKbzdqSF9CVDRHWUh5SkFZckVRNWJuU1dONTBMYWtIOS1RMHVSTElfUXNJVnMxTVZhb1laR3p3V1FWUF85Z2dhNTR3QUU5QkJUblQ3UXFId2JJSXdsd2ZVRGhNcWQtMGprUm1xdkNpbS0tZ3BCYTI2UDQyU0FR?oc=5",
+        "date": "2026-11-30",
+        "date_fr": "30/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_fr_ci"
+      },
+      {
+        "titre": "Natural rubber: Michelin announces zero-deforestation sourcing worldwide",
+        "source": "WebWire",
+        "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MQUMzcTJneENnLUlVcHphU2Z4V01DN2hyT3JEVE1IYi1tb3pwSU1FWFdObzV4VzU0blExaVVXS1dmb3pnSDMzMU5IQ0lMMTJ3MXhKSVJUczBTSWtfdlZJaw?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Michelin Sourcing All Natural Rubber from Deforestation-Free Areas Worldwide",
+        "source": "Tyre & Rubber Recycling",
+        "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmJLbDVOaV9KZGtyTjd6aHRvalRtT1NPY0l2U3ZjOE5nc0NqbEFOMHJWS3Z4UG01Ry1sNnF5aXIxOWRUXzFHRUx3VUhnZVlnQWRrbHFkb09aRGxCanFvV1NVeUZnMy1MbmRZU1E3eWVkY2s4YkRhWTBnTWJVbDI2QWQ2TFBsY1I4SEQ5d05sVUM5REQyRTYwLU1DOUhnUjIzaXg3SmJtSlh2WjdHaVktanlDdkRFRzJmVWgyOUwwZXdvMzN3TmI4ZDZtNDNZZnkxUTlF?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Michelin généralise l'approvisionnement en caoutchouc naturel zéro déforestation à l'échelle mondiale",
+        "source": "Boursorama",
+        "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRExnQzBFSjJLLTR6NjVLdks1VElHamQ1Yko4eC1tZWpJbVpkWVV6UlhsaVpvRGJtenJVVnFBUWZMbGJ5SFkxbE5OMWI2ZjZOUXVFV0c0SG5fR2tpaTJ1VElTejJ4X09WUldiMHBFblpEaDhKUGxSUjBFUzh3dHp4YXM5TTlqX18yb2VqcVNpMVViWFFGUm1WbjZaSmlub3FZT2dOcFpjMVNLNmN3U2NvOHRDSVg2bnpYaUFNNVY2d2x0am1iV01OX1kzdHhDd0hUdkRZZUk3OXRMTm8xT1BkLVI0M2hKMzVWX1Fjc0M0SGd4OG9yTVF4VnEyRTJXSHl1b3Q0V1RBUjRLM09hYkxGZNIBkAJBVV95cUxPRExnQzBFSjJLLTR6NjVLdks1VElHamQ1Yko4eC1tZWpJbVpkWVV6UlhsaVpvRGJtenJVVnFBUWZMbGJ5SFkxbE5OMWI2ZjZOUXVFV0c0SG5fR2tpaTJ1VElTejJ4X09WUldiMHBFblpEaDhKUGxSUjBFUzh3dHp4YXM5TTlqX18yb2VqcVNpMVViWFFGUm1WbjZaSmlub3FZT2dOcFpjMVNLNmN3U2NvOHRDSVg2bnpYaUFNNVY2d2x0am1iV01OX1kzdHhDd0hUdkRZZUk3OXRMTm8xT1BkLVI0M2hKMzVWX1Fjc0M0SGd4OG9yTVF4VnEyRTJXSHl1b3Q0V1RBUjRLM09hYkxGZA?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_fr_ci"
+      },
+      {
+        "titre": "Michelin now \"exclusively\" sourcing deforestation-free natural rubber",
+        "source": "European Rubber Journal",
+        "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR0hMa2JuOFU5dnc1ZEs3WFNxWjFkbjdjdkxSNWhMTm5DUTFJY2dZSVdRM1FGLWJKM2IwZWFHeThpYks1WEFRVnZzczhFdXVmbUJINmJiaGppd21IMUtvVmJoZFJxTGNrRkRheXF4QmRiQ0JsY25kZnV5MHRzaV9peTlJbmttRHEtRXNWV29DX29SLVRwUGdNTlZzdURJSkx6ZzVhenU2SGpvRzRtOXZkOWFLS3loZnI1dEJ4bGhleUZtdw?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Michelin confirme son engagement zéro déforestation pour son approvisionnement de caoutchouc naturel",
+        "source": "ici.fr",
+        "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUGRpTFNjckwzMUtkZTZHUnk0TDJ6UVJ4VlZQWlhUOXVsOElpMERmRlNUbWRKTnN5bTVVb1Z3SGJXQ3hKX1gwTzVjeXlMdktWb1A5dXpmRlBWNWhydmpPVGVoWHo0MHdKd1FGejRsLXg5emJseHdCalNfTU5ndFJwS2llMHFuU1hJNU5qM3E4TElPRTFFUjRPSDR5VGdwNVdzdVFmd3JBOFIwMFEyZHkzX045eFpMNEZsV09oeUttdkN2LVE3MTRVS1otc00wbDZxSG85LWQ4LUtSU2gxODdtcEhsaFJTcXAzUWdVWFNVRTF6RkE?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_fr_ci"
+      },
+      {
+        "titre": "Michelin passe à 100 % de caoutchouc naturel zéro déforestation",
+        "source": "TRM24",
+        "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ0cyMmw5UUFxQUJCMGt6V3g2SWlWTVpUTS1ZcUVseEhqSnhRaldRQmtMYjlBT2FRSE1PQUc5Wm9rWHNoZWhlTzRQNjdtbThzNDNCSmdoQ1lZSl93bzJCMVhSMHhNWVBRSnN6Z3B3TEV1WThuaHJYUnpSRjN5dFNxbGVBcmh5aW5iNktn?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_fr_ci"
+      },
+      {
+        "titre": "Michelin Moves to Deforestation-Free Natural Rubber Sourcing Worldwide",
+        "source": "Traction News",
+        "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PM1BZSW9TX1BCdl9tbnNiWkQwQUNmcW4tbUg5R25FaEI5MDM2cXNEVVJrNW1mQVFBczBYNjRlNi1HM3lqdWdyYXp5aEhKWHNzdFduNXR0NGgtTzR2dEJSb0RUeG9KckJYTE9YMVlaTGIybnFySkk3OVdtZjI?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Michelin Applies ‘Deforestation Prevention Standards’ to All Natural Rubber It Sources",
+        "source": "매일경제",
+        "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rVk11V3ZkVXlxUGZjdjhqZG15VUxoRUkwWmdNLTMyQTdLR2NXUFZ6Q2txaWRYLXdkZzdpZm5TOVlTeDEtbGFQTC1qYWRpV0tLbzhV?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Rubber Market Ends Higher On Lower China Inventories",
+        "source": "BernamaBiz",
+        "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81cF96VTBhZWtYaWxRb2pQRjJKd29NUEdZVTJVR3RBVEZoZTk5RFNneTFsMTZvYmhRZWZUREZlQkNUWVJpVjZWUzF3MlVGTHFTZ2x3U0VQLVRVQQ?oc=5",
+        "date": "2026-11-30",
+        "date_fr": "30/11/2026",
+        "categorie": "asie",
+        "categorie_fr": "Asie",
+        "categorie_en": "Asia",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Natural Rubber Market Insights Report Analyzing Demand Trends And Competitive Positioning",
+        "source": "EIN Presswire",
+        "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcElsVHg1ZWFFQ3RSOG1pRzkyeldmM1g4djhlMXN6eTBqcUVqc3dwcHhJUFEzM2I2ZUdVaFNXQ2Joc2NwLUM5dkFmLUZIQzE5c0JzR05fTWdPVGMxdXpocFpvdmI1eWQtRHlnVWF0cW9IZk13MEhYMEhWaUEzX3FIQWJieDBZWWNjdzNZaGVMT1BHcVhKbE5QREFDT09ZaV9NcVEtcmc3YjBUSHdwaUVOOG5aWENmdGVSR0hFdmlWVExkQWYyd2djTDVzSDdFazJtN0E?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "marche",
+        "categorie_fr": "Marché mondial",
+        "categorie_en": "World market",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Michelin achieves 100% deforestation-free natural rubber sourcing worldwide",
+        "source": "Tyrepress",
+        "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mTWxqcmJ5eXJkWVl0Wl82WURoNW9ndGpUNHN0bU4yeFpTMXV5dU1obGN3M0FJZENlQ2V0S2prd3NWZ1pKRlRoTUJMUQ?oc=5",
+        "date": "2026-11-26",
+        "date_fr": "26/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Pneus et déforestation : comment Michelin veut transformer la filière mondiale du caoutchouc naturel",
+        "source": "We Demain",
+        "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWlNuMFFuUzBUQ2ZtY3ZuSVJmRWlwdExrZS1QODdONzV6MktfREJKWE5mZldLcVhySWJnejlPeUtrXzg5Wm9hN1lzcFZVOXV3WmNhc01Td0FsekdZTVB0WklhZDQ4OHVEVjJzN1Y4TnBpQ3p0WGVELXlnbk5MdEx0LTRTaWs5bDFST0pzcWdFRGpIRUxJVGFqSmxXN3RGZGh1bHUxcFZ5UDZUMjFrNXJIQjBJejBMVUhod2JoZDdOT0NrOUY1MUdvbHVKQlgtbnh6clZKcWlVRGhSWDRBdTdJSHVDZnRWcTdNVXV6dk9zTnlhTkpfNjUyZk8wVEc5cWc?oc=5",
+        "date": "2026-11-26",
+        "date_fr": "26/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_fr_ci"
+      },
+      {
+        "titre": "Michelin s’approvisionne désormais exclusivement en caoutchouc naturel sans déforestation dans le monde entier",
+        "source": "Zonebourse Suisse",
+        "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeDBQNjVPZm5BQi1kRzNveVdzWE4yX1BnZlgzazdFNTAteXlWSHp6bzhkVjFyX1hmTTk2NzRFMlRxc3JEZzNkclp0S3RyYUNtUUdtWkpjT1REV1RaYUtnOEpqRlBsQ3BhM1JBLVFOZW4tS1lfMjI2OGhUc01BX3NPdkd6V01hVEpnU1pmWURwbXM0bGhjakdybmI4SEtiVkJxVXBTaTh6NUs3ekdQNEY5cGNCeHExLVU4cVFPaDJKOThwNHVEUEcwWTg5VHVaN2d6S3d4TWFBNVRXNm1Da3hQYlVNQ3VUSGtPc2V4UnY2aw?oc=5",
+        "date": "2026-11-26",
+        "date_fr": "26/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_fr_ci"
+      },
+      {
+        "titre": "Caoutchouc « zéro déforestation » : Michelin veut mettre la pression sur la concurrence",
+        "source": "Le Parisien",
+        "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZmd3SUVmTjdrRGNXZ1ZSNzdfTVY5Nm5FZzFhZXBMdzk0SGtCVFdaUWJmZklUTGl2TDBkckJjREVvdUR3MDZwR3pOWF9fT0NJMDlDTEtQcjRmMTlBcDN0bXdfb1RUSlNYTWtPQ3VjZmFmQk1aei1WOTRsY2JaWE1FZGtVejFGNU1lOGlIZGdGcThZRVdGZnc2VTJNYXVZeXpIbEN3VmdRZGdya3FIenlRZFg0enF1a1VlY2F2YUtUZ1FvdWsyUGF2cWhFZjg2VUhCRWthcHo2OXBBUzBfRHhWMmhfWklUelR4RXJjemc1aw?oc=5",
+        "date": "2026-11-26",
+        "date_fr": "26/11/2026",
+        "categorie": "eudr",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
+        "tension": false,
+        "origine": "gn_fr_ci"
+      },
+      {
+        "titre": "Liberian Entrepreneur Launches Multi-Million-Dollar Rubber Factory",
+        "source": "liberianobserver.com",
+        "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYzB0X3dDVTNyNkZndTdBUUI1dXAzZThTVG95QXpmbHdBalFSckl3RHg4b2ZYMjhRNlBJOXliTl94eC1na2oxc2JTLUxVb3Q1LUxrTm5HeXJJRDFsdU1Dc1hueUdFOTV1c1ZJQW5UakNZYXE4bkFhUFpJTVhvaGd1ekFmYXlUcnhTZnRVcW5VWW1xLUNxVG50dUNNWVctTHpTUmtVVWtqaFRXWmhpMjB6ODBUallzNU5uaWI2WXVwbFNlOXhaVUlFZzJQYVh4ODZrQ1lXbl9xZGltZk1Ka0dWLWx1M2xubW9WbVIxTE80dw?oc=5",
+        "date": "2026-11-25",
+        "date_fr": "25/11/2026",
+        "categorie": "afrique",
+        "categorie_fr": "Afrique",
+        "categorie_en": "Africa",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Liberia’s Rubber Economy Gets Local Industrial Boost as BNB Opens US$ Multi-Million Processing Factory",
+        "source": "Front Page Africa",
+        "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRWlPTnA1TUpRSGpqQ25ET0tRaXhxWTV0SGhKVHlMMUtrN0FfZXZwQ2M1aUp2aG5ab3NLUl9hQk9rVlNuVGJWMDFoYnBuczlIdlVIUjN2UEZOYlFLRzBGQ2h4aFZIdGl5UzkxS2FGRGFBalAtazh0OW1oY21tRXRoZzlRV0lTejBBYXN6M18zYkFXalRTNWR2OWZRZDdCMzVqY0dtRkNVTkZYTHdCaGRMN2hOMkR1VndSdWpaTm82Sl83d1lrYzA1MThfbVk3d2s0?oc=5",
+        "date": "2026-11-25",
+        "date_fr": "25/11/2026",
+        "categorie": "afrique",
+        "categorie_fr": "Afrique",
+        "categorie_en": "Africa",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Gabon : Olam Rubber revendique plus d’un milliard de FCFA d’achats de caoutchouc auprès des petits planteurs depuis 2021",
+        "source": "Gabon Media Time",
+        "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObTh5aHpxU3BxNVF4VWNNUTdnbnpjUEpZRVdkZDZqc210YnNkOFlVMWl2NEttUmh1azlscTVqRGlPT1ZLRjdQR1drVWNXZ0JRN1Q2Qjlrejctam5OSV9DelZQUFdJbzgzUndWeE1EUWhwMlpVUE5jRy1xbjNHNnFsQ1Z6T01mZzUtQ1Q4TjV0RGR3SGhfUFBPVmVBenFRVm5ncWNickpUOTlpbkVMdGhuUWg4Rl94bGx3ejVGaG5CdlBldFBObllZUFlhbVhUSjJmdm5GSkZZVHpKOXo1?oc=5",
+        "date": "2026-11-24",
+        "date_fr": "24/11/2026",
+        "categorie": "afrique",
+        "categorie_fr": "Afrique",
+        "categorie_en": "Africa",
+        "tension": false,
+        "origine": "gn_fr_ci"
+      },
+      {
+        "titre": "Natural rubber-based MIM binders show promise for 316L stainless steel components",
+        "source": "PIM International magazine",
+        "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWE5ocXhUbkxUaG1EVWYyaktHcFAxWGdHSVI4bGI3VnhmZzRiUllFU3o2bW1iVEpDa1ZPeWpDRURsSE4xYlhyN1RaZU1yMW1mOXV0V3BQUFpidGc4RG13WTZNR0RyYUlUZUQwaTZUbXQ3TVptdHcwX2ZDeWhrQlppeV9GV0RqZmtmNmV6dkNFNzFiUzh4bTRaM1YxYmM0cVNHVVNfbE5LQ05iRTU1cXdIOHloQlNnbnc?oc=5",
+        "date": "2026-11-30",
+        "date_fr": "30/11/2026",
+        "categorie": "marche",
+        "categorie_fr": "Marché mondial",
+        "categorie_en": "World market",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Japanese rubber futures post weekly gain as oil stays firm",
+        "source": "Business Recorder",
+        "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzhzbUdEdDBPMktRRmhaM3V4NHFmSGFUQ2lUdXcyeDdNdjNjaEZPQ09EaHh0Z280TGs2c0w5Y3pJMlo5cFVid3hHaHEycTRfdUZvM2lIWUJ4X1Q5ZVJjTDg1dzF6cm1pb0VhU1E4MVVpc05RLW9oSk1vTjUzRXJxLWtjcUJ2Vi1JMWFHVkdmUUU3eUQ3dUdEVWhDbFpvWjjSAVZBVV95cUxPc3hiYURhN2IyVDNUdmxCVDlxQWZNR2ozaUxlUEN0WTRoQnBuRHZOQUpKNXBHdVBsbHE2MVo1VFRfS0hST0hmWTFDMGhXV18tQ21BekJjQQ?oc=5",
+        "date": "2026-11-28",
+        "date_fr": "28/11/2026",
+        "categorie": "marche",
+        "categorie_fr": "Marché mondial",
+        "categorie_en": "World market",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Des drones ukrainiens auraient frappé une usine de caoutchouc et une centrale thermique dans la région russe de Toula",
+        "source": "Mezha.net",
+        "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa2JnOWJKV3h0ZHFSZENDcXFKM21CcGNZSTVhSURRelZESnd3T1dGZC1QWG5LdEJRSFIyenluQVIzYk9oekRHZVZ5NHNvdU5pX0ZMQVczTDhXYjVDQl93Qm9LeEY5clBQNGhmNXptY1NSXzJScWp2cmhvS3RZMDh2cHFOVWE1VjJqMzVKWmNyR3BjSTBMaE5LUUhMRGZzNmxK?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "marche",
+        "categorie_fr": "Marché mondial",
+        "categorie_en": "World market",
+        "tension": false,
+        "origine": "gn_fr_ci"
+      },
+      {
+        "titre": "Low productivity, weak processing hold back rubber industry",
+        "source": "The Daily Star",
+        "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOUd4bXY4NURINzlnaTB2eGhqNlBUdS1tUlhjaExRSmhoZzBsbFJPMmV0eFBsYzZ4aFA5VEhvVHlJTHVEOF9CQUFTX0tiTDA5SUZnbVVGeWdWcUJRQVdOaXZTOV9yVnFpQTRxV1g4M2FIZDBLSEN0ajE5ZnQtOE5BSG9XeEZJOTlOWjZUMV9Bc2ZnWGxKYnBOa2liUTVmVXl3bUVfYVVFcXVtcnltd2JZQUZzbHJodFF6?oc=5",
+        "date": "2026-11-27",
+        "date_fr": "27/11/2026",
+        "categorie": "marche",
+        "categorie_fr": "Marché mondial",
+        "categorie_en": "World market",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Raw rubber export ban under siege: Police, Customs foil suspected illegal exports - TCDA's move to suspend auction raises question",
+        "source": "Graphic Online",
+        "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNU3A5YnhYeW93NGhoVW1sZ056TXZPd1UxNDYxdlJiUlg2ZExrTlRHc3RnWkVNR2dIQzJuSndUZTZOSlVoNW84a0txR1dkbm5ZOVpPRWxWN3hmbWVnUHV3UGJvaWJtQTNGX1ZUb3JZak5qSmVJb255MHBaTjVhYWNUdmNQczlBSzVtLVBMREI2WnB4dVd5OWtpU1lwaHJabzF6dEdxRHlpbVhBZHJWVEMxemZGOUU4ZGF3cWljdml4eGthTGtOU2RBenhhUWpzaVBGdGUzWWhyT2o1QVVEcHhKRllkN3VOOFpzVUtLZmtadlVscGhLVFB2UVYzUGtRb0VqM2YyWVJMcmZEMGRlaGJfTGlBVE8?oc=5",
+        "date": "2026-11-26",
+        "date_fr": "26/11/2026",
+        "categorie": "marche",
+        "categorie_fr": "Marché mondial",
+        "categorie_en": "World market",
+        "tension": true,
+        "origine": "gn_en_afrique"
+      },
+      {
+        "titre": "Rubber Market Ends Mixed Amid Lower Oil Prices, Stronger Ringgit",
+        "source": "BernamaBiz",
+        "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5TXRGUC0wMUg5T1dNRDBldHZtbW54R1ZfVG00X0NWdXFZcElqcFRLUVZqQUlCOUUtd0FwZ21sMFBRSC1qbm5TdFVnQTViUzZ3YXY5RmZ6U1Rydw?oc=5",
+        "date": "2026-11-25",
+        "date_fr": "25/11/2026",
+        "categorie": "marche",
+        "categorie_fr": "Marché mondial",
+        "categorie_en": "World market",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Govt Continues To Strive Towards Achieving Farmgate Rubber Price of RM5 Per Kg",
+        "source": "BernamaBiz",
+        "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55cnlzRDNUeUxub0FDRE5tczZIYTVsWkw2X0Z4RWs1bkRTQnd1c3Rzb1U3N3ZUN1VrV0R6b2ZnM2cwNUFpS184YUZCbi14Y2ozd0gzQWpMTUFOdw?oc=5",
+        "date": "2026-11-24",
+        "date_fr": "24/11/2026",
+        "categorie": "marche",
+        "categorie_fr": "Marché mondial",
+        "categorie_en": "World market",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "Electrical Stimulation And Rubber Tree Latex Protein Enhance Rat Stem Cell Differentiation",
+        "source": "Bioengineer.org",
+        "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVpBUV9RU2U5RGNoQm1QUl9Hd0hFWDRNNkRFSUlyb25NRE80YzVPVTA1bWFKdkNoa2NrSWZzVUtHTkQ1QzVEVEZqdFVqdXZwNFk2LU51NXNIeGJ3N1BmRXlmSGRZQlVlQ0Z5TFJZcDNqOG04VTNXSjFlQ3pXbWhMSGdSNTYxZ2JneVM0RFpqc1ctUk1GY3pLUEx3cTB3aGNBREE5Z19kQmRvTXdWNG9aTmpLSmltZw?oc=5",
+        "date": "2026-11-26",
+        "date_fr": "26/11/2026",
+        "categorie": "marche",
+        "categorie_fr": "Marché mondial",
+        "categorie_en": "World market",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "1 Natural Rubber Michelin",
+        "source": "Cision News",
+        "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWXUtelJ4dS1CZVZwRkFzcHVycWgxLXl0a3pRUDJ1UkZRNUpnVFAxaExiODhIbXRlOXM5LTJNYWVkcDFGbUhzSFpSc1hsM0xHazFZZ1ZXdFdjeU5icUhRcmdtcnhUZGN6ZEpwQ2xNTGRGc3JxTFRuQVF3SlB4VmtkdThRSVhyZw?oc=5",
+        "date": "2026-11-26",
+        "date_fr": "26/11/2026",
+        "categorie": "industrie",
+        "categorie_fr": "Industrie aval",
+        "categorie_en": "Downstream industry",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "10 Natural Rubber",
+        "source": "Cision News",
+        "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jaDhHWmRyX0Y5V0d3bWtWSlhWRW0ydFBVZ2cwSm1NMnhGWDZfd2xZci15SnV6UTJ1VEtENUl2OXlrb09fbUdsZ001bklCWWpiNmV3T2FJd25BMFBaUmhteGI3VHVSVEFXMWQzTDlWYTBpWkVuNkdvU3JMWQ?oc=5",
+        "date": "2026-11-26",
+        "date_fr": "26/11/2026",
+        "categorie": "marche",
+        "categorie_fr": "Marché mondial",
+        "categorie_en": "World market",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "16 Plantation d hévéa 5 1 Natural Rubber Michelin 2026",
+        "source": "Cision News",
+        "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT29HQnJyS3lhNUw2YlpIQXhuOVFsWHFEWGh4LUZEZVBvVUc1WTduaWFiYkRpNU56YUY5Qk5kZFNtRGFwSHJudVhtUlhzV2d5MzdnZnQyVEtDeTI0YzZpeXRkclZJWHRJdWplUHRZVzhmdm9pZG13d2JyTHU1UWhXOHREOENhNTdRbVM0NENUUFNkeDJDbllPYlRLeVhJNHZ6dXU1UE82Sms4Vkd3?oc=5",
+        "date": "2026-11-26",
+        "date_fr": "26/11/2026",
+        "categorie": "industrie",
+        "categorie_fr": "Industrie aval",
+        "categorie_en": "Downstream industry",
+        "tension": false,
+        "origine": "gn_en_marche"
+      },
+      {
+        "titre": "3 Natural Rubber",
+        "source": "Cision News",
+        "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FOHFKRERuSXVNSTFFLTJLTHY1ZHJWdHZEZVhUVWl4ckpvUC1QTmIySnFuYTVYbG82WXQtS2NpQjI2NWpzLXhVSWUxMmI5UXByaWFianhqQUZ3WVVZeU9KM1FROGxXM3QzSlpnT0MxUC1idzAzSHFwLXh3?oc=5",
+        "date": "2026-11-26",
+        "date_fr": "26/11/2026",
+        "categorie": "marche",
+        "categorie_fr": "Marché mondial",
+        "categorie_en": "World market",
+        "tension": false,
+        "origine": "gn_en_marche"
+      }
+    ],
+    "annonces_apromac": [
+      {
+        "mois": "2026-11",
+        "prix_fcfa": 578,
+        "titre": "Caoutchouc naturel: Le prix Apromac fixé à 578 frs CFA/kg en novembre.",
+        "source": "Business & Actuality TV",
+        "lien": "https://businessactuality.com/caoutchouc-naturel-le-prix-apromac-fixe-a-578-frs-cfa-kg-en-novembre/",
+        "date_pub": "2026-11-01",
+        "prix_saisi": 578,
+        "statut": "conforme"
+      }
+    ],
+    "regle": "Titre, éditeur, date et lien seulement ; aucun texte d'article recopié. Filtre : caoutchouc naturel."
+  },
+  "signaux_faibles": {
+    "meta": {
+      "date_collecte": "2026-11-30",
+      "semaine": 49,
+      "annee": 2026,
+      "version": "2.3"
+    },
+    "module1_meteo": {
+      "zones": {
+        "Côte d'Ivoire": {
+          "pays": "Côte d'Ivoire",
+          "ville": "Abidjan",
+          "pluie_30j_mm": 72.4,
+          "temp_moyenne_c": 27.6,
+          "score_production": 54,
+          "signal_production": "Neutre"
+        },
+        "Thaïlande": {
+          "pays": "Thaïlande",
+          "ville": "Bangkok",
+          "pluie_30j_mm": 74.4,
+          "temp_moyenne_c": 29.6,
+          "score_production": 45,
+          "signal_production": "Défavorable"
+        },
+        "Malaisie": {
+          "pays": "Malaisie",
+          "ville": "Kuala Lumpur",
+          "pluie_30j_mm": 418.1,
+          "temp_moyenne_c": 27.1,
+          "score_production": 80,
+          "signal_production": "Favorable"
+        },
+        "Indonésie": {
+          "pays": "Indonésie",
+          "ville": "Jakarta",
+          "pluie_30j_mm": 188.8,
+          "temp_moyenne_c": 29,
+          "score_production": 82,
+          "signal_production": "Favorable"
+        }
+      },
+      "score_offre_mondiale": 64,
+      "signal_offre": "Offre normale — marché équilibré",
+      "source": "Open-Meteo (archive), cumul de pluie du mois",
+      "date_source": "2026-11-29"
+    },
+    "module2_devises": {
+      "USD_CNY": 6.6639,
+      "USD_MYR": 4.1222,
+      "USD_XOF": 599.77,
+      "USD_IDR": 18337,
+      "USD_CHF": 0.8365,
+      "source": "ExchangeRate API (v6)",
+      "date": "2026-11-30",
+      "statut": "ok",
+      "alertes": [],
+      "signal_cny": "Yuan fort (-2.3% vs moyenne 12 mois) — demande soutenue",
+      "signal_myr": "Ringgit faible (+2.36% vs moyenne 12 mois) — export agressif",
+      "ecart_cny_pct": -2.3,
+      "ecart_myr_pct": 2.36,
+      "reference_cny": {
+        "valeur": 6.8205,
+        "serie": "DEXCHUS",
+        "source": "FRED DEXCHUS",
+        "debut": "2025-12-01",
+        "fin": "2026-11-20",
+        "n_obs": 245,
+        "methode": "Moyenne des cotations quotidiennes des 365 derniers jours"
+      },
+      "reference_myr": {
+        "valeur": 4.0273,
+        "serie": "DEXMAUS",
+        "source": "FRED DEXMAUS",
+        "debut": "2025-12-01",
+        "fin": "2026-11-20",
+        "n_obs": 245,
+        "methode": "Moyenne des cotations quotidiennes des 365 derniers jours"
+      }
+    },
+    "module3_demande_aval": {
+      "fred": {
+        "prod_manuf_us": {
+          "serie": "IPMAN",
+          "nom": "Production industrielle US manufacturing",
+          "valeur": 101.7173,
+          "valeur_prec": 101.4384,
+          "variation_pct": 0.27,
+          "date": "2026-10-01"
+        },
+        "ventes_auto_us": {
+          "serie": "TOTALSA",
+          "nom": "Ventes automobiles US (millions/an)",
+          "valeur": 16.058,
+          "valeur_prec": 16.413,
+          "variation_pct": -2.16,
+          "date": "2026-10-01"
+        },
+        "commandes_dur": {
+          "serie": "DGORDER",
+          "nom": "Commandes biens durables US (M USD)",
+          "valeur": 346717,
+          "valeur_prec": 345942,
+          "variation_pct": 0.22,
+          "date": "2026-10-01"
+        },
+        "prod_indus_us": {
+          "serie": "INDPRO",
+          "nom": "Production industrielle US globale",
+          "valeur": 102.2421,
+          "valeur_prec": 102.6785,
+          "variation_pct": -0.43,
+          "date": "2026-10-01"
+        },
+        "imports_chine": {
+          "serie": "XTIMVA01CNM667S",
+          "nom": "Importations Chine (proxy demande)",
+          "valeur": 291540400000,
+          "valeur_prec": 282492000000,
+          "variation_pct": 3.2,
+          "date": "2026-09-01"
+        },
+        "permis_constr": {
+          "serie": "PERMIT",
+          "nom": "Permis construction US",
+          "valeur": 1297,
+          "valeur_prec": 1398,
+          "variation_pct": -7.22,
+          "date": "2026-10-01"
+        }
+      },
+      "confiance_industrie": {
+        "series": {
+          "USA": {
+            "pays": "USA",
+            "serie": "BSCICP02USM460S",
+            "frequence": "mensuelle",
+            "valeur": 11,
+            "unite": "% (solde, CVS)",
+            "periode": "2026-10",
+            "date_source": "2026-10-01",
+            "z_5ans": 1.37,
+            "statut": "derniere_valeur_disponible",
+            "utilise": true,
+            "source": "OCDE, enquêtes de conjoncture, via FRED (BSCICP02USM460S)",
+            "signal": "au-dessus de sa moyenne 5 ans",
+            "n_observations": 60
+          },
+          "Allemagne": {
+            "pays": "Allemagne",
+            "serie": "BSCICP02DEM460S",
+            "frequence": "mensuelle",
+            "valeur": -7.3,
+            "unite": "% (solde, CVS)",
+            "periode": "2026-10",
+            "date_source": "2026-10-01",
+            "z_5ans": 0.11,
+            "statut": "derniere_valeur_disponible",
+            "utilise": true,
+            "source": "OCDE, enquêtes de conjoncture, via FRED (BSCICP02DEM460S)",
+            "signal": "proche de sa moyenne 5 ans",
+            "n_observations": 60
+          },
+          "Chine": {
+            "pays": "Chine",
+            "serie": "CHNBSCICP02STSAM",
+            "frequence": "mensuelle",
+            "valeur": -1.4,
+            "unite": "% (solde, CVS)",
+            "periode": "2026-10",
+            "date_source": "2026-10-01",
+            "z_5ans": -0.4,
+            "statut": "derniere_valeur_disponible",
+            "utilise": true,
+            "source": "OCDE, enquêtes de conjoncture, via FRED (CHNBSCICP02STSAM)",
+            "signal": "proche de sa moyenne 5 ans",
+            "n_observations": 60
+          },
+          "Japon": {
+            "pays": "Japon",
+            "serie": "JPNBSCICP02STSAQ",
+            "frequence": "trimestrielle",
+            "valeur": 19,
+            "unite": "% (solde, CVS)",
+            "periode": "2026-07",
+            "date_source": "2026-07-01",
+            "z_5ans": 2.4,
+            "statut": "perime",
+            "utilise": false,
+            "source": "OCDE, enquêtes de conjoncture, via FRED (JPNBSCICP02STSAQ)",
+            "signal": "périmée (dernière valeur 07/2026)",
+            "n_observations": 20
+          }
+        },
+        "z_moyen": 0.36,
+        "n_utilisees": 3,
+        "methode": "z = (dernière valeur - moyenne 5 ans) / écart-type 5 ans, par pays ; moyenne des z des séries fraîches (< 45 jours après la fin de période)",
+        "source": "OCDE, Business Tendency Surveys (manufacturing), via FRED"
+      },
+      "pmi": {
+        "statut": "retire",
+        "note": "PMI saisi à la main (avril 2026) retiré en v2.3 : remplacé par confiance_industrie (OCDE via FRED)"
+      },
+      "score_demande": 40,
+      "signal_demande": "Demande faible — signal baissier",
+      "n_indicateurs": 4
+    },
+    "module4_stocks": {
+      "statut": "indisponible",
+      "libelle": "Donnée indisponible",
+      "malaisie_tonnes": null,
+      "thailande_tonnes": null,
+      "indonesie_tonnes": null,
+      "ci_tonnes": null,
+      "tendance": null,
+      "derniere_mise_a_jour_connue": null,
+      "sources_a_explorer": [
+        "https://www.lgm.gov.my",
+        "https://www.rubberthai.or.th",
+        "https://apromac.ci"
+      ],
+      "note": "Aucune donnée de stocks mesurée : module retiré du rapport (pas de tendance publiée)."
+    },
+    "module5_shipping": {
+      "bdi_valeur": null,
+      "wti_valeur": 82.24,
+      "wti_date": "2026-11-24",
+      "signal_fret": "Données indisponibles (aucune source datée)",
+      "tarif_ci_eu_usd_tonne": null,
+      "delai_abidjan_rotterdam": null,
+      "statut_fret": "indisponible",
+      "fret": {
+        "BDI": {
+          "indicateur": "BDI",
+          "valeur": null,
+          "unite": null,
+          "date_valeur": null,
+          "source": null,
+          "url": null,
+          "statut": "indisponible",
+          "max_jours": 14
+        },
+        "tarif_ci_ue_usd_t": {
+          "indicateur": "tarif_ci_ue_usd_t",
+          "valeur": null,
+          "unite": null,
+          "date_valeur": null,
+          "source": null,
+          "url": null,
+          "statut": "indisponible",
+          "max_jours": 45
+        },
+        "delai_abidjan_rotterdam_j": {
+          "indicateur": "delai_abidjan_rotterdam_j",
+          "valeur": null,
+          "unite": null,
+          "date_valeur": null,
+          "source": null,
+          "url": null,
+          "statut": "indisponible",
+          "max_jours": 45
+        }
+      },
+      "fichier_saisie": "data/reference/fret.csv",
+      "source": "WTI : FRED DCOILWTICO ; BDI, tarif et délai : saisie datée data/reference/fret.csv"
+    },
+    "module6_terrain_ci": {
+      "statut": "absent",
+      "libelle": "Pas de relevé terrain cette semaine",
+      "note_terrain": "",
+      "sentiment_planteurs": null,
+      "disponibilite_latex": null,
+      "prix_marche_reel_fcfa": null,
+      "date_releve": null,
+      "lieu": null,
+      "source": null,
+      "semaine": 49,
+      "fichier_saisie": "data/reference/terrain_ci.csv",
+      "periode": null,
+      "date_source": null,
+      "unite": "sentiment 1-5",
+      "valeur": null,
+      "nature": "D",
+      "version_methode": "Terrain v1",
+      "date_effet_methode": "2026-11-03"
+    },
+    "module7_geopolitique": {
+      "nb_articles": 1,
+      "statut": "ok",
+      "signal": "Tensions mineures à surveiller",
+      "articles": [
+        {
+          "titre": "Raw rubber export ban under siege: Police, Customs foil suspected illegal exports - TCDA's move to suspend auction raises question",
+          "source": "Graphic Online",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNU3A5YnhYeW93NGhoVW1sZ056TXZPd1UxNDYxdlJiUlg2ZExrTlRHc3RnWkVNR2dIQzJuSndUZTZOSlVoNW84a0txR1dkbm5ZOVpPRWxWN3hmbWVnUHV3UGJvaWJtQTNGX1ZUb3JZak5qSmVJb255MHBaTjVhYWNUdmNQczlBSzVtLVBMREI2WnB4dVd5OWtpU1lwaHJabzF6dEdxRHlpbVhBZHJWVEMxemZGOUU4ZGF3cWljdml4eGthTGtOU2RBenhhUWpzaVBGdGUzWWhyT2o1QVVEcHhKRllkN3VOOFpzVUtLZmtadlVscGhLVFB2UVYzUGtRb0VqM2YyWVJMcmZEMGRlaGJfTGlBVE8?oc=5",
+          "date": "2026-11-26"
+        }
+      ],
+      "source": "Actualités de la semaine (script 02, flux RSS), titres marqués « tension »",
+      "date_debut": "2026-11-23",
+      "date_fin": "2026-11-30"
+    },
+    "pre_rsi": {
+      "score": 52,
+      "publie": true,
+      "n_disponibles": 4,
+      "min_composantes": 3,
+      "scores": {
+        "meteo": 50,
+        "devises": 70,
+        "demande": 40,
+        "terrain": null,
+        "geo": 50
+      },
+      "poids_nominaux": {
+        "meteo": 0.25,
+        "devises": 0.2,
+        "demande": 0.25,
+        "terrain": 0.15,
+        "geo": 0.15
+      },
+      "poids_effectifs": {
+        "meteo": 0.2941,
+        "devises": 0.2353,
+        "demande": 0.2941,
+        "terrain": 0,
+        "geo": 0.1765
+      },
+      "contributions": {
+        "meteo": 14.71,
+        "devises": 16.47,
+        "demande": 11.76,
+        "terrain": null,
+        "geo": 8.82
+      },
+      "sens": {
+        "meteo": "neutre",
+        "devises": "hausse",
+        "demande": "baisse",
+        "terrain": null,
+        "geo": "neutre"
+      },
+      "composantes_absentes": "terrain",
+      "signal": "Neutre — marché équilibré",
+      "signal_en": "Neutral — balanced market",
+      "raison_non_publie": null,
+      "valeur": 52,
+      "unite": "score 0-100 (> 55 haussier, < 45 baissier)",
+      "periode": "2026-W49",
+      "source": "Calcul RubberSignal Technologies (modules 1, 2, 3, 6, 7 de ce fichier)",
+      "date_source": "2026-11-30",
+      "publiable": true,
+      "methode": "Somme pondérée des composantes disponibles (scores orientés prix), divisée par la somme de leurs poids ; poids nominaux météo 25 %, devises 20 %, demande 25 %, terrain 15 %, géopolitique 15 % (non backtestés) ; non publié sous 3 composantes. Analyse, pas un indice de prix.",
+      "nature": "E",
+      "version_methode": "Pré-RSI v2.1",
+      "date_effet_methode": "2026-11-18"
+    }
+  },
+  "monte_carlo": {
+    "disponible": true,
+    "meta": {
+      "date_simulation": "2026-11-30",
+      "semaine": 49,
+      "annee": 2026,
+      "n_simulations": 10000,
+      "modele": "GBM sans derive (fourchette de volatilite) — Thompson (2000)",
+      "prix_depart": 2.55,
+      "depart": {
+        "valeur": 2.55,
+        "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+        "date": "2026-10",
+        "serie": "BM_TSR20",
+        "type": "moyenne mensuelle Banque mondiale"
+      },
+      "volatilite_an": 0.1588,
+      "volatilite_an_pct": 15.9,
+      "volatilite_estimation": {
+        "volatilite_annuelle": 0.1588,
+        "derive_annuelle_estimee": 0.0776,
+        "erreur_type_derive": 0.071,
+        "n_rendements": 60,
+        "periode_debut": "2021-10",
+        "periode_fin": "2026-10",
+        "methode": "Ecart-type des rendements logarithmiques mensuels x sqrt(12), 60 rendements de 2021-10 a 2026-10 (mois consecutifs uniquement)",
+        "serie": "Banque mondiale, Pink Sheet TSR20 (prix$historique_bm)",
+        "fenetre_mois": 60
+      },
+      "derive_utilisee": 0,
+      "derive_note": "Derive estimee conservee pour information, non utilisee : resultat presente comme fourchette de volatilite, pas comme prevision directionnelle",
+      "publier_sources_sous_licence": false
+    },
+    "valeur": 0.1588,
+    "unite": "volatilite annuelle (fraction)",
+    "periode": "2021-10/2026-10",
+    "source": "Calcul RubberSignal Technologies sur Banque mondiale Pink Sheet TSR20",
+    "date_source": "2026-11-30",
+    "resultats": {
+      "S4": {
+        "horizon_sem": 4,
+        "date_horizon": "2026-12-28",
+        "prix_depart": 2.55,
+        "p05": 2.369,
+        "p10": 2.409,
+        "p25": 2.474,
+        "p50": 2.551,
+        "p75": 2.626,
+        "p90": 2.699,
+        "p95": 2.742,
+        "bas80_pct": -5.5,
+        "haut80_pct": 5.8,
+        "scenario_bear": 2.409,
+        "scenario_base": 2.551,
+        "scenario_bull": 2.699
+      },
+      "S8": {
+        "horizon_sem": 8,
+        "date_horizon": "2027-01-25",
+        "prix_depart": 2.55,
+        "p05": 2.3,
+        "p10": 2.353,
+        "p25": 2.444,
+        "p50": 2.548,
+        "p75": 2.659,
+        "p90": 2.76,
+        "p95": 2.824,
+        "bas80_pct": -7.7,
+        "haut80_pct": 8.2,
+        "scenario_bear": 2.353,
+        "scenario_base": 2.548,
+        "scenario_bull": 2.76
+      },
+      "S12": {
+        "horizon_sem": 12,
+        "date_horizon": "2027-02-22",
+        "prix_depart": 2.55,
+        "p05": 2.248,
+        "p10": 2.312,
+        "p25": 2.419,
+        "p50": 2.547,
+        "p75": 2.683,
+        "p90": 2.812,
+        "p95": 2.886,
+        "bas80_pct": -9.3,
+        "haut80_pct": 10.3,
+        "scenario_bear": 2.312,
+        "scenario_base": 2.547,
+        "scenario_bull": 2.812
+      },
+      "S26": {
+        "horizon_sem": 26,
+        "date_horizon": "2027-05-31",
+        "prix_depart": 2.55,
+        "p05": 2.117,
+        "p10": 2.205,
+        "p25": 2.361,
+        "p50": 2.547,
+        "p75": 2.745,
+        "p90": 2.94,
+        "p95": 3.069,
+        "bas80_pct": -13.5,
+        "haut80_pct": 15.3,
+        "scenario_bear": 2.205,
+        "scenario_base": 2.547,
+        "scenario_bull": 2.94
+      }
+    },
+    "texte_fr": "### 📏 Fourchette de volatilité TSR20 — 10 000 simulations\n\n*Ce n'est pas une prévision de hausse ou de baisse : la simulation est centrée sur le prix de départ (sans tendance) et montre l'amplitude des variations compatible avec la volatilité historique.*\n\n| Horizon | Borne basse (10 %) | Médiane | Borne haute (90 %) |\n|---|---|---|---|\n| 4 semaines | 2.409 USD/kg (-5.5 %) | 2.551 USD/kg | 2.699 USD/kg (+5.8 %) |\n| 12 semaines | 2.312 USD/kg (-9.3 %) | 2.547 USD/kg | 2.812 USD/kg (+10.3 %) |\n| 26 semaines | 2.205 USD/kg (-13.5 %) | 2.547 USD/kg | 2.940 USD/kg (+15.3 %) |\n\n> *Volatilité annuelle 15.9 %, estimée sur 60 rendements mensuels (logarithmiques) du TSR20 Banque mondiale, de octobre 2021 à octobre 2026. Point de départ : 2.55 USD/kg (moyenne mensuelle Banque mondiale, Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20), octobre 2026). Modèle : mouvement brownien géométrique sans dérive (Thompson, 2000). Nature : E (estimation calculée) — Volatilité v1. Ne constitue pas un conseil en investissement.*\n\n",
+    "texte_en": "### 📏 TSR20 volatility range — 10,000 simulations\n\n*This is not a forecast of a rise or a fall: the simulation is centred on the starting price (no trend) and shows the range of moves consistent with historical volatility.*\n\n| Horizon | Lower bound (10%) | Median | Upper bound (90%) |\n|---|---|---|---|\n| 4 weeks | 2.409 USD/kg (-5.5%) | 2.551 USD/kg | 2.699 USD/kg (+5.8%) |\n| 12 weeks | 2.312 USD/kg (-9.3%) | 2.547 USD/kg | 2.812 USD/kg (+10.3%) |\n| 26 weeks | 2.205 USD/kg (-13.5%) | 2.547 USD/kg | 2.940 USD/kg (+15.3%) |\n\n> *Annual volatility 15.9%, estimated on 60 monthly log returns of the World Bank TSR20, from October 2021 to October 2026. Starting point: 2.55 USD/kg (World Bank monthly average, Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20), October 2026). Model: geometric Brownian motion without drift (Thompson, 2000). Nature: E (calculated estimate) — Volatilité v1. Not investment advice.*\n\n",
+    "scenarios_meteo": {
+      "publie": false,
+      "statut": "retire",
+      "note": "Elasticite -0.40 et chocs d'offre sans source : scenarios retires du rapport (v2.0)"
+    },
+    "nature": "E",
+    "version_methode": "Volatilité v1",
+    "date_effet_methode": "2026-11-03",
+    "bootstrap_rsi": {
+      "disponible": true,
+      "n_bootstrap": 5000,
+      "pre_rsi_central": 52,
+      "ic80_bas": 46.3,
+      "ic80_haut": 57.1,
+      "ic90_bas": 44.7,
+      "ic90_haut": 58.6,
+      "classe_centrale": "neutre",
+      "pct_meme_classe": 72.5,
+      "composantes": {
+        "meteo": 50,
+        "devises": 70,
+        "demande": 40,
+        "terrain": null,
+        "geo": 50
+      },
+      "poids_effectifs": {
+        "meteo": 0.2941,
+        "devises": 0.2353,
+        "demande": 0.2941,
+        "terrain": 0,
+        "geo": 0.1765
+      },
+      "incertitudes": {
+        "meteo": 8,
+        "devises": 5,
+        "demande": 10,
+        "terrain": 12,
+        "geo": 8
+      },
+      "statut_incertitudes": "hypothese_de_travail_non_calibree",
+      "texte_fr": "### 🎯 Sensibilité du Pré-RSI (hypothèse de travail non calibrée)\n\n| Indicateur | Valeur |\n|---|---|\n| Pré-RSI central | 52 / 100 |\n| Intervalle 80 % | [46.3 – 57.1] |\n| Intervalle 90 % | [44.7 – 58.6] |\n| Tirages gardant le même classement (neutre) | 72.5 % |\n\n> *5000 tirages : chaque composante disponible est perturbée d'un bruit gaussien dont l'amplitude (météo ±8, devises ±5, demande ±10, terrain ±12, géopolitique ±8 points) est une hypothèse de travail non calibrée. Ce n'est pas une mesure de fiabilité statistique.*\n\n",
+      "texte_en": "### 🎯 Pre-RSI sensitivity (uncalibrated working assumption)\n\n| Indicator | Value |\n|---|---|\n| Central Pre-RSI | 52 / 100 |\n| 80% interval | [46.3 – 57.1] |\n| 90% interval | [44.7 – 58.6] |\n| Draws keeping the same class (neutral) | 72.5% |\n\n> *5000 draws: each available component is perturbed by Gaussian noise whose size (weather ±8, currencies ±5, demand ±10, field ±12, geopolitics ±8 points) is an uncalibrated working assumption. This is not a measure of statistical reliability.*\n\n"
+    }
+  },
+  "rapi_ci": {
+    "statut": "ok",
+    "nouvelle_extraction": true,
+    "valeurs_issues_de": "API Eurostat du jour",
+    "date_extraction_valeurs": "2026-11-30",
+    "version_methode": "RAPI-CI v1",
+    "date_effet_methode": "2026-11-03",
+    "source": "Eurostat Comext (DS-045409)",
+    "produit": "NC 4001 22 00 : caoutchouc naturel techniquement specifie (TSNR)",
+    "declarant": "UE (code API : EU)",
+    "flux": "importations",
+    "partenaire": "CI",
+    "partenaires_asie": [
+      "TH",
+      "ID",
+      "MY",
+      "VN"
+    ],
+    "url_source": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+    "date_maj_eurostat": "2026-11-13",
+    "updated_eurostat": "2026-11-13T11:00:00+0100",
+    "derniere_periode": "2026-09",
+    "statut_fraicheur": "derniere_valeur_disponible",
+    "age_jours_maj_eurostat": 17,
+    "age_jours_fin_periode": 61,
+    "fichier_brut": "data/raw/comext_20261130.json",
+    "taux_change": {
+      "source_principale": "BCE, moyenne mensuelle du taux de reference USD/EUR (EXR.M.USD.EUR.SP00.A)",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/M.USD.EUR.SP00.A",
+      "source_secondaire": "FRED EXUSEU (Federal Reserve), utilisee seulement si la BCE echoue",
+      "secondaire_utilise": false
+    },
+    "seuils": {
+      "faible_liquidite_t": 5000,
+      "variation_pct": 15
+    },
+    "nature": {
+      "prix_cif": "T",
+      "decote": "E",
+      "volume": "T"
+    },
+    "publiable": true,
+    "licence": "Eurostat : reutilisation libre avec mention de la source (decision 2011/833/UE)",
+    "mois": [
+      {
+        "periode": "2025-10",
+        "volume_ci_t": 41231,
+        "ci_eur_kg": 1.625,
+        "ci_usd_kg": 1.89,
+        "asie_eur_kg": 1.795,
+        "asie_usd_kg": 2.088,
+        "decote_pct": -9.5,
+        "taux_usd_eur": 1.163,
+        "taux_source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+        "taux_source_secondaire": false,
+        "variation_ci_pct": -1,
+        "faible_liquidite": false,
+        "alerte_variation": false,
+        "revise": false,
+        "asie_complet": true,
+        "asie_manquants": [],
+        "bm_tsr20_usd_kg": 1.71,
+        "ecart_ci_bm_pct": 10.5,
+        "fiches": {
+          "volume_ci": {
+            "valeur": 41231,
+            "unite": "t",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Quantite declaree (100 kg) / 10",
+            "periode": "2025-10",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_eur_kg": {
+            "valeur": 1.625,
+            "unite": "EUR/kg",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Valeur declaree (EUR) / (quantite en 100 kg x 100)",
+            "periode": "2025-10",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_usd_kg": {
+            "valeur": 1.89,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "EUR/kg x taux USD/EUR moyen du mois",
+            "periode": "2025-10",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "asie_usd_kg": {
+            "valeur": 2.088,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "Somme des valeurs / somme des quantites (TH, ID, MY, VN) x taux USD/EUR moyen du mois",
+            "periode": "2025-10",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "decote_ci_asie_pct": {
+            "valeur": -9.5,
+            "unite": "%",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "(prix CIF UE CI / composite Asie - 1) x 100, calcule en EUR/kg",
+            "periode": "2025-10",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "E",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "bm_tsr20": {
+            "valeur": 1.71,
+            "unite": "USD/kg",
+            "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+            "date_source": "2025-10-01",
+            "methode": "Moyenne mensuelle Banque mondiale du meme mois (comparaison, hors indice)",
+            "periode": "2025-10",
+            "nature": "T",
+            "version_methode": "Références mensuelles v1",
+            "date_effet_methode": "2026-11-03"
+          }
+        }
+      },
+      {
+        "periode": "2025-11",
+        "volume_ci_t": 35086,
+        "ci_eur_kg": 1.708,
+        "ci_usd_kg": 1.975,
+        "asie_eur_kg": 1.832,
+        "asie_usd_kg": 2.118,
+        "decote_pct": -6.8,
+        "taux_usd_eur": 1.156,
+        "taux_source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+        "taux_source_secondaire": false,
+        "variation_ci_pct": 5.1,
+        "faible_liquidite": false,
+        "alerte_variation": false,
+        "revise": false,
+        "asie_complet": true,
+        "asie_manquants": [],
+        "bm_tsr20_usd_kg": 1.71,
+        "ecart_ci_bm_pct": 15.5,
+        "fiches": {
+          "volume_ci": {
+            "valeur": 35086,
+            "unite": "t",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Quantite declaree (100 kg) / 10",
+            "periode": "2025-11",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_eur_kg": {
+            "valeur": 1.708,
+            "unite": "EUR/kg",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Valeur declaree (EUR) / (quantite en 100 kg x 100)",
+            "periode": "2025-11",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_usd_kg": {
+            "valeur": 1.975,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "EUR/kg x taux USD/EUR moyen du mois",
+            "periode": "2025-11",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "asie_usd_kg": {
+            "valeur": 2.118,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "Somme des valeurs / somme des quantites (TH, ID, MY, VN) x taux USD/EUR moyen du mois",
+            "periode": "2025-11",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "decote_ci_asie_pct": {
+            "valeur": -6.8,
+            "unite": "%",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "(prix CIF UE CI / composite Asie - 1) x 100, calcule en EUR/kg",
+            "periode": "2025-11",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "E",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "bm_tsr20": {
+            "valeur": 1.71,
+            "unite": "USD/kg",
+            "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+            "date_source": "2025-11-01",
+            "methode": "Moyenne mensuelle Banque mondiale du meme mois (comparaison, hors indice)",
+            "periode": "2025-11",
+            "nature": "T",
+            "version_methode": "Références mensuelles v1",
+            "date_effet_methode": "2026-11-03"
+          }
+        }
+      },
+      {
+        "periode": "2025-12",
+        "volume_ci_t": 23051,
+        "ci_eur_kg": 1.745,
+        "ci_usd_kg": 2.043,
+        "asie_eur_kg": 1.858,
+        "asie_usd_kg": 2.175,
+        "decote_pct": -6.1,
+        "taux_usd_eur": 1.1709,
+        "taux_source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+        "taux_source_secondaire": false,
+        "variation_ci_pct": 2.1,
+        "faible_liquidite": false,
+        "alerte_variation": false,
+        "revise": false,
+        "asie_complet": true,
+        "asie_manquants": [],
+        "bm_tsr20_usd_kg": 1.74,
+        "ecart_ci_bm_pct": 17.4,
+        "fiches": {
+          "volume_ci": {
+            "valeur": 23051,
+            "unite": "t",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Quantite declaree (100 kg) / 10",
+            "periode": "2025-12",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_eur_kg": {
+            "valeur": 1.745,
+            "unite": "EUR/kg",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Valeur declaree (EUR) / (quantite en 100 kg x 100)",
+            "periode": "2025-12",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_usd_kg": {
+            "valeur": 2.043,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "EUR/kg x taux USD/EUR moyen du mois",
+            "periode": "2025-12",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "asie_usd_kg": {
+            "valeur": 2.175,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "Somme des valeurs / somme des quantites (TH, ID, MY, VN) x taux USD/EUR moyen du mois",
+            "periode": "2025-12",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "decote_ci_asie_pct": {
+            "valeur": -6.1,
+            "unite": "%",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "(prix CIF UE CI / composite Asie - 1) x 100, calcule en EUR/kg",
+            "periode": "2025-12",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "E",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "bm_tsr20": {
+            "valeur": 1.74,
+            "unite": "USD/kg",
+            "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+            "date_source": "2025-12-01",
+            "methode": "Moyenne mensuelle Banque mondiale du meme mois (comparaison, hors indice)",
+            "periode": "2025-12",
+            "nature": "T",
+            "version_methode": "Références mensuelles v1",
+            "date_effet_methode": "2026-11-03"
+          }
+        }
+      },
+      {
+        "periode": "2026-01",
+        "volume_ci_t": 19227,
+        "ci_eur_kg": 1.754,
+        "ci_usd_kg": 2.058,
+        "asie_eur_kg": 1.875,
+        "asie_usd_kg": 2.2,
+        "decote_pct": -6.5,
+        "taux_usd_eur": 1.1738,
+        "taux_source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+        "taux_source_secondaire": false,
+        "variation_ci_pct": 0.5,
+        "faible_liquidite": false,
+        "alerte_variation": false,
+        "revise": true,
+        "asie_complet": true,
+        "asie_manquants": [],
+        "bm_tsr20_usd_kg": 1.84,
+        "ecart_ci_bm_pct": 11.9,
+        "fiches": {
+          "volume_ci": {
+            "valeur": 19227,
+            "unite": "t",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Quantite declaree (100 kg) / 10",
+            "periode": "2026-01",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_eur_kg": {
+            "valeur": 1.754,
+            "unite": "EUR/kg",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Valeur declaree (EUR) / (quantite en 100 kg x 100)",
+            "periode": "2026-01",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_usd_kg": {
+            "valeur": 2.058,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "EUR/kg x taux USD/EUR moyen du mois",
+            "periode": "2026-01",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "asie_usd_kg": {
+            "valeur": 2.2,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "Somme des valeurs / somme des quantites (TH, ID, MY, VN) x taux USD/EUR moyen du mois",
+            "periode": "2026-01",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "decote_ci_asie_pct": {
+            "valeur": -6.5,
+            "unite": "%",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "(prix CIF UE CI / composite Asie - 1) x 100, calcule en EUR/kg",
+            "periode": "2026-01",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "E",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "bm_tsr20": {
+            "valeur": 1.84,
+            "unite": "USD/kg",
+            "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+            "date_source": "2026-01-01",
+            "methode": "Moyenne mensuelle Banque mondiale du meme mois (comparaison, hors indice)",
+            "periode": "2026-01",
+            "nature": "T",
+            "version_methode": "Références mensuelles v1",
+            "date_effet_methode": "2026-11-03"
+          }
+        }
+      },
+      {
+        "periode": "2026-02",
+        "volume_ci_t": 19527,
+        "ci_eur_kg": 1.756,
+        "ci_usd_kg": 2.076,
+        "asie_eur_kg": 1.88,
+        "asie_usd_kg": 2.222,
+        "decote_pct": -6.6,
+        "taux_usd_eur": 1.1824,
+        "taux_source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+        "taux_source_secondaire": false,
+        "variation_ci_pct": 0.1,
+        "faible_liquidite": false,
+        "alerte_variation": false,
+        "revise": true,
+        "asie_complet": true,
+        "asie_manquants": [],
+        "bm_tsr20_usd_kg": 1.93,
+        "ecart_ci_bm_pct": 7.6,
+        "fiches": {
+          "volume_ci": {
+            "valeur": 19527,
+            "unite": "t",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Quantite declaree (100 kg) / 10",
+            "periode": "2026-02",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_eur_kg": {
+            "valeur": 1.756,
+            "unite": "EUR/kg",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Valeur declaree (EUR) / (quantite en 100 kg x 100)",
+            "periode": "2026-02",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_usd_kg": {
+            "valeur": 2.076,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "EUR/kg x taux USD/EUR moyen du mois",
+            "periode": "2026-02",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "asie_usd_kg": {
+            "valeur": 2.222,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "Somme des valeurs / somme des quantites (TH, ID, MY, VN) x taux USD/EUR moyen du mois",
+            "periode": "2026-02",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "decote_ci_asie_pct": {
+            "valeur": -6.6,
+            "unite": "%",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "(prix CIF UE CI / composite Asie - 1) x 100, calcule en EUR/kg",
+            "periode": "2026-02",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "E",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "bm_tsr20": {
+            "valeur": 1.93,
+            "unite": "USD/kg",
+            "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+            "date_source": "2026-02-01",
+            "methode": "Moyenne mensuelle Banque mondiale du meme mois (comparaison, hors indice)",
+            "periode": "2026-02",
+            "nature": "T",
+            "version_methode": "Références mensuelles v1",
+            "date_effet_methode": "2026-11-03"
+          }
+        }
+      },
+      {
+        "periode": "2026-03",
+        "volume_ci_t": 27989,
+        "ci_eur_kg": 1.739,
+        "ci_usd_kg": 2.01,
+        "asie_eur_kg": 1.857,
+        "asie_usd_kg": 2.146,
+        "decote_pct": -6.3,
+        "taux_usd_eur": 1.1558,
+        "taux_source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+        "taux_source_secondaire": false,
+        "variation_ci_pct": -1,
+        "faible_liquidite": false,
+        "alerte_variation": false,
+        "revise": true,
+        "asie_complet": true,
+        "asie_manquants": [],
+        "bm_tsr20_usd_kg": 1.95,
+        "ecart_ci_bm_pct": 3.1,
+        "fiches": {
+          "volume_ci": {
+            "valeur": 27989,
+            "unite": "t",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Quantite declaree (100 kg) / 10",
+            "periode": "2026-03",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_eur_kg": {
+            "valeur": 1.739,
+            "unite": "EUR/kg",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Valeur declaree (EUR) / (quantite en 100 kg x 100)",
+            "periode": "2026-03",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_usd_kg": {
+            "valeur": 2.01,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "EUR/kg x taux USD/EUR moyen du mois",
+            "periode": "2026-03",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "asie_usd_kg": {
+            "valeur": 2.146,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "Somme des valeurs / somme des quantites (TH, ID, MY, VN) x taux USD/EUR moyen du mois",
+            "periode": "2026-03",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "decote_ci_asie_pct": {
+            "valeur": -6.3,
+            "unite": "%",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "(prix CIF UE CI / composite Asie - 1) x 100, calcule en EUR/kg",
+            "periode": "2026-03",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "E",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "bm_tsr20": {
+            "valeur": 1.95,
+            "unite": "USD/kg",
+            "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+            "date_source": "2026-03-01",
+            "methode": "Moyenne mensuelle Banque mondiale du meme mois (comparaison, hors indice)",
+            "periode": "2026-03",
+            "nature": "T",
+            "version_methode": "Références mensuelles v1",
+            "date_effet_methode": "2026-11-03"
+          }
+        }
+      },
+      {
+        "periode": "2026-04",
+        "volume_ci_t": 33696,
+        "ci_eur_kg": 1.837,
+        "ci_usd_kg": 2.15,
+        "asie_eur_kg": 1.925,
+        "asie_usd_kg": 2.253,
+        "decote_pct": -4.6,
+        "taux_usd_eur": 1.1706,
+        "taux_source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+        "taux_source_secondaire": false,
+        "variation_ci_pct": 5.6,
+        "faible_liquidite": false,
+        "alerte_variation": false,
+        "revise": true,
+        "asie_complet": true,
+        "asie_manquants": [],
+        "bm_tsr20_usd_kg": 2.06,
+        "ecart_ci_bm_pct": 4.4,
+        "fiches": {
+          "volume_ci": {
+            "valeur": 33696,
+            "unite": "t",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Quantite declaree (100 kg) / 10",
+            "periode": "2026-04",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_eur_kg": {
+            "valeur": 1.837,
+            "unite": "EUR/kg",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Valeur declaree (EUR) / (quantite en 100 kg x 100)",
+            "periode": "2026-04",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_usd_kg": {
+            "valeur": 2.15,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "EUR/kg x taux USD/EUR moyen du mois",
+            "periode": "2026-04",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "asie_usd_kg": {
+            "valeur": 2.253,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "Somme des valeurs / somme des quantites (TH, ID, MY, VN) x taux USD/EUR moyen du mois",
+            "periode": "2026-04",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "decote_ci_asie_pct": {
+            "valeur": -4.6,
+            "unite": "%",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "(prix CIF UE CI / composite Asie - 1) x 100, calcule en EUR/kg",
+            "periode": "2026-04",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "E",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "bm_tsr20": {
+            "valeur": 2.06,
+            "unite": "USD/kg",
+            "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+            "date_source": "2026-04-01",
+            "methode": "Moyenne mensuelle Banque mondiale du meme mois (comparaison, hors indice)",
+            "periode": "2026-04",
+            "nature": "T",
+            "version_methode": "Références mensuelles v1",
+            "date_effet_methode": "2026-11-03"
+          }
+        }
+      },
+      {
+        "periode": "2026-05",
+        "volume_ci_t": 31384,
+        "ci_eur_kg": 1.815,
+        "ci_usd_kg": 2.119,
+        "asie_eur_kg": 1.982,
+        "asie_usd_kg": 2.313,
+        "decote_pct": -8.4,
+        "taux_usd_eur": 1.1673,
+        "taux_source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+        "taux_source_secondaire": false,
+        "variation_ci_pct": -1.2,
+        "faible_liquidite": false,
+        "alerte_variation": false,
+        "revise": true,
+        "asie_complet": true,
+        "asie_manquants": [],
+        "bm_tsr20_usd_kg": 2.21,
+        "ecart_ci_bm_pct": -4.1,
+        "fiches": {
+          "volume_ci": {
+            "valeur": 31384,
+            "unite": "t",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Quantite declaree (100 kg) / 10",
+            "periode": "2026-05",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_eur_kg": {
+            "valeur": 1.815,
+            "unite": "EUR/kg",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Valeur declaree (EUR) / (quantite en 100 kg x 100)",
+            "periode": "2026-05",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_usd_kg": {
+            "valeur": 2.119,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "EUR/kg x taux USD/EUR moyen du mois",
+            "periode": "2026-05",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "asie_usd_kg": {
+            "valeur": 2.313,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "Somme des valeurs / somme des quantites (TH, ID, MY, VN) x taux USD/EUR moyen du mois",
+            "periode": "2026-05",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "decote_ci_asie_pct": {
+            "valeur": -8.4,
+            "unite": "%",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "(prix CIF UE CI / composite Asie - 1) x 100, calcule en EUR/kg",
+            "periode": "2026-05",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "E",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "bm_tsr20": {
+            "valeur": 2.21,
+            "unite": "USD/kg",
+            "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+            "date_source": "2026-05-01",
+            "methode": "Moyenne mensuelle Banque mondiale du meme mois (comparaison, hors indice)",
+            "periode": "2026-05",
+            "nature": "T",
+            "version_methode": "Références mensuelles v1",
+            "date_effet_methode": "2026-11-03"
+          }
+        }
+      },
+      {
+        "periode": "2026-06",
+        "volume_ci_t": 30589,
+        "ci_eur_kg": 1.9,
+        "ci_usd_kg": 2.188,
+        "asie_eur_kg": 2.017,
+        "asie_usd_kg": 2.324,
+        "decote_pct": -5.8,
+        "taux_usd_eur": 1.1518,
+        "taux_source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+        "taux_source_secondaire": false,
+        "variation_ci_pct": 4.7,
+        "faible_liquidite": false,
+        "alerte_variation": false,
+        "revise": false,
+        "asie_complet": true,
+        "asie_manquants": [],
+        "bm_tsr20_usd_kg": 2.25,
+        "ecart_ci_bm_pct": -2.8,
+        "fiches": {
+          "volume_ci": {
+            "valeur": 30589,
+            "unite": "t",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Quantite declaree (100 kg) / 10",
+            "periode": "2026-06",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_eur_kg": {
+            "valeur": 1.9,
+            "unite": "EUR/kg",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Valeur declaree (EUR) / (quantite en 100 kg x 100)",
+            "periode": "2026-06",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_usd_kg": {
+            "valeur": 2.188,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "EUR/kg x taux USD/EUR moyen du mois",
+            "periode": "2026-06",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "asie_usd_kg": {
+            "valeur": 2.324,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "Somme des valeurs / somme des quantites (TH, ID, MY, VN) x taux USD/EUR moyen du mois",
+            "periode": "2026-06",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "decote_ci_asie_pct": {
+            "valeur": -5.8,
+            "unite": "%",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "(prix CIF UE CI / composite Asie - 1) x 100, calcule en EUR/kg",
+            "periode": "2026-06",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "E",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "bm_tsr20": {
+            "valeur": 2.25,
+            "unite": "USD/kg",
+            "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+            "date_source": "2026-06-01",
+            "methode": "Moyenne mensuelle Banque mondiale du meme mois (comparaison, hors indice)",
+            "periode": "2026-06",
+            "nature": "T",
+            "version_methode": "Références mensuelles v1",
+            "date_effet_methode": "2026-11-03"
+          }
+        }
+      },
+      {
+        "periode": "2026-07",
+        "volume_ci_t": 31012,
+        "ci_eur_kg": 1.934,
+        "ci_usd_kg": 2.208,
+        "asie_eur_kg": 2.092,
+        "asie_usd_kg": 2.389,
+        "decote_pct": -7.6,
+        "taux_usd_eur": 1.1417,
+        "taux_source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+        "taux_source_secondaire": false,
+        "variation_ci_pct": 1.8,
+        "faible_liquidite": false,
+        "alerte_variation": false,
+        "revise": false,
+        "asie_complet": true,
+        "asie_manquants": [],
+        "bm_tsr20_usd_kg": 2.14,
+        "ecart_ci_bm_pct": 3.2,
+        "fiches": {
+          "volume_ci": {
+            "valeur": 31012,
+            "unite": "t",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Quantite declaree (100 kg) / 10",
+            "periode": "2026-07",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_eur_kg": {
+            "valeur": 1.934,
+            "unite": "EUR/kg",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Valeur declaree (EUR) / (quantite en 100 kg x 100)",
+            "periode": "2026-07",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_usd_kg": {
+            "valeur": 2.208,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "EUR/kg x taux USD/EUR moyen du mois",
+            "periode": "2026-07",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "asie_usd_kg": {
+            "valeur": 2.389,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "Somme des valeurs / somme des quantites (TH, ID, MY, VN) x taux USD/EUR moyen du mois",
+            "periode": "2026-07",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "decote_ci_asie_pct": {
+            "valeur": -7.6,
+            "unite": "%",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "(prix CIF UE CI / composite Asie - 1) x 100, calcule en EUR/kg",
+            "periode": "2026-07",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "E",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "bm_tsr20": {
+            "valeur": 2.14,
+            "unite": "USD/kg",
+            "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+            "date_source": "2026-07-01",
+            "methode": "Moyenne mensuelle Banque mondiale du meme mois (comparaison, hors indice)",
+            "periode": "2026-07",
+            "nature": "T",
+            "version_methode": "Références mensuelles v1",
+            "date_effet_methode": "2026-11-03"
+          }
+        }
+      },
+      {
+        "periode": "2026-08",
+        "volume_ci_t": 29721,
+        "ci_eur_kg": 2.084,
+        "ci_usd_kg": 2.416,
+        "asie_eur_kg": 2.256,
+        "asie_usd_kg": 2.616,
+        "decote_pct": -7.6,
+        "taux_usd_eur": 1.1593,
+        "taux_source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+        "taux_source_secondaire": false,
+        "variation_ci_pct": 7.8,
+        "faible_liquidite": false,
+        "alerte_variation": false,
+        "revise": true,
+        "asie_complet": true,
+        "asie_manquants": [],
+        "bm_tsr20_usd_kg": 2.24,
+        "ecart_ci_bm_pct": 7.9,
+        "fiches": {
+          "volume_ci": {
+            "valeur": 29721,
+            "unite": "t",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Quantite declaree (100 kg) / 10",
+            "periode": "2026-08",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_eur_kg": {
+            "valeur": 2.084,
+            "unite": "EUR/kg",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Valeur declaree (EUR) / (quantite en 100 kg x 100)",
+            "periode": "2026-08",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_usd_kg": {
+            "valeur": 2.416,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "EUR/kg x taux USD/EUR moyen du mois",
+            "periode": "2026-08",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "asie_usd_kg": {
+            "valeur": 2.616,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "Somme des valeurs / somme des quantites (TH, ID, MY, VN) x taux USD/EUR moyen du mois",
+            "periode": "2026-08",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "decote_ci_asie_pct": {
+            "valeur": -7.6,
+            "unite": "%",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "(prix CIF UE CI / composite Asie - 1) x 100, calcule en EUR/kg",
+            "periode": "2026-08",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "E",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "bm_tsr20": {
+            "valeur": 2.24,
+            "unite": "USD/kg",
+            "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+            "date_source": "2026-08-01",
+            "methode": "Moyenne mensuelle Banque mondiale du meme mois (comparaison, hors indice)",
+            "periode": "2026-08",
+            "nature": "T",
+            "version_methode": "Références mensuelles v1",
+            "date_effet_methode": "2026-11-03"
+          }
+        }
+      },
+      {
+        "periode": "2026-09",
+        "volume_ci_t": 34459,
+        "ci_eur_kg": 2.091,
+        "ci_usd_kg": 2.407,
+        "asie_eur_kg": 2.309,
+        "asie_usd_kg": 2.658,
+        "decote_pct": -9.4,
+        "taux_usd_eur": 1.1513,
+        "taux_source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+        "taux_source_secondaire": false,
+        "variation_ci_pct": 0.3,
+        "faible_liquidite": false,
+        "alerte_variation": false,
+        "revise": false,
+        "asie_complet": true,
+        "asie_manquants": [],
+        "bm_tsr20_usd_kg": 2.41,
+        "ecart_ci_bm_pct": -0.1,
+        "fiches": {
+          "volume_ci": {
+            "valeur": 34459,
+            "unite": "t",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Quantite declaree (100 kg) / 10",
+            "periode": "2026-09",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_eur_kg": {
+            "valeur": 2.091,
+            "unite": "EUR/kg",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "Valeur declaree (EUR) / (quantite en 100 kg x 100)",
+            "periode": "2026-09",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "ci_usd_kg": {
+            "valeur": 2.407,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "EUR/kg x taux USD/EUR moyen du mois",
+            "periode": "2026-09",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "asie_usd_kg": {
+            "valeur": 2.658,
+            "unite": "USD/kg",
+            "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+            "date_source": "2026-11-13",
+            "methode": "Somme des valeurs / somme des quantites (TH, ID, MY, VN) x taux USD/EUR moyen du mois",
+            "periode": "2026-09",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "taux_source_secondaire": false,
+            "nature": "T",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "decote_ci_asie_pct": {
+            "valeur": -9.4,
+            "unite": "%",
+            "source": "Eurostat Comext (DS-045409)",
+            "date_source": "2026-11-13",
+            "methode": "(prix CIF UE CI / composite Asie - 1) x 100, calcule en EUR/kg",
+            "periode": "2026-09",
+            "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+            "publiable": true,
+            "nature": "E",
+            "version_methode": "RAPI-CI v1",
+            "date_effet_methode": "2026-11-03"
+          },
+          "bm_tsr20": {
+            "valeur": 2.41,
+            "unite": "USD/kg",
+            "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+            "date_source": "2026-09-01",
+            "methode": "Moyenne mensuelle Banque mondiale du meme mois (comparaison, hors indice)",
+            "periode": "2026-09",
+            "nature": "T",
+            "version_methode": "Références mensuelles v1",
+            "date_effet_methode": "2026-11-03"
+          }
+        }
+      }
+    ],
+    "derniere": {
+      "periode": "2026-09",
+      "volume_ci_t": 34459,
+      "ci_eur_kg": 2.091,
+      "ci_usd_kg": 2.407,
+      "asie_eur_kg": 2.309,
+      "asie_usd_kg": 2.658,
+      "decote_pct": -9.4,
+      "taux_usd_eur": 1.1513,
+      "taux_source": "BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+      "taux_source_secondaire": false,
+      "variation_ci_pct": 0.3,
+      "faible_liquidite": false,
+      "alerte_variation": false,
+      "revise": false,
+      "asie_complet": true,
+      "asie_manquants": [],
+      "bm_tsr20_usd_kg": 2.41,
+      "ecart_ci_bm_pct": -0.1,
+      "fiches": {
+        "volume_ci": {
+          "valeur": 34459,
+          "unite": "t",
+          "source": "Eurostat Comext (DS-045409)",
+          "date_source": "2026-11-13",
+          "methode": "Quantite declaree (100 kg) / 10",
+          "periode": "2026-09",
+          "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+          "publiable": true,
+          "nature": "T",
+          "version_methode": "RAPI-CI v1",
+          "date_effet_methode": "2026-11-03"
+        },
+        "ci_eur_kg": {
+          "valeur": 2.091,
+          "unite": "EUR/kg",
+          "source": "Eurostat Comext (DS-045409)",
+          "date_source": "2026-11-13",
+          "methode": "Valeur declaree (EUR) / (quantite en 100 kg x 100)",
+          "periode": "2026-09",
+          "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+          "publiable": true,
+          "nature": "T",
+          "version_methode": "RAPI-CI v1",
+          "date_effet_methode": "2026-11-03"
+        },
+        "ci_usd_kg": {
+          "valeur": 2.407,
+          "unite": "USD/kg",
+          "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+          "date_source": "2026-11-13",
+          "methode": "EUR/kg x taux USD/EUR moyen du mois",
+          "periode": "2026-09",
+          "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+          "publiable": true,
+          "taux_source_secondaire": false,
+          "nature": "T",
+          "version_methode": "RAPI-CI v1",
+          "date_effet_methode": "2026-11-03"
+        },
+        "asie_usd_kg": {
+          "valeur": 2.658,
+          "unite": "USD/kg",
+          "source": "Eurostat Comext (DS-045409) ; taux : BCE, moyenne mensuelle du taux de reference (EXR.M.USD.EUR.SP00.A)",
+          "date_source": "2026-11-13",
+          "methode": "Somme des valeurs / somme des quantites (TH, ID, MY, VN) x taux USD/EUR moyen du mois",
+          "periode": "2026-09",
+          "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+          "publiable": true,
+          "taux_source_secondaire": false,
+          "nature": "T",
+          "version_methode": "RAPI-CI v1",
+          "date_effet_methode": "2026-11-03"
+        },
+        "decote_ci_asie_pct": {
+          "valeur": -9.4,
+          "unite": "%",
+          "source": "Eurostat Comext (DS-045409)",
+          "date_source": "2026-11-13",
+          "methode": "(prix CIF UE CI / composite Asie - 1) x 100, calcule en EUR/kg",
+          "periode": "2026-09",
+          "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=TH&partner=ID&partner=MY&partner=VN&product=40012200&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+          "publiable": true,
+          "nature": "E",
+          "version_methode": "RAPI-CI v1",
+          "date_effet_methode": "2026-11-03"
+        },
+        "bm_tsr20": {
+          "valeur": 2.41,
+          "unite": "USD/kg",
+          "source": "Banque mondiale, Pink Sheet mensuelle (Rubber, TSR20)",
+          "date_source": "2026-09-01",
+          "methode": "Moyenne mensuelle Banque mondiale du meme mois (comparaison, hors indice)",
+          "periode": "2026-09",
+          "nature": "T",
+          "version_methode": "Références mensuelles v1",
+          "date_effet_methode": "2026-11-03"
+        }
+      }
+    },
+    "fob_abidjan": {
+      "statut": "non_publie",
+      "raison": "aucune source de fret publique, datee et reutilisable n'est retenue (methodologie 1.3)"
+    },
+    "limites_fr": [
+      "prix **rendu frontière UE** (CIF : fret et assurance compris), pas un prix FOB ;",
+      "la valeur en douane reflète des contrats souvent signés plusieurs semaines avant l'arrivée : l'écart se lit sur une tendance, pas mois par mois ;",
+      "le code NC 4001 22 00 regroupe plusieurs grades (TSR10, TSR20…) ;"
+    ],
+    "limites_en": [
+      "**delivered EU-border** price (CIF: freight and insurance included), not an FOB price;",
+      "customs values reflect contracts often signed several weeks before arrival: read the gap as a trend, not month by month;",
+      "CN code 4001 22 00 pools several grades (TSR10, TSR20…);"
+    ],
+    "alertes": []
+  },
+  "rapi_afrique": {
+    "statut": "ok",
+    "nouvelle_extraction": true,
+    "valeurs_issues_de": "API Eurostat du jour",
+    "date_extraction_valeurs": "2026-11-30",
+    "version_methode": "RAPI-Afrique v1",
+    "date_effet_methode": "2026-11-18",
+    "source": "Eurostat Comext (DS-045409)",
+    "url_source": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=M&reporter=EU&partner=CI&partner=LR&partner=GH&partner=NG&partner=CM&product=40012200&product=40012900&product=40011000&flow=1&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&lastTimePeriod=24",
+    "fichier_brut": "data/raw/comext_afrique_20261130.json",
+    "date_maj_eurostat": "2026-11-13",
+    "derniere_periode": "2026-09",
+    "statut_fraicheur": "derniere_valeur_disponible",
+    "produits": [
+      {
+        "code": "40012200",
+        "cle": "tsnr",
+        "libelle_nc": "NC 4001 22 00",
+        "libelle_fr": "caoutchouc techniquement spécifié (TSNR)",
+        "libelle_en": "technically specified rubber (TSNR)"
+      },
+      {
+        "code": "40012900",
+        "cle": "autres",
+        "libelle_nc": "NC 4001 29 00",
+        "libelle_fr": "autres formes sèches",
+        "libelle_en": "other dry forms"
+      },
+      {
+        "code": "40011000",
+        "cle": "latex",
+        "libelle_nc": "NC 4001 10 00",
+        "libelle_fr": "latex",
+        "libelle_en": "latex"
+      }
+    ],
+    "seuils": {
+      "faible_liquidite_t": 500,
+      "variation_pct": 15
+    },
+    "nature": {
+      "prix_cif": "T",
+      "ecart_ci": "E",
+      "volume": "T"
+    },
+    "publiable": true,
+    "licence": "Eurostat : reutilisation libre avec mention de la source (decision 2011/833/UE)",
+    "phrase_fr": "En septembre 2026, parmi les autres origines africaines, l'écart de prix rendu UE avec la Côte d'Ivoire va de -2.7 % (Cameroun) à +0.7 % (Liberia).",
+    "phrase_en": "In September 2026, among the other African origins, the EU-delivered price gap to Côte d'Ivoire ranges from -2.7% (Cameroon) to +0.7% (Liberia).",
+    "origines": [
+      {
+        "code": "CI",
+        "nom_fr": "Côte d'Ivoire",
+        "nom_en": "Côte d'Ivoire",
+        "volumes_6m_t": {
+          "tsnr": 190861,
+          "autres": 13205,
+          "latex": 2520
+        },
+        "reference": true
+      },
+      {
+        "code": "LR",
+        "nom_fr": "Liberia",
+        "nom_en": "Liberia",
+        "volumes_6m_t": {
+          "tsnr": 13146,
+          "autres": 20,
+          "latex": 1028
+        },
+        "derniere": {
+          "periode": "2026-09",
+          "vol_t": 1774,
+          "eur_kg": 2.105,
+          "usd_kg": 2.423,
+          "ecart_ci_pct": 0.7,
+          "faible_liquidite": false,
+          "alerte_variation": false,
+          "taux_source_secondaire": false
+        },
+        "mois": [
+          {
+            "periode": "2025-10",
+            "vol_t": 1633,
+            "eur_kg": 1.596,
+            "usd_kg": 1.856,
+            "ecart_ci_pct": -1.8,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2025-11",
+            "vol_t": 968,
+            "eur_kg": 1.627,
+            "usd_kg": 1.881,
+            "ecart_ci_pct": -4.7,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2025-12",
+            "vol_t": 1421,
+            "eur_kg": 1.827,
+            "usd_kg": 2.14,
+            "ecart_ci_pct": 4.7,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-01",
+            "vol_t": 1008,
+            "eur_kg": 1.773,
+            "usd_kg": 2.081,
+            "ecart_ci_pct": 1.1,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-02",
+            "vol_t": 849,
+            "eur_kg": 1.825,
+            "usd_kg": 2.157,
+            "ecart_ci_pct": 3.9,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-03",
+            "vol_t": 2621,
+            "eur_kg": 1.734,
+            "usd_kg": 2.005,
+            "ecart_ci_pct": -0.2,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-04",
+            "vol_t": 1653,
+            "eur_kg": 1.783,
+            "usd_kg": 2.088,
+            "ecart_ci_pct": -2.9,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-05",
+            "vol_t": 3427,
+            "eur_kg": 1.767,
+            "usd_kg": 2.063,
+            "ecart_ci_pct": -2.6,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-06",
+            "vol_t": 627,
+            "eur_kg": 1.882,
+            "usd_kg": 2.168,
+            "ecart_ci_pct": -0.9,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-07",
+            "vol_t": 3972,
+            "eur_kg": 1.962,
+            "usd_kg": 2.24,
+            "ecart_ci_pct": 1.4,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-08",
+            "vol_t": 1693,
+            "eur_kg": 2.048,
+            "usd_kg": 2.374,
+            "ecart_ci_pct": -1.7,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-09",
+            "vol_t": 1774,
+            "eur_kg": 2.105,
+            "usd_kg": 2.423,
+            "ecart_ci_pct": 0.7,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          }
+        ]
+      },
+      {
+        "code": "GH",
+        "nom_fr": "Ghana",
+        "nom_en": "Ghana",
+        "volumes_6m_t": {
+          "tsnr": 13217,
+          "autres": 1875,
+          "latex": 0
+        },
+        "derniere": {
+          "periode": "2026-09",
+          "vol_t": 2021,
+          "eur_kg": 2.084,
+          "usd_kg": 2.4,
+          "ecart_ci_pct": -0.3,
+          "faible_liquidite": false,
+          "alerte_variation": false,
+          "taux_source_secondaire": false
+        },
+        "mois": [
+          {
+            "periode": "2025-10",
+            "vol_t": 1462,
+            "eur_kg": 1.736,
+            "usd_kg": 2.019,
+            "ecart_ci_pct": 6.8,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2025-11",
+            "vol_t": 2313,
+            "eur_kg": 1.671,
+            "usd_kg": 1.931,
+            "ecart_ci_pct": -2.2,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2025-12",
+            "vol_t": 2289,
+            "eur_kg": 1.744,
+            "usd_kg": 2.042,
+            "ecart_ci_pct": -0.1,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-01",
+            "vol_t": 1497,
+            "eur_kg": 1.822,
+            "usd_kg": 2.139,
+            "ecart_ci_pct": 3.9,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-02",
+            "vol_t": 1283,
+            "eur_kg": 1.819,
+            "usd_kg": 2.151,
+            "ecart_ci_pct": 3.6,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-03",
+            "vol_t": 1000,
+            "eur_kg": 1.791,
+            "usd_kg": 2.07,
+            "ecart_ci_pct": 3,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-04",
+            "vol_t": 963,
+            "eur_kg": 1.814,
+            "usd_kg": 2.124,
+            "ecart_ci_pct": -1.2,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-05",
+            "vol_t": 2485,
+            "eur_kg": 1.849,
+            "usd_kg": 2.159,
+            "ecart_ci_pct": 1.9,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-06",
+            "vol_t": 2074,
+            "eur_kg": 1.869,
+            "usd_kg": 2.153,
+            "ecart_ci_pct": -1.6,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-07",
+            "vol_t": 2515,
+            "eur_kg": 1.881,
+            "usd_kg": 2.148,
+            "ecart_ci_pct": -2.7,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-08",
+            "vol_t": 3160,
+            "eur_kg": 2,
+            "usd_kg": 2.319,
+            "ecart_ci_pct": -4,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-09",
+            "vol_t": 2021,
+            "eur_kg": 2.084,
+            "usd_kg": 2.4,
+            "ecart_ci_pct": -0.3,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          }
+        ]
+      },
+      {
+        "code": "NG",
+        "nom_fr": "Nigeria",
+        "nom_en": "Nigeria",
+        "volumes_6m_t": {
+          "tsnr": 6870,
+          "autres": 0,
+          "latex": 0
+        },
+        "derniere": {
+          "periode": "2026-09",
+          "vol_t": 665,
+          "eur_kg": 2.083,
+          "usd_kg": 2.398,
+          "ecart_ci_pct": -0.4,
+          "faible_liquidite": false,
+          "alerte_variation": false,
+          "taux_source_secondaire": false
+        },
+        "mois": [
+          {
+            "periode": "2025-10",
+            "vol_t": 1013,
+            "eur_kg": 1.749,
+            "usd_kg": 2.034,
+            "ecart_ci_pct": 7.6,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2025-11",
+            "vol_t": 2460,
+            "eur_kg": 1.812,
+            "usd_kg": 2.095,
+            "ecart_ci_pct": 6.1,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2025-12",
+            "vol_t": 1068,
+            "eur_kg": 1.838,
+            "usd_kg": 2.152,
+            "ecart_ci_pct": 5.4,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-01",
+            "vol_t": 1068,
+            "eur_kg": 1.816,
+            "usd_kg": 2.131,
+            "ecart_ci_pct": 3.5,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-02",
+            "vol_t": 685,
+            "eur_kg": 1.851,
+            "usd_kg": 2.189,
+            "ecart_ci_pct": 5.4,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-03",
+            "vol_t": 242,
+            "eur_kg": 1.746,
+            "usd_kg": 2.018,
+            "ecart_ci_pct": 0.4,
+            "faible_liquidite": true,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-04",
+            "vol_t": 373,
+            "eur_kg": 1.834,
+            "usd_kg": 2.147,
+            "ecart_ci_pct": -0.2,
+            "faible_liquidite": true,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-05",
+            "vol_t": 1583,
+            "eur_kg": 1.824,
+            "usd_kg": 2.13,
+            "ecart_ci_pct": 0.5,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-06",
+            "vol_t": 2757,
+            "eur_kg": 1.931,
+            "usd_kg": 2.224,
+            "ecart_ci_pct": 1.7,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-07",
+            "vol_t": 867,
+            "eur_kg": 1.938,
+            "usd_kg": 2.213,
+            "ecart_ci_pct": 0.2,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-08",
+            "vol_t": 625,
+            "eur_kg": 2.092,
+            "usd_kg": 2.426,
+            "ecart_ci_pct": 0.4,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-09",
+            "vol_t": 665,
+            "eur_kg": 2.083,
+            "usd_kg": 2.398,
+            "ecart_ci_pct": -0.4,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          }
+        ]
+      },
+      {
+        "code": "CM",
+        "nom_fr": "Cameroun",
+        "nom_en": "Cameroon",
+        "volumes_6m_t": {
+          "tsnr": 5819,
+          "autres": 60,
+          "latex": 5381
+        },
+        "derniere": {
+          "periode": "2026-09",
+          "vol_t": 1189,
+          "eur_kg": 2.035,
+          "usd_kg": 2.342,
+          "ecart_ci_pct": -2.7,
+          "faible_liquidite": false,
+          "alerte_variation": false,
+          "taux_source_secondaire": false
+        },
+        "mois": [
+          {
+            "periode": "2025-10",
+            "vol_t": 1373,
+            "eur_kg": 1.647,
+            "usd_kg": 1.915,
+            "ecart_ci_pct": 1.4,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2025-11",
+            "vol_t": 564,
+            "eur_kg": 1.656,
+            "usd_kg": 1.914,
+            "ecart_ci_pct": -3.1,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2025-12",
+            "vol_t": 917,
+            "eur_kg": 1.616,
+            "usd_kg": 1.893,
+            "ecart_ci_pct": -7.4,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-01",
+            "vol_t": 1511,
+            "eur_kg": 1.608,
+            "usd_kg": 1.887,
+            "ecart_ci_pct": -8.3,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-02",
+            "vol_t": 328,
+            "eur_kg": 1.692,
+            "usd_kg": 2.001,
+            "ecart_ci_pct": -3.7,
+            "faible_liquidite": true,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-03",
+            "vol_t": 368,
+            "eur_kg": 1.597,
+            "usd_kg": 1.846,
+            "ecart_ci_pct": -8.1,
+            "faible_liquidite": true,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-04",
+            "vol_t": 990,
+            "eur_kg": 1.681,
+            "usd_kg": 1.968,
+            "ecart_ci_pct": -8.5,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-05",
+            "vol_t": 1698,
+            "eur_kg": 1.681,
+            "usd_kg": 1.963,
+            "ecart_ci_pct": -7.4,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-06",
+            "vol_t": 242,
+            "eur_kg": 1.742,
+            "usd_kg": 2.006,
+            "ecart_ci_pct": -8.3,
+            "faible_liquidite": true,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-07",
+            "vol_t": 769,
+            "eur_kg": 1.869,
+            "usd_kg": 2.134,
+            "ecart_ci_pct": -3.4,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-08",
+            "vol_t": 930,
+            "eur_kg": 1.899,
+            "usd_kg": 2.202,
+            "ecart_ci_pct": -8.9,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          },
+          {
+            "periode": "2026-09",
+            "vol_t": 1189,
+            "eur_kg": 2.035,
+            "usd_kg": 2.342,
+            "ecart_ci_pct": -2.7,
+            "faible_liquidite": false,
+            "alerte_variation": false,
+            "taux_source_secondaire": false
+          }
+        ]
+      }
+    ],
+    "alertes": []
+  },
+  "rapport": {
+    "titre_fr": "RubberSignal Technologies #49 | TSR20 Banque mondiale : 2.55 USD/kg (octobre 2026) | Semaine 49 - 2026",
+    "titre_en": "RubberSignal Technologies #49 | TSR20 World Bank: 2.55 USD/kg (October 2026) | Week 49 - 2026",
+    "date_rapport": "2026-11-30",
+    "semaine": 49,
+    "fichier_fr": "output/rubbersignal_S49_2026_FR.md",
+    "fichier_en": "output/rubbersignal_S49_2026_EN.md",
+    "pre_rsi": 52,
+    "pre_rsi_actif": true,
+    "pre_rsi_publie": true,
+    "publier_sources_sous_licence": false,
+    "serie_hebdo_publiee": false,
+    "validation": {
+      "statut": "en_attente",
+      "date": null,
+      "evaluateur": null,
+      "commentaire": null
+    },
+    "rapi_ci_statut": "ok",
+    "rapi_ci_derniere_periode": "2026-09",
+    "versions_methode": {
+      "prix_hebdo": "Prix hebdo v1",
+      "reference_mensuelle": "Références mensuelles v1",
+      "apromac": "APROMAC v1",
+      "rsci": "RSCI v2.1",
+      "terrain": "Terrain v1",
+      "pre_rsi": "Pré-RSI v2.1",
+      "volatilite": "Volatilité v1",
+      "rapi_ci": "RAPI-CI v1",
+      "rapi_afrique": "RAPI-Afrique v1",
+      "faostat": "Production FAOSTAT v1"
+    }
+  }
+}

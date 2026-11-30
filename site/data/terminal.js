@@ -1,9 +1,9 @@
 window.RS_DATA = {
   "meta": {
-    "genere_le": "2026-11-23",
-    "semaine": 48,
+    "genere_le": "2026-11-30",
+    "semaine": 49,
     "annee": 2026,
-    "date_collecte": "2026-11-23",
+    "date_collecte": "2026-11-30",
     "validation": {
       "statut": "en_attente",
       "date": null
@@ -21,9 +21,7 @@ window.RS_DATA = {
       "faostat": "Production FAOSTAT v1"
     },
     "alertes": [
-      "TSR20 : ecart de 13.2 % entre sources (seuil 10 %)",
-      "FMI, Global price of Rubber (FRED, serie PRUBBUSDM) : derniere valeur 2026-09, plus de 45 jours apres la fin du mois",
-      "APROMAC : prix de 2026-11 absent du fichier de saisie ; dernier mois disponible 2026-09 (484 FCFA/kg, 2 mois de retard)"
+      "FMI, Global price of Rubber (FRED, serie PRUBBUSDM) : derniere valeur 2026-09, plus de 45 jours apres la fin du mois"
     ],
     "licence_note": "Séries sous licence libre uniquement. Cotations de bourse et MRB non reproduites.",
     "evaluateur": "Martial Sahiri"
@@ -1599,6 +1597,40 @@ window.RS_DATA = {
         "rsci_pct": 63.6,
         "part_officielle_pct": 66,
         "ecart_pts": -2.4
+      },
+      {
+        "mois": "2026-10",
+        "apromac_fcfa": 526,
+        "type": "carreau usine",
+        "source": "KOACI, article du 02/11/2026 (SOURCE UNIQUE : exception acceptee par l evaluateur le 29/11/2026 ; regle desormais : 2 sources)",
+        "date_publication": "2026-11-02",
+        "origine": "saisie",
+        "source_faible": false,
+        "ref_mois": "2026-09",
+        "tsr20_ref": 2.41,
+        "taux_usd_eur": 1.1513,
+        "taux_secondaire": false,
+        "prix_sec_usd": 1.5387,
+        "rsci_pct": 63.8,
+        "part_officielle_pct": 66,
+        "ecart_pts": -2.2
+      },
+      {
+        "mois": "2026-11",
+        "apromac_fcfa": 578,
+        "type": "carreau usine",
+        "source": "KOACI, article du 02/11/2026 (confirme par Business & Actuality du 01/11/2026)",
+        "date_publication": "2026-11-02",
+        "origine": "saisie",
+        "source_faible": false,
+        "ref_mois": "2026-10",
+        "tsr20_ref": 2.55,
+        "taux_usd_eur": 1.1202,
+        "taux_secondaire": false,
+        "prix_sec_usd": 1.645,
+        "rsci_pct": 64.5,
+        "part_officielle_pct": 66,
+        "ecart_pts": -1.5
       }
     ]
   },
@@ -3510,7 +3542,7 @@ window.RS_DATA = {
     "score": 52,
     "signal_fr": "Neutre — marché équilibré",
     "signal_en": "Neutral — balanced market",
-    "periode": "2026-W48",
+    "periode": "2026-W49",
     "version": "Pré-RSI v2.1",
     "nature": "E",
     "composantes": [
@@ -3561,7 +3593,7 @@ window.RS_DATA = {
     "horizons": [
       {
         "sem": 4,
-        "date": "2026-12-21",
+        "date": "2026-12-28",
         "p10": 2.409,
         "p25": 2.474,
         "p50": 2.551,
@@ -3570,7 +3602,7 @@ window.RS_DATA = {
       },
       {
         "sem": 8,
-        "date": "2027-01-18",
+        "date": "2027-01-25",
         "p10": 2.353,
         "p25": 2.444,
         "p50": 2.548,
@@ -3579,7 +3611,7 @@ window.RS_DATA = {
       },
       {
         "sem": 12,
-        "date": "2027-02-15",
+        "date": "2027-02-22",
         "p10": 2.312,
         "p25": 2.419,
         "p50": 2.547,
@@ -3588,7 +3620,7 @@ window.RS_DATA = {
       },
       {
         "sem": 26,
-        "date": "2027-05-24",
+        "date": "2027-05-31",
         "p10": 2.205,
         "p25": 2.361,
         "p50": 2.547,
@@ -3599,130 +3631,130 @@ window.RS_DATA = {
   },
   "meteo": {
     "source": "Open-Meteo (archive), cumul de pluie du mois",
-    "date": "2026-11-22",
+    "date": "2026-11-29",
     "zones": [
       {
         "pays": "Côte d'Ivoire",
         "ville": "Abidjan",
-        "pluie_30j_mm": 80.2,
+        "pluie_30j_mm": 72.4,
         "temp_c": 27.6,
-        "score_production": 60
+        "score_production": 54
       },
       {
         "pays": "Thaïlande",
         "ville": "Bangkok",
-        "pluie_30j_mm": 94.6,
-        "temp_c": 29.4,
-        "score_production": 57
+        "pluie_30j_mm": 74.4,
+        "temp_c": 29.6,
+        "score_production": 45
       },
       {
         "pays": "Malaisie",
         "ville": "Kuala Lumpur",
-        "pluie_30j_mm": 387.3,
+        "pluie_30j_mm": 418.1,
         "temp_c": 27.1,
-        "score_production": 85
+        "score_production": 80
       },
       {
         "pays": "Indonésie",
         "ville": "Jakarta",
-        "pluie_30j_mm": 158,
-        "temp_c": 29.3,
-        "score_production": 74
+        "pluie_30j_mm": 188.8,
+        "temp_c": 29,
+        "score_production": 82
       }
     ]
   },
   "actualites": {
-    "date": "2026-11-23",
-    "n": 30,
+    "date": "2026-11-30",
+    "n": 43,
     "articles": [
       {
-        "titre": "L’APROMAC annonce le prix d’achat du caoutchouc fixé à 578 FCFA/kg pour le mois de novembre 2026",
-        "source": "AIP - Agence Ivoirienne de Presse",
-        "date": "2026-11-22",
-        "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazZDcEpldzBpTmhaOG5sbnBiUUFPS1hKMlczVHhDSzk2Zi1GWGQzMHNTLVN3aWFOdDN2UTBWeGlyYVRpRTlWSURablRJSUpNZG52SEg1RXBGdkZ6SjdvaUllT0EtYTFEbFZpZXQ2VTRmandrUWlEbHZwQm9uUmZ3bGRod2k1aW5vU3FnZ1l1ZS1yUkJJaHVXaFhSQ0NRcDdqblZ2WVJPNWhsazFNNV9MYk1RN2o?oc=5",
-        "categorie_fr": "Côte d'Ivoire",
-        "categorie_en": "Côte d'Ivoire",
+        "titre": "Caoutchouc naturel : Michelin annonce en avoir fini avec la déforestation",
+        "source": "Auto Infos",
+        "date": "2026-11-30",
+        "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYWZ4WjZ4Z1E5d002V2JSdnRWM0ktRG9vVnpVZkhsdDV0c01sNG0yWk1rQUN1VS1LSTBDNUVKbzdqSF9CVDRHWUh5SkFZckVRNWJuU1dONTBMYWtIOS1RMHVSTElfUXNJVnMxTVZhb1laR3p3V1FWUF85Z2dhNTR3QUU5QkJUblQ3UXFId2JJSXdsd2ZVRGhNcWQtMGprUm1xdkNpbS0tZ3BCYTI2UDQyU0FR?oc=5",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
         "tension": false
       },
       {
-        "titre": "Ivory Coast: 800 million FCFA for a solar plant at a rubber factory",
-        "source": "Bénin Web TV",
-        "date": "2026-11-22",
-        "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOejF4RW9VS1NZdl9OUS1TSjdWdmV1QUowU3hydmRTYWZ5SXFodEhTYVlfSE1XN0VsOGNvLTViRURJYUNqckFEN01HaDFLZ180ODJ3dWxoSzJzdFZIcGV1TVozWFRmZzZRdXRNQ2ZQY1ZVNDdYZy1lSVYzTTkwZXYta1dWM3YtbjZ5UkJqTHJUZUJYSTlWNGpr?oc=5",
-        "categorie_fr": "Côte d'Ivoire",
-        "categorie_en": "Côte d'Ivoire",
+        "titre": "Natural rubber: Michelin announces zero-deforestation sourcing worldwide",
+        "source": "WebWire",
+        "date": "2026-11-27",
+        "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MQUMzcTJneENnLUlVcHphU2Z4V01DN2hyT3JEVE1IYi1tb3pwSU1FWFdObzV4VzU0blExaVVXS1dmb3pnSDMzMU5IQ0lMMTJ3MXhKSVJUczBTSWtfdlZJaw?oc=5",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
         "tension": false
       },
       {
-        "titre": "Côte d’Ivoire : 800 millions de FCFA pour une centrale solaire dans une usine de caoutchouc",
-        "source": "Bénin Web TV",
-        "date": "2026-11-22",
-        "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYzhRTlRKVEFhaGt4UHk1U2ZONXRSRTFwb0JFMi1KUHZSa3Zib1VvUzhZVzFvVUVsXzlmUGNHaW5xZUpBWnVveTMwd2FyUy1FMW9EV0czUDNzb0RGMHQ2aWNOZGRkLTNfOU1UY1dva1JxMnhHcU9RZ21GTUF4cjZxdG5FdjExSTRJQmZsQm94b2c4N1B3SW51WktmcFB1b2VOZE9NWlNsdmhRaTB6Z0RFag?oc=5",
-        "categorie_fr": "Côte d'Ivoire",
-        "categorie_en": "Côte d'Ivoire",
+        "titre": "Michelin Sourcing All Natural Rubber from Deforestation-Free Areas Worldwide",
+        "source": "Tyre & Rubber Recycling",
+        "date": "2026-11-27",
+        "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmJLbDVOaV9KZGtyTjd6aHRvalRtT1NPY0l2U3ZjOE5nc0NqbEFOMHJWS3Z4UG01Ry1sNnF5aXIxOWRUXzFHRUx3VUhnZVlnQWRrbHFkb09aRGxCanFvV1NVeUZnMy1MbmRZU1E3eWVkY2s4YkRhWTBnTWJVbDI2QWQ2TFBsY1I4SEQ5d05sVUM5REQyRTYwLU1DOUhnUjIzaXg3SmJtSlh2WjdHaVktanlDdkRFRzJmVWgyOUwwZXdvMzN3TmI4ZDZtNDNZZnkxUTlF?oc=5",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
         "tension": false
       },
       {
-        "titre": "Côte d'Ivoire : Smart Energy équipera l'usine de caoutchouc de CTCI à Alépé d'une centrale solaire de 1,5 MWc",
-        "source": "Energies Media",
-        "date": "2026-11-21",
-        "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNWxYZzR3cDhVX184ZUV0eXZOUm5kRUlOSHp6U2hyck9CVV9DdW13M2RLRmtBS1B0OXhDNGtIWVEwcWQzWnVmSS11RVFfUzN3VnJFbExzQTB6SDVIM2pfTVNRY05OS3oteXlBVXhoLTRDeDhocTNyUDFWcVExaHhDeXFxcUc2bzNsclROdENGV2J1UldBeWl0WXhGd3ZwUlhac2lWd2tYVHVjMmZfQU5udy1vMlJDUDM2RkI3eVI2UE9peVoyNzhRZzNuUQ?oc=5",
-        "categorie_fr": "Côte d'Ivoire",
-        "categorie_en": "Côte d'Ivoire",
+        "titre": "Michelin généralise l'approvisionnement en caoutchouc naturel zéro déforestation à l'échelle mondiale",
+        "source": "Boursorama",
+        "date": "2026-11-27",
+        "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRExnQzBFSjJLLTR6NjVLdks1VElHamQ1Yko4eC1tZWpJbVpkWVV6UlhsaVpvRGJtenJVVnFBUWZMbGJ5SFkxbE5OMWI2ZjZOUXVFV0c0SG5fR2tpaTJ1VElTejJ4X09WUldiMHBFblpEaDhKUGxSUjBFUzh3dHp4YXM5TTlqX18yb2VqcVNpMVViWFFGUm1WbjZaSmlub3FZT2dOcFpjMVNLNmN3U2NvOHRDSVg2bnpYaUFNNVY2d2x0am1iV01OX1kzdHhDd0hUdkRZZUk3OXRMTm8xT1BkLVI0M2hKMzVWX1Fjc0M0SGd4OG9yTVF4VnEyRTJXSHl1b3Q0V1RBUjRLM09hYkxGZNIBkAJBVV95cUxPRExnQzBFSjJLLTR6NjVLdks1VElHamQ1Yko4eC1tZWpJbVpkWVV6UlhsaVpvRGJtenJVVnFBUWZMbGJ5SFkxbE5OMWI2ZjZOUXVFV0c0SG5fR2tpaTJ1VElTejJ4X09WUldiMHBFblpEaDhKUGxSUjBFUzh3dHp4YXM5TTlqX18yb2VqcVNpMVViWFFGUm1WbjZaSmlub3FZT2dOcFpjMVNLNmN3U2NvOHRDSVg2bnpYaUFNNVY2d2x0am1iV01OX1kzdHhDd0hUdkRZZUk3OXRMTm8xT1BkLVI0M2hKMzVWX1Fjc0M0SGd4OG9yTVF4VnEyRTJXSHl1b3Q0V1RBUjRLM09hYkxGZA?oc=5",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
         "tension": false
       },
       {
-        "titre": "Côte d’Ivoire-AIP/ Le préfet du Cavally exhorte les coopératives à investir dans la transformation du caoutchouc",
-        "source": "AIP - Agence Ivoirienne de Presse",
-        "date": "2026-11-19",
-        "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ0ZmcDJCclU5UWVtSXlBVS0ybE9VTVdqWmFmSE1qZGhFemhBNUtfSk1GcXQ5UGFGMEZNVWxYbWZHYmxBOHVWbjJuQ202SmFhSTV6UXNZY0FsMFdPazRlenZmVUtMNWU3WlBWZnVhU01ienU3eTdPZ0hBOXVoeXlzOFQzNUdoZVNlNUVZSDRabHQyekdPMTBHQmdGc2tBd3hyczlUU3JHbVUxVWdIeGY5dkpMX2tabXRSVWhvQk15TEZ4b2NvZkh0NWxn?oc=5",
-        "categorie_fr": "Côte d'Ivoire",
-        "categorie_en": "Côte d'Ivoire",
+        "titre": "Michelin now \"exclusively\" sourcing deforestation-free natural rubber",
+        "source": "European Rubber Journal",
+        "date": "2026-11-27",
+        "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR0hMa2JuOFU5dnc1ZEs3WFNxWjFkbjdjdkxSNWhMTm5DUTFJY2dZSVdRM1FGLWJKM2IwZWFHeThpYks1WEFRVnZzczhFdXVmbUJINmJiaGppd21IMUtvVmJoZFJxTGNrRkRheXF4QmRiQ0JsY25kZnV5MHRzaV9peTlJbmttRHEtRXNWV29DX29SLVRwUGdNTlZzdURJSkx6ZzVhenU2SGpvRzRtOXZkOWFLS3loZnI1dEJ4bGhleUZtdw?oc=5",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
         "tension": false
       },
       {
-        "titre": "Côte d’Ivoire-AIP/ Filière hévéa : une faitière veut fédérer toutes les coopératives du Cavally et du Guémon pour la défense de leurs intérêts - AIP - Agence Ivoirienne de Presse",
-        "source": "AIP - Agence Ivoirienne de Presse",
-        "date": "2026-11-19",
-        "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVHJYeFg5X0Rkd184N0JOOHhXcDVTYXQ3WDBpMWJteHBaWlUtZm9pNzBPUGZYQVVHVHZPbzdPYXFhOHp2czFCTU03dHpKT3lGbFA5OTBocUpsNWJmck9SMHFhVGk4VXlBQ19MS2R2XzhHa1BIcEFKLWFzNTQtRVNORi1nNHBieFI0M1hSYUh5Z2pEQUtkQzdpdXhNRC1HYkZZMVlsWHVDQmhKcVpQQ1k3SEVEX3FmTUdjeDNhMFZmQnpvTTVEMEFxR29zZG14WXlNTkdGMFFaRHZSRGFqRkt5VFNGSlhMVnFtZGh0QlFodw?oc=5",
-        "categorie_fr": "Côte d'Ivoire",
-        "categorie_en": "Côte d'Ivoire",
+        "titre": "Michelin confirme son engagement zéro déforestation pour son approvisionnement de caoutchouc naturel",
+        "source": "ici.fr",
+        "date": "2026-11-27",
+        "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUGRpTFNjckwzMUtkZTZHUnk0TDJ6UVJ4VlZQWlhUOXVsOElpMERmRlNUbWRKTnN5bTVVb1Z3SGJXQ3hKX1gwTzVjeXlMdktWb1A5dXpmRlBWNWhydmpPVGVoWHo0MHdKd1FGejRsLXg5emJseHdCalNfTU5ndFJwS2llMHFuU1hJNU5qM3E4TElPRTFFUjRPSDR5VGdwNVdzdVFmd3JBOFIwMFEyZHkzX045eFpMNEZsV09oeUttdkN2LVE3MTRVS1otc00wbDZxSG85LWQ4LUtSU2gxODdtcEhsaFJTcXAzUWdVWFNVRTF6RkE?oc=5",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
         "tension": false
       },
       {
-        "titre": "Côte d’Ivoire-AIP/Les usiniers du caoutchouc naturel explorent des solutions pour réduire leurs coûts énergétiques",
-        "source": "AIP - Agence Ivoirienne de Presse",
-        "date": "2026-11-19",
-        "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeDZydmpzSHdvS2taSEE0eHI4aDZrem8yMWx5SHJXdlBEc1g5VEFDWVlXeS05YUZkWWYwMDdNZTFQQlpCQlZJREN5cE41ZVhHX0FQdWxidHhhbl9yUk1mRVh6dGc3QTdGMGw1RW5LQ2ZGVEJEMmlveC15T0Q5S2lHQU1NNkRNN2FiUXRhWUZfcUdwbTRNZ0tIeGpaOEhQbVlHNTJQRmh1WnpPazVjQzlJa1pXVmlDdThEOWZnV0QzMHlWYVhxc0dMMlZMYzI3ZjRHWkxBT21Mb18?oc=5",
-        "categorie_fr": "Côte d'Ivoire",
-        "categorie_en": "Côte d'Ivoire",
+        "titre": "Michelin passe à 100 % de caoutchouc naturel zéro déforestation",
+        "source": "TRM24",
+        "date": "2026-11-27",
+        "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ0cyMmw5UUFxQUJCMGt6V3g2SWlWTVpUTS1ZcUVseEhqSnhRaldRQmtMYjlBT2FRSE1PQUc5Wm9rWHNoZWhlTzRQNjdtbThzNDNCSmdoQ1lZSl93bzJCMVhSMHhNWVBRSnN6Z3B3TEV1WThuaHJYUnpSRjN5dFNxbGVBcmh5aW5iNktn?oc=5",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
         "tension": false
       },
       {
-        "titre": "Côte d’Ivoire-AIP/Le sous-préfet d’Attobrou mobilise les acteurs de la filière hévéa contre les vols de fonds de tasse",
-        "source": "AIP - Agence Ivoirienne de Presse",
-        "date": "2026-11-19",
-        "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMkl4NmZmRGdqWVdST09SUnN2N2FzUEtBTjNTZ0FOTE1ReEpZVEF3ZWxRemZmX1puTmQ2WnRIQTZiOGlTV3ZKbmY1dThFNXdTZHhlWW5Qcy1VdlU3cldfX3Fja0ttVDVqMW9uTHdNSVctb2oxU0JNbVJTQzF6MTZKMUxtLV9td0RkVXh5VXpOUENLRXpRR0l6VnlxUlhrR0RVbU96Q1R6N1NMR3hyT3ZYYkZPWDZVeDJGNHNtN1lrbXotLUdfcGlNREtUMVpEbk9ibGc?oc=5",
-        "categorie_fr": "Côte d'Ivoire",
-        "categorie_en": "Côte d'Ivoire",
+        "titre": "Michelin Moves to Deforestation-Free Natural Rubber Sourcing Worldwide",
+        "source": "Traction News",
+        "date": "2026-11-27",
+        "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PM1BZSW9TX1BCdl9tbnNiWkQwQUNmcW4tbUg5R25FaEI5MDM2cXNEVVJrNW1mQVFBczBYNjRlNi1HM3lqdWdyYXp5aEhKWHNzdFduNXR0NGgtTzR2dEJSb0RUeG9KckJYTE9YMVlaTGIybnFySkk3OVdtZjI?oc=5",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
         "tension": false
       },
       {
-        "titre": "Rubber Board policies not behind price fall, unrestricted imports not allowed: Chairman",
-        "source": "Mathrubhumi English",
-        "date": "2026-11-23",
-        "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXF0dDZyX3dKUzRHY1k2YWxxbk5HZ3JQdV9iSmo1SzlfcmFnT28teFQ4c3ctWUdSVlBpVzRuTnlZb3Y2RXMtZ1pwQlVrM1g1OTJrbFVDVVJFdEVSUlNySDdSYVVqd3E2aHNPdmRPMERESGVHNFRCSC1UR2RhSUhNWld6N2pzdlJLSFR2RDRtdnJLQlNLT08zb21vUHI3ZWVIQWpsXzZfWmkwSGhzSVVYVC0zUDN0RmQwZW4zZNIBwgFBVV95cUxPZURPdWVHMDBDc09WUlR5QldiM3hIRWsxaFhRWlhuZjhmMjZHWFRiUnlFaVlfdDRiV3JzVW9FeHBCbkpIcFcyM1NEdFZ0eW5nUFhjaDQ1d3k4VlRoUUhrSzFleEtFaloyNGg1dGZ2SllMNkMwWTJEaGlHZGZrWVM1SVNNY2dVMC02ZDIxQjd3V3A2ZzB3UzgybGJfZS11QXhEVkxPb3VpcVNESjhFV2Vua01RakRpS3RGMkVBQTFaV0wyUQ?oc=5",
-        "categorie_fr": "Marché mondial",
-        "categorie_en": "World market",
+        "titre": "Michelin Applies ‘Deforestation Prevention Standards’ to All Natural Rubber It Sources",
+        "source": "매일경제",
+        "date": "2026-11-27",
+        "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rVk11V3ZkVXlxUGZjdjhqZG15VUxoRUkwWmdNLTMyQTdLR2NXUFZ6Q2txaWRYLXdkZzdpZm5TOVlTeDEtbGFQTC1qYWRpV0tLbzhV?oc=5",
+        "categorie_fr": "Réglementation (EUDR)",
+        "categorie_en": "Regulation (EUDR)",
         "tension": false
       },
       {
-        "titre": "Les exportations de caoutchouc ont atteint 2,547 milliards de dollars, soit une baisse de 16,6 % en volume.",
-        "source": "Vietnam.vn",
-        "date": "2026-11-23",
-        "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWN5V1ZTT3VoS0NIVkZya0paaC1tSnBNZkFfUFJQLXBLSmd0M0dyMlZMa0QyTkdPcHg5WlI3bUhxdlBJM1ZfRHlsbmJhRVdwNGh3cjdFcFR0cWptOENMejYxeVhteEdlNnZCY2xId3RmLTMzRm9sTFlMT245WmtyWW51V0RrQkE?oc=5",
-        "categorie_fr": "Marché mondial",
-        "categorie_en": "World market",
+        "titre": "Rubber Market Ends Higher On Lower China Inventories",
+        "source": "BernamaBiz",
+        "date": "2026-11-30",
+        "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81cF96VTBhZWtYaWxRb2pQRjJKd29NUEdZVTJVR3RBVEZoZTk5RFNneTFsMTZvYmhRZWZUREZlQkNUWVJpVjZWUzF3MlVGTHFTZ2x3U0VQLVRVQQ?oc=5",
+        "categorie_fr": "Asie",
+        "categorie_en": "Asia",
         "tension": false
       }
     ]
@@ -3769,9 +3801,9 @@ window.RS_DATA = {
       "source": "APROMAC (saisie datée data/reference/prix_apromac.csv, puis presse)",
       "url": "data/reference/prix_apromac.csv",
       "version": "APROMAC v1",
-      "n": 9,
-      "derniere_date": "2026-09",
-      "derniere_valeur": 484
+      "n": 11,
+      "derniere_date": "2026-11",
+      "derniere_valeur": 578
     },
     {
       "serie_id": "RSCI",
@@ -3784,9 +3816,9 @@ window.RS_DATA = {
       "source": "Calcul RubberSignal Technologies (APROMAC, Banque mondiale, BCE)",
       "url": null,
       "version": "RSCI v2.1",
-      "n": 5,
-      "derniere_date": "2026-11-23",
-      "derniere_valeur": 63.6
+      "n": 6,
+      "derniere_date": "2026-11-30",
+      "derniere_valeur": 64.5
     },
     {
       "serie_id": "FX_USD_EUR_J",
@@ -3799,9 +3831,9 @@ window.RS_DATA = {
       "source": "BCE (via Frankfurter, repli API BCE)",
       "url": "https://api.frankfurter.dev",
       "version": "sans objet (donnée source)",
-      "n": 4,
-      "derniere_date": "2026-11-20",
-      "derniere_valeur": 1.099
+      "n": 5,
+      "derniere_date": "2026-11-30",
+      "derniere_valeur": 1.0894
     },
     {
       "serie_id": "BCE_USD_EUR_M",
@@ -3814,9 +3846,9 @@ window.RS_DATA = {
       "source": "BCE, taux de référence (EXR.M.USD.EUR.SP00.A)",
       "url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.M.USD.EUR.SP00.A",
       "version": "RAPI-CI v1",
-      "n": 21,
-      "derniere_date": "2026-10",
-      "derniere_valeur": 1.12015909091
+      "n": 22,
+      "derniere_date": "2026-11",
+      "derniere_valeur": 1.10635238095
     },
     {
       "serie_id": "COMEXT_VAL_CI",
