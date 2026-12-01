@@ -294,7 +294,7 @@ nm_html <- function(d, numero = 0, langue = "fr", date_note = Sys.Date()) {
                               "<b>What this note is not</b>: neither investment advice, nor an EUDR compliance certification, nor a designation of any actor.")),
     sprintf('<li>%s</li>', t("<b>Données de la note</b> : fournies dans le fichier Excel joint.", "<b>Data in this note</b>: provided in the attached Excel file.")),
     '</ul>',
-    sprintf('<p class="contact">%s</p>', t("Questions, réclamations, abonnement : <b>contact@rubbersignal.com</b>", "Questions, complaints, subscription: <b>contact@rubbersignal.com</b>")),
+    sprintf('<p class="contact">%s</p>', t("Questions, remarques, corrections : <b>contact@rubbersignal.com</b>", "Questions, comments, corrections: <b>contact@rubbersignal.com</b>")),
     pied, '</section>')
 
   css <- '
