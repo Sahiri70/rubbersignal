@@ -1,0 +1,402 @@
+{
+  "meta": {
+    "date_collecte": "2026-12-07",
+    "semaine": 50,
+    "annee": 2026,
+    "version": "2.3"
+  },
+  "module1_meteo": {
+    "zones": {
+      "Côte d'Ivoire": {
+        "pays": "Côte d'Ivoire",
+        "ville": "Abidjan",
+        "pluie_30j_mm": 43.5,
+        "temp_moyenne_c": 27.2,
+        "score_production": 33,
+        "signal_production": "Défavorable"
+      },
+      "Thaïlande": {
+        "pays": "Thaïlande",
+        "ville": "Bangkok",
+        "pluie_30j_mm": 26.5,
+        "temp_moyenne_c": 30,
+        "score_production": 16,
+        "signal_production": "Très défavorable"
+      },
+      "Malaisie": {
+        "pays": "Malaisie",
+        "ville": "Kuala Lumpur",
+        "pluie_30j_mm": 353.5,
+        "temp_moyenne_c": 27.8,
+        "score_production": 90,
+        "signal_production": "Favorable"
+      },
+      "Indonésie": {
+        "pays": "Indonésie",
+        "ville": "Jakarta",
+        "pluie_30j_mm": 183,
+        "temp_moyenne_c": 28.5,
+        "score_production": 81,
+        "signal_production": "Favorable"
+      }
+    },
+    "score_offre_mondiale": 53,
+    "signal_offre": "Offre normale — marché équilibré",
+    "source": "Open-Meteo (archive), cumul de pluie du mois",
+    "date_source": "2026-12-06"
+  },
+  "module2_devises": {
+    "USD_CNY": 6.674,
+    "USD_MYR": 4.1879,
+    "USD_XOF": 606.18,
+    "USD_IDR": 18408,
+    "USD_CHF": 0.8529,
+    "source": "ExchangeRate API (v6)",
+    "date": "2026-12-07",
+    "statut": "ok",
+    "alertes": [],
+    "signal_cny": "Yuan fort (-2.06% vs moyenne 12 mois) — demande soutenue",
+    "signal_myr": "Ringgit faible (+4.03% vs moyenne 12 mois) — export agressif",
+    "ecart_cny_pct": -2.06,
+    "ecart_myr_pct": 4.03,
+    "reference_cny": {
+      "valeur": 6.8147,
+      "serie": "DEXCHUS",
+      "source": "FRED DEXCHUS",
+      "debut": "2025-12-08",
+      "fin": "2026-11-23",
+      "n_obs": 241,
+      "methode": "Moyenne des cotations quotidiennes des 365 derniers jours"
+    },
+    "reference_myr": {
+      "valeur": 4.0258,
+      "serie": "DEXMAUS",
+      "source": "FRED DEXMAUS",
+      "debut": "2025-12-08",
+      "fin": "2026-11-23",
+      "n_obs": 241,
+      "methode": "Moyenne des cotations quotidiennes des 365 derniers jours"
+    }
+  },
+  "module3_demande_aval": {
+    "fred": {
+      "prod_manuf_us": {
+        "serie": "IPMAN",
+        "nom": "Production industrielle US manufacturing",
+        "valeur": 101.7173,
+        "valeur_prec": 101.4384,
+        "variation_pct": 0.27,
+        "date": "2026-10-01"
+      },
+      "ventes_auto_us": {
+        "serie": "TOTALSA",
+        "nom": "Ventes automobiles US (millions/an)",
+        "valeur": 16.213,
+        "valeur_prec": 16.139,
+        "variation_pct": 0.46,
+        "date": "2026-11-01"
+      },
+      "commandes_dur": {
+        "serie": "DGORDER",
+        "nom": "Commandes biens durables US (M USD)",
+        "valeur": 346848,
+        "valeur_prec": 346022,
+        "variation_pct": 0.24,
+        "date": "2026-10-01"
+      },
+      "prod_indus_us": {
+        "serie": "INDPRO",
+        "nom": "Production industrielle US globale",
+        "valeur": 102.2421,
+        "valeur_prec": 102.6785,
+        "variation_pct": -0.43,
+        "date": "2026-10-01"
+      },
+      "imports_chine": {
+        "serie": "XTIMVA01CNM667S",
+        "nom": "Importations Chine (proxy demande)",
+        "valeur": 291540400000,
+        "valeur_prec": 282492000000,
+        "variation_pct": 3.2,
+        "date": "2026-09-01"
+      },
+      "permis_constr": {
+        "serie": "PERMIT",
+        "nom": "Permis construction US",
+        "valeur": 1297,
+        "valeur_prec": 1398,
+        "variation_pct": -7.22,
+        "date": "2026-10-01"
+      }
+    },
+    "confiance_industrie": {
+      "series": {
+        "USA": {
+          "pays": "USA",
+          "serie": "BSCICP02USM460S",
+          "frequence": "mensuelle",
+          "valeur": 11,
+          "unite": "% (solde, CVS)",
+          "periode": "2026-10",
+          "date_source": "2026-10-01",
+          "z_5ans": 1.37,
+          "statut": "derniere_valeur_disponible",
+          "utilise": true,
+          "source": "OCDE, enquêtes de conjoncture, via FRED (BSCICP02USM460S)",
+          "signal": "au-dessus de sa moyenne 5 ans",
+          "n_observations": 60
+        },
+        "Allemagne": {
+          "pays": "Allemagne",
+          "serie": "BSCICP02DEM460S",
+          "frequence": "mensuelle",
+          "valeur": -7.3,
+          "unite": "% (solde, CVS)",
+          "periode": "2026-10",
+          "date_source": "2026-10-01",
+          "z_5ans": 0.11,
+          "statut": "derniere_valeur_disponible",
+          "utilise": true,
+          "source": "OCDE, enquêtes de conjoncture, via FRED (BSCICP02DEM460S)",
+          "signal": "proche de sa moyenne 5 ans",
+          "n_observations": 60
+        },
+        "Chine": {
+          "pays": "Chine",
+          "serie": "CHNBSCICP02STSAM",
+          "frequence": "mensuelle",
+          "valeur": -1.4,
+          "unite": "% (solde, CVS)",
+          "periode": "2026-10",
+          "date_source": "2026-10-01",
+          "z_5ans": -0.4,
+          "statut": "derniere_valeur_disponible",
+          "utilise": true,
+          "source": "OCDE, enquêtes de conjoncture, via FRED (CHNBSCICP02STSAM)",
+          "signal": "proche de sa moyenne 5 ans",
+          "n_observations": 60
+        },
+        "Japon": {
+          "pays": "Japon",
+          "serie": "JPNBSCICP02STSAQ",
+          "frequence": "trimestrielle",
+          "valeur": 19,
+          "unite": "% (solde, CVS)",
+          "periode": "2026-07",
+          "date_source": "2026-07-01",
+          "z_5ans": 2.4,
+          "statut": "perime",
+          "utilise": false,
+          "source": "OCDE, enquêtes de conjoncture, via FRED (JPNBSCICP02STSAQ)",
+          "signal": "périmée (dernière valeur 07/2026)",
+          "n_observations": 20
+        }
+      },
+      "z_moyen": 0.36,
+      "n_utilisees": 3,
+      "methode": "z = (dernière valeur - moyenne 5 ans) / écart-type 5 ans, par pays ; moyenne des z des séries fraîches (< 45 jours après la fin de période)",
+      "source": "OCDE, Business Tendency Surveys (manufacturing), via FRED"
+    },
+    "pmi": {
+      "statut": "retire",
+      "note": "PMI saisi à la main (avril 2026) retiré en v2.3 : remplacé par confiance_industrie (OCDE via FRED)"
+    },
+    "score_demande": 50,
+    "signal_demande": "Demande neutre — équilibré",
+    "n_indicateurs": 4
+  },
+  "module4_stocks": {
+    "statut": "indisponible",
+    "libelle": "Donnée indisponible",
+    "malaisie_tonnes": null,
+    "thailande_tonnes": null,
+    "indonesie_tonnes": null,
+    "ci_tonnes": null,
+    "tendance": null,
+    "derniere_mise_a_jour_connue": null,
+    "sources_a_explorer": ["https://www.lgm.gov.my", "https://www.rubberthai.or.th", "https://apromac.ci"],
+    "note": "Aucune donnée de stocks mesurée : module retiré du rapport (pas de tendance publiée)."
+  },
+  "module5_shipping": {
+    "bdi_valeur": null,
+    "wti_valeur": 86.72,
+    "wti_date": "2026-12-01",
+    "signal_fret": "Données indisponibles (aucune source datée)",
+    "tarif_ci_eu_usd_tonne": null,
+    "delai_abidjan_rotterdam": null,
+    "statut_fret": "indisponible",
+    "fret": {
+      "BDI": {
+        "indicateur": "BDI",
+        "valeur": null,
+        "unite": null,
+        "date_valeur": null,
+        "source": null,
+        "url": null,
+        "statut": "indisponible",
+        "max_jours": 14
+      },
+      "tarif_ci_ue_usd_t": {
+        "indicateur": "tarif_ci_ue_usd_t",
+        "valeur": null,
+        "unite": null,
+        "date_valeur": null,
+        "source": null,
+        "url": null,
+        "statut": "indisponible",
+        "max_jours": 45
+      },
+      "delai_abidjan_rotterdam_j": {
+        "indicateur": "delai_abidjan_rotterdam_j",
+        "valeur": null,
+        "unite": null,
+        "date_valeur": null,
+        "source": null,
+        "url": null,
+        "statut": "indisponible",
+        "max_jours": 45
+      }
+    },
+    "fichier_saisie": "data/reference/fret.csv",
+    "source": "WTI : FRED DCOILWTICO ; BDI, tarif et délai : saisie datée data/reference/fret.csv"
+  },
+  "module6_terrain_ci": {
+    "statut": "absent",
+    "libelle": "Pas de relevé terrain cette semaine",
+    "note_terrain": "",
+    "sentiment_planteurs": null,
+    "disponibilite_latex": null,
+    "prix_marche_reel_fcfa": null,
+    "date_releve": null,
+    "lieu": null,
+    "source": null,
+    "semaine": 50,
+    "fichier_saisie": "data/reference/terrain_ci.csv",
+    "periode": null,
+    "date_source": null,
+    "unite": "sentiment 1-5",
+    "valeur": null,
+    "nature": "D",
+    "version_methode": "Terrain v1",
+    "date_effet_methode": "2026-11-03"
+  },
+  "module7_geopolitique": {
+    "nb_articles": 9,
+    "statut": "ok",
+    "signal": "Tensions significatives — impact potentiel",
+    "articles": [
+      {
+        "titre": "National Farmers’ Day: TCDA defends 10-year rubber export ban to boost local industry",
+        "source": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBraFdnWkFleUtmT2hnVGw5eF9BS25UaDZ1YTZlZ1hRTGg4QU1lQmlnellwNWRUanRVQTNfLUowbEJKdmhIZTE5elBwUjVjUmZyR2FzSXhRRVBMWUw5QThTc0V5QVrSAVxBVV95cUxPZGlaWHdOdHRldHQ3WlJIeVVCZGllWkItRUQ4QUtac2tNdGZMd0IwaWlCRS1IZFg0azZTd0lqTDRRR3pVX2NWdlNCaVZaSmZzLVlEWFlpYnB4UG5HYw?oc=5",
+        "date": "2026-12-07"
+      },
+      {
+        "titre": "Rubber exporters, others protest export ban",
+        "source": "Graphic Online",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTFEQ0sydUVhV3NOU0xLZW4wUVQ5T1dSLWVhckVDdXVxZncyQ2cyU1dQVlRwUS13MXNGMVE0Z3NQUlVHZml3b1dXM2p1Z2d1RlpiTkRXUWxLVC1CczZ5eXpGUUpNcjNzcmt1UmVydGo0am9teDluR1ByVjFtXzROVWQxTnBwYVZWcm9NNjJTWTBQampIdERNZS1JU2JseUtXYkdCVk9R?oc=5",
+        "date": "2026-12-03"
+      },
+      {
+        "titre": "Rubber Producers Appeal to Mahama to Lift 10-Year Raw Rubber Export Ban",
+        "source": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WVW9yVFM0TVAwd3NrdUVDZnZaU3pBQjdKUmdwN3VZblJJNXVWT09HQkpRQ1VKeDJENENiUFpUaXY0ZnhBVTJpRF9jRHdBcTBZeFo5XzVvNG9vU29BMEFxeU5BTdIBXEFVX3lxTE5yX0RpV0YyOXYzX3JjT2RZWGR5UGxrOW90dUdDTW44Nkw1SVkzVkRLU3hQaGRxaEtIaTRYWE9pTTY5VE96aWNZYjhYbDJpYm1aNUZnd01qUmttWXh6?oc=5",
+        "date": "2026-12-02"
+      },
+      {
+        "titre": "Rubber actors petition Prez Mahama to suspend raw rubber export ban",
+        "source": "3News",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU21sYUd1VHlDYzM3LUpfZmJRN1VHOHItelBzdHk4X0N5eXAtRVkxcklOeU45bEY3eU5SNkFSRTFxSXBldDY5X3lwM29Ha1NrR21Mek1KaTQ1ekk4dThvMnBsMGFXbm9CMUdpUGhxMm95RVJvTWpfMGdBclNVVDdyV2Z5Qmt4QnNXOXZSbGRoc2dRZk1ndE5B?oc=5",
+        "date": "2026-12-02"
+      },
+      {
+        "titre": "Rubber Traders Demand Review of 10-Year Raw Rubber Export Ban",
+        "source": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUbS1XdnVzdHd0NGRnMGRBNmJTeUIxT0JoWVNmdlhZWmFsYWs3anpQa1p4amxtdHRlMmVXUk5zQXhXN3FKN25TZlBma1IwWE5acXU1RGlaZmpiOWZuc2dLVnhTMNIBXEFVX3lxTE5XMzhCUmhPZ3J1NE1xUGlRbnc1NG56eGpXOVhnbk9vTGk3RmM0Q2d5TmtrVG14X21VUmFYVklhTUlzQWhLc1BHdk9sUnB6WEh2UDFNUi1KM2VLaVJ5?oc=5",
+        "date": "2026-12-02"
+      },
+      {
+        "titre": "Rubber traders protest 10-year ban on raw rubber export",
+        "source": "MyJoyOnline",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDFvaU8xSHQ4SlI3SDM1ai1mNVV2ZXJmaklqVG5oQzRhWnFyeGpzSkl5ZXgzZy1OTl9fOE4taHNUSGN5REhwa2htM2VCOFJFTXplb1ZVM3FVU2R3T3FQYlRNdElOU1RKdkdnanFUTUdnOThyTmFQQjh2dUthb2VPNnlzMEY1LU9uMG5yRg?oc=5",
+        "date": "2026-12-02"
+      },
+      {
+        "titre": "Ban on Rubber Exports: Rubber producers stage protest over decade-long export ban",
+        "source": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjQVNqeXRzbk5VZndTSHFpTWFhdnFQbjctRUNhaXUzbV8tcWY2UldkaHZ0eTVkckhmZW1VSDlmZEJRVDdsd0xLcjFmTWpwSlZyX21vREQ2UHNqUGhJZkg3TGx1ZELSAVxBVV95cUxNdGdMZUlOUkJEcUg2T253NzNrN3FlbEgxVVpGRjdJcWhSSWl4eTJTMVA2azRFSmNMLTNYWGpIeklXXzBFUmVmV3lPbnRlbXg2blI5QVBIZVNJM1ZuZQ?oc=5",
+        "date": "2026-12-02"
+      },
+      {
+        "titre": "Rubber export ban sparks protests; Parliament summons BoG Governor over cyberattacks",
+        "source": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ReG1aRHpIRXpIM0JLdFQ1bTdub2dqX0RqV092d2xPYlU0cE1BdVFTVW53UE82UGN0ajJXdzFQMTVnbnNrbmdoWU0tNV9odmhtOVVGVlJWX01LYUR2djR4V3oxaUHSAVxBVV95cUxOSFhtNVpBTFZZQ2MwV1pPZE9VWVFhTEw2SF9sT29aNlZPNHBRVVFiZV9XZG5QWTZRTkNFY25hU1JnQzV3a0JtNVphZmtYSkVfRGFXekkteTFoWGV5QQ?oc=5",
+        "date": "2026-12-02"
+      },
+      {
+        "titre": "Coalition of Natural Rubber Actors demonstrate against 10-year ban",
+        "source": "Adomonline.com",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDNadWRVNHJNZl8xcDV3VlE2cXFZd21FdkEtc0JGQWtqRmsxSFc2RjFfV2VXaEhnT2duNGlITmE0Y2Mwd0FoejNmSG5sV0psS014TnZGQ3RfR2Y2TW1LWTlxanJmQzNiQ0QxZ3Z0OU1HanZtS203bUFhOEppRjdJejUyM2FCX3VaM0ZySTI5RF9YWjJLb2RzNUhR?oc=5",
+        "date": "2026-12-03"
+      }
+    ],
+    "source": "Actualités de la semaine (script 02, flux RSS), titres marqués « tension »",
+    "date_debut": "2026-11-30",
+    "date_fin": "2026-12-07"
+  },
+  "pre_rsi": {
+    "score": 58,
+    "publie": true,
+    "n_disponibles": 4,
+    "min_composantes": 3,
+    "scores": {
+      "meteo": 50,
+      "devises": 70,
+      "demande": 50,
+      "terrain": null,
+      "geo": 70
+    },
+    "poids_nominaux": {
+      "meteo": 0.25,
+      "devises": 0.2,
+      "demande": 0.25,
+      "terrain": 0.15,
+      "geo": 0.15
+    },
+    "poids_effectifs": {
+      "meteo": 0.2941,
+      "devises": 0.2353,
+      "demande": 0.2941,
+      "terrain": 0,
+      "geo": 0.1765
+    },
+    "contributions": {
+      "meteo": 14.71,
+      "devises": 16.47,
+      "demande": 14.71,
+      "terrain": null,
+      "geo": 12.35
+    },
+    "sens": {
+      "meteo": "neutre",
+      "devises": "hausse",
+      "demande": "neutre",
+      "terrain": null,
+      "geo": "hausse"
+    },
+    "composantes_absentes": "terrain",
+    "signal": "Légèrement haussier — marché bien orienté",
+    "signal_en": "Slightly bullish — market well oriented",
+    "raison_non_publie": null,
+    "valeur": 58,
+    "unite": "score 0-100 (> 55 haussier, < 45 baissier)",
+    "periode": "2026-W50",
+    "source": "Calcul RubberSignal Technologies (modules 1, 2, 3, 6, 7 de ce fichier)",
+    "date_source": "2026-12-07",
+    "publiable": true,
+    "methode": "Somme pondérée des composantes disponibles (scores orientés prix), divisée par la somme de leurs poids ; poids nominaux météo 25 %, devises 20 %, demande 25 %, terrain 15 %, géopolitique 15 % (non backtestés) ; non publié sous 3 composantes. Analyse, pas un indice de prix.",
+    "nature": "E",
+    "version_methode": "Pré-RSI v2.1",
+    "date_effet_methode": "2026-11-18"
+  }
+}
