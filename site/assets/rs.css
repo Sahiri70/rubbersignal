@@ -291,7 +291,7 @@ ul.plain li + li { margin-top: 4px; }
 .soustitre { font-size: 17px; margin: 26px 0 12px; }
 .personne { display: grid; gap: 22px; margin-top: 18px; align-items: start; }
 @media (min-width: 720px) { .personne { grid-template-columns: 170px 1fr; } }
-.personne img { width: 163px; height: 210px; object-fit: cover; border-radius: 12px; border: 1px solid var(--border); }
+.personne .logo-grand { width: 163px; height: 163px; display: block; }
 .personne h3 { font-size: 20px; }
 .personne .role { color: var(--brand); font-weight: 600; font-size: 14px; margin-top: 4px; }
 .personne ul { margin: 12px 0; padding-left: 18px; color: var(--ink-2); font-size: 14.5px; }
