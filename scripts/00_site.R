@@ -7,7 +7,12 @@
 #           - champs choisis un par un dans le JSON (liste blanche) : rien de ce
 #             qui dérive d'une cotation sous licence n'est copié ;
 #           - aucune clé, aucun appel réseau, aucun calcul nouveau hors RSCI
-#             historique (même fonction rs_calcul_rsci que le rapport).
+#             historique (même fonction rs_calcul_rsci que le rapport) ;
+#           - prix APROMAC et RSCI publiés en valeur seulement si le mois est
+#             confirmé (RS_RSCI_EXIGE_CONFIRMATION, 00_regles.R §5 bis) ; sources
+#             affichées sous forme de mention publique (10/12/2026).
+# Compatibilité : terminal.json est relu par scripts/10_note_mensuelle.R :
+#   on AJOUTE des champs, on n'en retire ni n'en renomme aucun.
 # Prérequis : 00_regles.R et 00_base.R chargés.
 # ============================================================
 
@@ -141,33 +146,54 @@ rs_site_production <- function(obs, zones_f = "data/reference/zones_satellite.cs
 
 # Historique du RSCI (v2.1) : un point par mois de prix APROMAC
 #   apromac : data.frame(mois, prix_fcfa, type, source, date_publication, origine)
-rs_site_rsci_historique <- function(apromac, obs) {
+#   ref     : fichier de saisie lu par rs_apromac_confirmations_lire (colonne
+#             « confirmation ») ; un mois absent du fichier est « non confirme ».
+#   exige   : RS_RSCI_EXIGE_CONFIRMATION. Un mois non publiable garde sa ligne
+#             (mois, type, source publique, confirmation) mais SANS valeur :
+#             apromac_fcfa, prix_sec_usd, rsci_pct et ecart_pts valent null.
+# Champs ajoutés le 10/12/2026 (aucun retiré ni renommé) : confirmation, publie,
+#   source_media, source_confirmee_par, source_date, source_url. « source » porte
+#   désormais la mention publique (média, date), jamais le texte de saisie.
+rs_site_rsci_historique <- function(apromac, obs, ref = NULL, exige = RS_RSCI_EXIGE_CONFIRMATION) {
   if (is.null(apromac) || nrow(apromac) == 0) return(list())
+  if (is.null(ref)) stop("RSCI : fichier de saisie APROMAC (colonne confirmation) requis pour publier l'historique")
   bm <- rs_site_points(obs, "BM_TSR20"); fx <- rs_site_points(obs, "BCE_USD_EUR_M")
   fx2 <- rs_site_points(obs, "FRED_EXUSEU")
   lapply(seq_len(nrow(apromac)), function(i) {
     a <- apromac[i, ]
-    ref <- rs_mois_precedent(a$mois)
-    tsr <- bm$v[match(ref, bm$p)]
-    t   <- fx$v[match(ref, fx$p)]; sec <- FALSE
-    if (!is.finite(t)) { t <- fx2$v[match(ref, fx2$p)]; sec <- is.finite(t) }
+    k <- match(a$mois, ref$mois)
+    conf <- if (is.na(k)) "non confirme" else ref$confirmation[k]
+    pub  <- rs_apromac_publiable(conf, exige)
+    sp   <- if (is.na(k)) rs_apromac_source_publique(.rs_txt1(a$source, ""), NA_character_, .rs_txt1(a$date_publication))
+            else rs_apromac_source_publique(ref$source[k], ref$url[k], ref$date_publication[k])
+    m_ref <- rs_mois_precedent(a$mois)
+    tsr <- bm$v[match(m_ref, bm$p)]
+    t   <- fx$v[match(m_ref, fx$p)]; sec <- FALSE
+    if (!is.finite(t)) { t <- fx2$v[match(m_ref, fx2$p)]; sec <- is.finite(t) }
     calc <- rs_calcul_rsci(as.numeric(a$prix_fcfa), if (is.finite(t)) RS_XOF_PAR_EUR / t else NA_real_,
                            tsr, a$mois, RS_DRC_REFERENCE)
     faible <- grepl("source faible|non officielle", a$source %||% "", ignore.case = TRUE) ||
               grepl("confirmer", a$type %||% "", ignore.case = TRUE)
-    list(mois = a$mois, apromac_fcfa = as.numeric(a$prix_fcfa), type = .rs_txt1(a$type, ""),
-         source = .rs_txt1(a$source, ""), date_publication = .rs_txt1(a$date_publication),
+    v <- function(x) if (pub) x else NA_real_
+    list(mois = a$mois, apromac_fcfa = v(as.numeric(a$prix_fcfa)), type = rs_apromac_type_public(.rs_txt1(a$type, "")),
+         source = sp$mention, date_publication = .rs_txt1(a$date_publication),
          origine = .rs_txt1(a$origine, ""), source_faible = faible,
-         ref_mois = ref, tsr20_ref = if (is.finite(tsr)) tsr else NA_real_,
+         ref_mois = m_ref, tsr20_ref = if (is.finite(tsr)) tsr else NA_real_,
          taux_usd_eur = if (is.finite(t)) round(t, 4) else NA_real_, taux_secondaire = sec,
-         prix_sec_usd = calc$prix_planteur_sec_usd, rsci_pct = calc$rsci_pct,
-         part_officielle_pct = calc$taux$part_planteur_pct, ecart_pts = calc$ecart_pts)
+         prix_sec_usd = v(calc$prix_planteur_sec_usd), rsci_pct = v(calc$rsci_pct),
+         part_officielle_pct = calc$taux$part_planteur_pct, ecart_pts = v(calc$ecart_pts),
+         confirmation = conf, publie = pub,
+         source_media = sp$media, source_confirmee_par = sp$confirmee_par,
+         source_date = sp$date, source_url = sp$url)
   })
 }
 
 # Jeu de données public complet. j : JSON de la semaine (liste, simplifyVector = FALSE) ou NULL
+#   apromac_ref : chemin du fichier de saisie APROMAC (ou data.frame déjà lu)
+#   exige       : règle de confirmation (RS_RSCI_EXIGE_CONFIRMATION, 00_regles.R)
 rs_site_donnees <- function(dir_db = RS_DB_DIR, j = NULL, validations = rs_validation_lire(),
-                            aujourdhui = Sys.Date()) {
+                            aujourdhui = Sys.Date(), apromac_ref = "data/reference/prix_apromac.csv",
+                            exige = RS_RSCI_EXIGE_CONFIRMATION) {
   series <- rs_db_lire_series(dir_db)
   obs    <- rs_db_lire_obs(dir_db)
   pub    <- series[series$publiable == "oui", , drop = FALSE]
@@ -183,7 +209,14 @@ rs_site_donnees <- function(dir_db = RS_DB_DIR, j = NULL, validations = rs_valid
     mois = .rs_txt1(x$mois), prix_fcfa = .rs_num1(x$prix_fcfa), type = .rs_txt1(x$type, ""),
     source = .rs_txt1(x$source, ""), date_publication = .rs_txt1(x$date_publication),
     origine = .rs_txt1(x$origine, ""), stringsAsFactors = FALSE))) else NULL
-  rsci_hist <- rs_site_rsci_historique(apromac, obs)
+  ref_ap <- if (is.null(apromac)) NULL else if (is.data.frame(apromac_ref)) apromac_ref
+            else rs_apromac_confirmations_lire(apromac_ref)
+  rsci_hist <- rs_site_rsci_historique(apromac, obs, ref_ap, exige)
+  ap_non_pub <- vapply(Filter(function(x) !isTRUE(x$publie), rsci_hist), function(x) x$mois, character(1))
+  # Base : un mois APROMAC de la base absent de l'historique n'est pas publiable non plus
+  ap_base <- obs$date_valeur[obs$serie_id == "APROMAC"]
+  ap_pub  <- vapply(Filter(function(x) isTRUE(x$publie), rsci_hist), function(x) x$mois, character(1))
+  if (!isFALSE(exige)) ap_non_pub <- union(ap_non_pub, setdiff(ap_base, ap_pub))
 
   # ── Pré-RSI et volatilité : repris tels quels s'ils sont publiés
   pr <- j$signaux_faibles$pre_rsi
@@ -222,7 +255,9 @@ rs_site_donnees <- function(dir_db = RS_DB_DIR, j = NULL, validations = rs_valid
   # (séries sans aucune valeur exclues : le site ne compte que ce qui est publié)
   pub <- pub[pub$serie_id %in% obs$serie_id, , drop = FALSE]
   catalogue <- lapply(seq_len(nrow(pub)), function(i) {
-    s <- pub[i, ]; pts <- rs_site_points(obs, s$serie_id); n <- nrow(pts)
+    s <- pub[i, ]; pts <- rs_site_points(obs, s$serie_id)
+    if (s$serie_id == "APROMAC") pts <- pts[!pts$p %in% ap_non_pub, , drop = FALSE]   # mois non confirmés : sans valeur
+    n <- nrow(pts)
     list(serie_id = s$serie_id, libelle_fr = s$libelle_fr, libelle_en = s$libelle_en, frequence = s$frequence,
          unite = s$unite, nature = s$nature, licence = s$licence, source = s$source, url = s$url_source,
          version = s$version_methode, n = n,
@@ -249,10 +284,40 @@ rs_site_donnees <- function(dir_db = RS_DB_DIR, j = NULL, validations = rs_valid
       c(af, list(maj_eurostat = .rs_txt1(j$rapi_afrique$date_maj_eurostat, .rs_txt1(rapi$date_maj_eurostat)),
                  statut = .rs_txt1(j$rapi_afrique$statut, "base"),
                  phrase_fr = .rs_txt1(j$rapi_afrique$phrase_fr, ""), phrase_en = .rs_txt1(j$rapi_afrique$phrase_en, ""))) else NULL,
-    rsci =list(version = rs_version_methode("rsci"), drc = RS_DRC_REFERENCE, historique = rsci_hist),
+    rsci =list(version = rs_version_methode("rsci"), drc = RS_DRC_REFERENCE, historique = rsci_hist,
+               exige_confirmation = !isFALSE(exige), mois_non_confirmes = as.list(sort(ap_non_pub))),
     references = list(bm_tsr20 = ref("BM_TSR20"), fmi = ref("FMI_PRUBBUSDM")),
     production = rs_site_production(obs),
     pre_rsi = pre_rsi, volatilite = vol, meteo = meteo, actualites = actualites, catalogue = catalogue)
+}
+
+# CSV public, lignes APROMAC (mêmes colonnes) : même règle que le terminal.
+#   - mois non confirmé : valeur vide, statut_qc « non_confirme » ;
+#   - source : mention publique (média, date ; confirmation), jamais le texte de saisie ;
+#   - methode : type « a confirmer » remplacé par « type non précisé ».
+rs_site_apromac_csv <- function(pub, rsci) {
+  i <- which(pub$serie_id == "APROMAC")
+  if (length(i) == 0) return(pub)
+  h  <- rsci$historique %||% list()
+  hm <- vapply(h, function(x) x$mois, character(1))
+  nc <- unlist(rsci$mois_non_confirmes %||% list())
+  for (k in i) {
+    m <- pub$date_valeur[k]; j <- match(m, hm)
+    if (!is.na(j)) {
+      x <- h[[j]]
+      mention <- x$source; conf <- x$confirmation %||% "non confirme"; par <- x$source_confirmee_par %||% NA
+    } else {
+      sp <- rs_apromac_source_publique(pub$source[k], pub$url_source[k], pub$date_source[k])
+      mention <- sp$mention; conf <- "non confirme"; par <- sp$confirmee_par
+    }
+    pub$source[k] <- paste0(mention, if (!is.na(par)) paste0(" ; confirmé par ", par) else "",
+                            " ; confirmation : ", rs_apromac_confirmation_libelle(conf, "fr"))
+    pub$methode[k] <- gsub("(a confirmer)", "(type non précisé)", pub$methode[k], fixed = TRUE)
+    if (m %in% nc || (is.na(j) && !isFALSE(rsci$exige_confirmation))) {
+      pub$valeur[k] <- NA; pub$statut_qc[k] <- "non_confirme"
+    }
+  }
+  pub
 }
 
 # Écrit site/data/terminal.json, terminal.js (lisible sans serveur) et le CSV public
@@ -264,6 +329,7 @@ rs_site_ecrire <- function(d, dir_out = RS_SITE_DIR, dir_db = RS_DB_DIR) {
   ecrire(paste0("window.RS_DATA = ", txt, ";\n"), file.path(dir_out, "terminal.js"))
   series <- rs_db_lire_series(dir_db); obs <- rs_db_lire_obs(dir_db)
   pub <- obs[obs$serie_id %in% series$serie_id[series$publiable == "oui"], , drop = FALSE]
+  pub <- rs_site_apromac_csv(pub, d$rsci)
   con <- file(file.path(dir_out, "observations_publiques.csv"), open = "wb")
   utils::write.csv(pub, con, row.names = FALSE, na = "", fileEncoding = "UTF-8"); close(con)
   invisible(list(n_series = length(d$catalogue), n_obs = nrow(pub)))

@@ -462,6 +462,21 @@
     return out;
   }
 
+  // Prix APROMAC : publié en valeur seulement si confirmé (2 sources ou exception
+  // documentée). Champ « publie » absent (ancien fichier) : comportement d'avant.
+  function publie(r) { return !!r && r.publie !== false; }
+  function confLabel(c) {
+    if (c === '2 sources') return t('2 sources', '2 sources');
+    if (c === 'exception documentee') return t('exception documentée', 'documented exception');
+    return t('non confirmé', 'not confirmed');
+  }
+  function sourceMention(r) {
+    if (r.confirmation === undefined) return r.source;     // ancien fichier
+    return r.source + (r.source_confirmee_par ? t(' ; confirmé par ', '; confirmed by ') + r.source_confirmee_par : '') +
+      ' · ' + confLabel(r.confirmation);
+  }
+  var NC_TXT = function () { return t('Non confirmé par deux sources : valeur non publiée', 'Not confirmed by two sources: value not published'); };
+
   function drawPlanteur() {
     var h = D.rsci.historique;
     if (!h.length) return;
@@ -471,32 +486,59 @@
     var extra = function (i) {
       var r = by[axis[i]];
       if (!r) return t('Prix officiel non disponible pour ce mois', 'Official price not available for this month');
-      return RS.int(r.apromac_fcfa) + ' FCFA/kg · ' + r.type + (r.source_faible ? t(' · source à confirmer', ' · source to be confirmed') : '');
+      if (!publie(r)) return NC_TXT();
+      return RS.int(r.apromac_fcfa) + ' FCFA/kg · ' + r.type + ' · ' + sourceMention(r) +
+        (r.confirmation === undefined && r.source_faible ? t(' · source à confirmer', ' · source to be confirmed') : '');
     };
+    var rv = axis.map(function (p) { return publie(by[p]) ? by[p].rsci_pct : null; });
+    var rok = rv.filter(ok);
+    var rdec = rok.length && Math.max.apply(null, rok) - Math.min.apply(null, rok) < 4 ? 1 : 0;   // axe lisible sur peu de mois
     C.line($('c-rsci'), {
       x: axis, xFmt: RS.month, height: 240, endLabels: true,
-      series: [{ name: 'RSCI', color: S1, values: axis.map(function (p) { return by[p] ? by[p].rsci_pct : null; }) }],
-      yFmt: function (v) { return RS.pct(v, 0); }, tipFmt: function (v) { return RS.pct(v, 1); }, tipExtra: extra,
+      series: [{ name: 'RSCI', color: S1, values: rv }],
+      yFmt: function (v) { return RS.pct(v, rdec); }, tipFmt: function (v) { return RS.pct(v, 1); }, tipExtra: extra,
       label: t('Part du prix TSR20 reçue par le planteur', 'Share of the TSR20 price received by the farmer')
     });
     C.bars($('c-apromac'), {
       x: axis, xFmt: RS.month, height: 240, color: S1, name: t('Prix APROMAC', 'APROMAC price'),
-      values: axis.map(function (p) { return by[p] ? by[p].apromac_fcfa : null; }),
+      values: axis.map(function (p) { return publie(by[p]) ? by[p].apromac_fcfa : null; }),
+      gapLabel: function (i) { var r = by[axis[i]]; return r ? (publie(r) ? null : t('n.c.', 'n.c.')) : t('n.d.', 'n.a.'); },
       yFmt: function (v) { return RS.int(v); }, tipFmt: function (v) { return RS.int(v) + ' FCFA/kg'; },
-      tipExtra: function (i) { var r = by[axis[i]]; return r ? r.type + (r.source_faible ? t(' · source à confirmer', ' · source to be confirmed') : '') : t('Non disponible', 'Not available'); },
+      tipExtra: function (i) { var r = by[axis[i]]; return r ? (publie(r) ? r.type + ' · ' + sourceMention(r) : NC_TXT()) : t('Non disponible', 'Not available'); },
       label: t('Prix officiel APROMAC du mois', 'Official monthly APROMAC price')
     });
 
-    C.table(clear($('t-rsci')), [
+    var nc = function (r, txt) { return publie(r) ? txt : t('non confirmé', 'not confirmed'); };
+    var host = clear($('t-rsci'));
+    C.table(host, [
       { label: t('Mois du prix', 'Price month'), left: true, get: function (r) { return RS.month(r.mois, true); } },
-      { label: 'APROMAC (FCFA/kg)', get: function (r) { return RS.int(r.apromac_fcfa); } },
+      { label: 'APROMAC (FCFA/kg)', get: function (r) { return nc(r, RS.int(r.apromac_fcfa)); } },
       { label: t('TSR20 de référence', 'Reference TSR20'), get: function (r) { return RS.num(r.tsr20_ref, 2) + ' (' + RS.month(r.ref_mois) + ')'; } },
       { label: t('Taux USD/EUR', 'USD/EUR rate'), get: function (r) { return RS.num(r.taux_usd_eur, 4); } },
-      { label: t('Prix sec (USD/kg)', 'Dry price (USD/kg)'), get: function (r) { return RS.num(r.prix_sec_usd, 3); } },
-      { label: 'RSCI', get: function (r) { return RS.pct(r.rsci_pct, 1); } },
+      { label: t('Prix sec (USD/kg)', 'Dry price (USD/kg)'), get: function (r) { return nc(r, RS.num(r.prix_sec_usd, 3)); } },
+      { label: 'RSCI', get: function (r) { return nc(r, RS.pct(r.rsci_pct, 1)); } },
       { label: t('Part officielle (du prix net)', 'Official share (of net price)'), get: function (r) { return RS.pct(r.part_officielle_pct, 0); } },
-      { label: t('Type de prix et source', 'Price type and source'), left: true, wrap: true, get: function (r) { return r.type + ' · ' + r.source + (r.source_faible ? t(' (à confirmer)', ' (to be confirmed)') : ''); } }
+      { label: t('Type de prix et source', 'Price type and source'), left: true, wrap: true, get: function (r) {
+        if (!publie(r)) return NC_TXT();
+        return r.type + ' · ' + sourceMention(r) + (r.confirmation === undefined && r.source_faible ? t(' (à confirmer)', ' (to be confirmed)') : ''); } }
     ], h.slice().reverse(), t('Historique mensuel (nature E, méthode ', 'Monthly history (nature E, method ') + D.rsci.version + ')', true);
+
+    // Sources des prix publiés : média, date, lien, statut de confirmation
+    var pubs = h.filter(function (r) { return publie(r) && r.confirmation !== undefined; }).reverse();
+    if (pubs.length) {
+      RS.el('p', 'note', t('Sources des prix APROMAC publiés :', 'Sources of the published APROMAC prices:'), host);
+      var ul = RS.el('ul', 'note', null, host);
+      pubs.forEach(function (r) {
+        var li = RS.el('li', null, RS.month(r.mois, true) + ' : ', ul);
+        if (r.source_url) {
+          var a = RS.el('a', null, r.source_media, li);
+          a.href = r.source_url; a.rel = 'noopener noreferrer nofollow'; a.target = '_blank';
+        } else RS.el('span', null, r.source_media, li);
+        RS.el('span', null, (r.source_date ? ', ' + RS.date(r.source_date) : t(', date non indiquée', ', date not given')) +
+          (r.source_confirmee_par ? t(' ; confirmé par ', '; confirmed by ') + r.source_confirmee_par : '') +
+          ' · ' + confLabel(r.confirmation), li);
+      });
+    }
 
     var i = lastWith(h, 'rsci_pct');
     var f = clear($('fiche-rsci'));

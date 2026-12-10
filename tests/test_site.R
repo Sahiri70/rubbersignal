@@ -55,10 +55,19 @@ json_test <- function() list(
                                  depart = list(serie = "BM_TSR20", date = "2026-10")),
                      resultats = list(S4 = list(horizon_sem = 4, date_horizon = "2026-12-14", p10 = 2.41, p25 = 2.47, p50 = 2.55, p75 = 2.63, p90 = 2.70)))
 )
+# Fichier de saisie APROMAC de test (colonne « confirmation », 10/12/2026) :
+# septembre confirmé ; juillet et octobre non confirmés.
+ref_test <- function() data.frame(
+  mois = c("2026-07", "2026-09", "2026-10"), prix_fcfa_kg = c(493, 484, 470),
+  type = c("carreau usine", "carreau usine", "a confirmer"),
+  source = c("AIP", "Presse, article du 02/09/2026 (confirme par Journal B)", "blog (source faible, non officielle)"),
+  url = c("https://www.aip.ci/?p=1", "https://presse.example/sept", "https://blog.example/x"),
+  date_publication = c("2026-07-03", "2026-09-02", ""),
+  confirmation = c("non confirme", "2 sources", "non confirme"), stringsAsFactors = FALSE)
 
 test_that("Export : séries publiables seulement, aucune valeur sous licence", {
   dir <- base_test()
-  d <- rs_site_donnees(dir, json_test(), validations = rs_validation_lire(tempfile()), aujourdhui = as.Date("2026-11-16"))
+  d <- rs_site_donnees(dir, json_test(), validations = rs_validation_lire(tempfile()), apromac_ref = ref_test(), aujourdhui = as.Date("2026-11-16"))
   ids <- vapply(d$catalogue, function(s) s$serie_id, character(1))
   expect_false(any(c("MRB_SMR20", "SGX_TSR20", "INDEXMUNDI") %in% ids))
   expect_true(all(c("BM_TSR20", "RAPI_CI_CIF_USD") %in% ids))
@@ -81,7 +90,7 @@ test_that("Export : séries publiables seulement, aucune valeur sous licence", {
 
 test_that("Export : matrice RAPI-CI tirée de la base, volumes en tonnes, drapeaux", {
   dir <- base_test()
-  d <- rs_site_donnees(dir, json_test(), validations = rs_validation_lire(tempfile()))
+  d <- rs_site_donnees(dir, json_test(), validations = rs_validation_lire(tempfile()), apromac_ref = ref_test())
   m <- d$rapi$mois
   expect_equal(vapply(m, function(x) x$p, character(1)), c("2026-06", "2026-07", "2026-08", "2026-09"))
   der <- m[[4]]
@@ -89,7 +98,7 @@ test_that("Export : matrice RAPI-CI tirée de la base, volumes en tonnes, drapea
   expect_equal(der$tsr20_bm, 2.41); expect_false(der$revise); expect_true(der$asie_complet)
   # Révision Eurostat d'une quantité : le mois est marqué révisé
   rs_db_ajouter(rs_db_obs("COMEXT_QTE_CI", "2026-08", 299000, "2026-08-01", "2026-11-23"), dir)
-  m2 <- rs_site_donnees(dir, json_test(), validations = rs_validation_lire(tempfile()))$rapi$mois
+  m2 <- rs_site_donnees(dir, json_test(), validations = rs_validation_lire(tempfile()), apromac_ref = ref_test())$rapi$mois
   expect_true(m2[[3]]$revise); expect_equal(m2[[3]]$vol_t, 29900)
   o <- d$rapi$origines
   expect_equal(o$fin, "2026-09")
@@ -98,9 +107,9 @@ test_that("Export : matrice RAPI-CI tirée de la base, volumes en tonnes, drapea
   expect_equal(ci$prix_eur_kg, round((58111000 + 59982000 + 61940846 + 72038166) / ((305890 + 310120 + 297210 + 344590) * 100), 3))
 })
 
-test_that("Export : historique RSCI v2.1 (taux BCE du mois de référence), source faible signalée", {
+test_that("Export : historique RSCI v2.1 (taux BCE du mois de référence), source faible signalée (mois non publié)", {
   dir <- base_test()
-  h <- rs_site_donnees(dir, json_test(), validations = rs_validation_lire(tempfile()))$rsci$historique
+  h <- rs_site_donnees(dir, json_test(), validations = rs_validation_lire(tempfile()), apromac_ref = ref_test())$rsci$historique
   sept <- Filter(function(x) x$mois == "2026-09", h)[[1]]
   expect_equal(sept$ref_mois, "2026-08"); expect_equal(sept$tsr20_ref, 2.24); expect_equal(sept$taux_usd_eur, 1.1593)
   expect_equal(sept$rsci_pct, rs_calcul_rsci(484, 655.957 / 1.1593, 2.24, "2026-09", 0.60)$rsci_pct)
@@ -112,13 +121,13 @@ test_that("Export : historique RSCI v2.1 (taux BCE du mois de référence), sour
 
 test_that("Export : Pré-RSI, volatilité et météo repris seulement s'ils sont publiables", {
   dir <- base_test(); j <- json_test()
-  d <- rs_site_donnees(dir, j, validations = rs_validation_lire(tempfile()))
+  d <- rs_site_donnees(dir, j, validations = rs_validation_lire(tempfile()), apromac_ref = ref_test())
   expect_equal(d$pre_rsi$score, 52); expect_length(d$pre_rsi$composantes, 5)
   expect_equal(d$volatilite$horizons[[1]]$p90, 2.70)
   expect_null(names(d$meteo$zones))                 # tableau JSON, pas un objet
   j$signaux_faibles$pre_rsi$publie <- FALSE
   j$monte_carlo$meta$depart$serie <- "MRB_SMR20"    # départ sous licence : volatilité non exportée
-  d2 <- rs_site_donnees(dir, j, validations = rs_validation_lire(tempfile()))
+  d2 <- rs_site_donnees(dir, j, validations = rs_validation_lire(tempfile()), apromac_ref = ref_test())
   expect_null(d2$pre_rsi); expect_null(d2$volatilite)
 })
 

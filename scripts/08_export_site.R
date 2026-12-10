@@ -31,4 +31,7 @@ d <- rs_site_donnees(j = fromJSON(f_sem, simplifyVector = FALSE))
 r <- rs_site_ecrire(d)
 cat("   Séries publiables :", r$n_series, "| observations :", r$n_obs, "\n")
 cat("   RAPI-CI :", length(d$rapi$mois), "mois | RSCI :", length(d$rsci$historique), "mois | validation :", d$meta$validation$statut, "\n")
+nc <- unlist(d$rsci$mois_non_confirmes)
+cat(paste0("   APROMAC/RSCI non confirmés, publiés sans valeur", if (isTRUE(d$rsci$exige_confirmation)) "" else " (RÈGLE DÉSACTIVÉE)",
+           " : ", length(nc), if (length(nc)) paste0(" (", paste(nc, collapse = ", "), ")") else "", "\n"))
 cat("Écrit : site/data/terminal.json, terminal.js, observations_publiques.csv\n")

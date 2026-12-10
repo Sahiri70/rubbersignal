@@ -184,7 +184,8 @@
   }
 
   /* Barres verticales depuis une ligne de base à zéro.
-     o : { x, xFmt, values, color, name, yFmt, tipFmt, height, label, tipExtra(i) } */
+     o : { x, xFmt, values, color, name, yFmt, tipFmt, height, label, tipExtra(i),
+           gapLabel(i) : texte court posé sur la ligne de base d'un mois sans valeur (ex. « n.c. ») } */
   function bars(host, o) {
     host.textContent = '';
     host.classList.add('chart');
@@ -202,7 +203,11 @@
     axes(svg, g, tk, ys, o.yFmt, o.x, xs, o.xFmt);
     var y0 = ys(0), marks = [], lastI = -1;
     o.values.forEach(function (v, i) {
-      if (!fin(v)) { marks.push(null); return; }
+      if (!fin(v)) {
+        var gl = o.gapLabel ? o.gapLabel(i) : null;
+        if (gl) S('text', { x: xs(i), y: y0 - 5, 'text-anchor': 'middle' }, svg).textContent = gl;
+        marks.push(null); return;
+      }
       lastI = i;
       var x = xs(i) - bw / 2, y1 = ys(v), h = Math.abs(y1 - y0);
       var r = Math.min(4, bw / 2, h), s = v >= 0 ? 1 : -1;

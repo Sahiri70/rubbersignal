@@ -192,6 +192,69 @@ rs_apromac_dernier <- function(h, aujourdhui = Sys.Date()) {
                      alerte = alerte))
 }
 
+# ── 5 bis. PRIX APROMAC : CONFIRMATION ET MENTION PUBLIQUE ────
+# Règle de publication (10/12/2026, la même que la note mensuelle) : un mois
+# APROMAC n'est publié en valeur (prix ET RSCI) que si la colonne « confirmation »
+# de data/reference/prix_apromac.csv vaut « 2 sources » ou « exception documentee ».
+# Sinon il apparaît « non confirmé », sans chiffre. Un mois venu seulement de la
+# presse automatique (absent du fichier de saisie) est « non confirme ».
+# UN SEUL RÉGLAGE : FALSE republierait tous les mois saisis (décision de l'évaluateur).
+RS_RSCI_EXIGE_CONFIRMATION <- TRUE
+RS_APROMAC_CONFIRMATIONS <- c("2 sources", "exception documentee", "non confirme")
+RS_APROMAC_CONFIRMATIONS_PUBLIABLES <- c("2 sources", "exception documentee")
+
+# Fichier de saisie + colonne « confirmation » obligatoire et contrôlée (arrêt sinon)
+rs_apromac_confirmations_lire <- function(f = "data/reference/prix_apromac.csv") {
+  m <- rs_apromac_manuel_lire(f)
+  if (!"confirmation" %in% names(m))
+    stop("APROMAC : colonne « confirmation » absente de ", f, " (2 sources / exception documentee / non confirme)")
+  bad <- !m$confirmation %in% RS_APROMAC_CONFIRMATIONS
+  if (any(bad)) stop("APROMAC : confirmation inconnue dans ", f, ", ligne(s) ", paste(which(bad), collapse = ", "))
+  if (anyDuplicated(m$mois)) stop("APROMAC : mois en double dans ", f, " : ", paste(unique(m$mois[duplicated(m$mois)]), collapse = ", "))
+  m
+}
+
+rs_apromac_publiable <- function(confirmation, exige = RS_RSCI_EXIGE_CONFIRMATION) {
+  if (isFALSE(exige)) return(rep(TRUE, length(confirmation)))
+  !is.na(confirmation) & confirmation %in% RS_APROMAC_CONFIRMATIONS_PUBLIABLES
+}
+
+rs_apromac_confirmation_libelle <- function(confirmation, langue = "fr") {
+  fr <- c("2 sources" = "2 sources", "exception documentee" = "exception documentée", "non confirme" = "non confirmé")
+  en <- c("2 sources" = "2 sources", "exception documentee" = "documented exception", "non confirme" = "not confirmed")
+  l <- if (langue == "fr") fr else en
+  out <- unname(l[confirmation]); out[is.na(out)] <- l[["non confirme"]]; out
+}
+
+# Type de prix lisible : « a confirmer » (saisie interne) devient « type non précisé »
+rs_apromac_type_public <- function(type) {
+  type <- ifelse(is.na(type), "", type)
+  ifelse(grepl("confirmer", type, ignore.case = TRUE), "type non précisé", type)
+}
+
+# Mention publique d'une source APROMAC, tirée de la colonne « source » SANS la
+# modifier : nom du média ou de l'organisme (avant la première virgule, sans les
+# parenthèses ni les commentaires internes), seconde source citée (« confirme par
+# X »), date de publication, lien https. Vectorisée.
+rs_apromac_source_publique <- function(source, url = NA_character_, date_publication = NA_character_) {
+  n <- length(source)
+  source <- ifelse(is.na(source), "", source)
+  url <- rep_len(as.character(url), n); date_publication <- rep_len(as.character(date_publication), n)
+  s <- gsub("\\s*\\([^()]*\\)", "", source)                 # parenthèses : commentaires ou détails internes
+  s <- sub("\\s+-\\s+.*$", "", s)                            # « - a confirmer APROMAC »
+  media <- trimws(sub(",.*$", "", s))
+  media[!nzchar(media)] <- "source non précisée"
+  conf <- ifelse(grepl("confirm[eé] par ", source, ignore.case = TRUE),
+                 trimws(sub("^.*confirm[eé] par ([^();]+).*$", "\\1", source, ignore.case = TRUE)), NA_character_)
+  dp <- ifelse(is.na(date_publication) | !nzchar(date_publication), NA_character_, date_publication)
+  d <- suppressWarnings(as.Date(dp, optional = TRUE))
+  data.frame(media = media, confirmee_par = conf,
+             date = ifelse(is.na(d), NA_character_, format(d, "%Y-%m-%d")),
+             url = ifelse(!is.na(url) & grepl("^https://", url), url, NA_character_),
+             mention = paste0(media, ifelse(is.na(d), "", paste0(", ", format(d, "%d/%m/%Y")))),
+             stringsAsFactors = FALSE)
+}
+
 
 # ── 6. AFFICHAGE ─────────────────────────────────────────────
 

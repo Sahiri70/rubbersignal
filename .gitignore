@@ -17,3 +17,13 @@ secrets/
 
 # Donnees sous licence (decision D1) : jamais dans le depot public
 data/prive/
+
+# Note mensuelle : projets, PDF, Excel et retraits restent hors du depot public
+# (le robot du lundi fait « git add output/ ») ; la page publiee est site/notes/nX,
+# ajoutee a la main, chemin explicite, apres validation.
+output/notes/
+
+# Retirés du dépôt public le 10/12/2026 (copies locales conservées)
+docs/strategy/RUBBERSIGNAL_strategie.md
+docs/architecture/RSCI_methodologie_v1.md
+data/raw/prix_indexmundi_*.csv
