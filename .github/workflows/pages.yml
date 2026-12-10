@@ -19,14 +19,14 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  # Deux jobs séparés (structure recommandée par GitHub) : le paquet du site
+  # est entièrement enregistré avant que la publication ne le cherche.
+  # Un seul job échouait depuis le 07/12 : « No artifacts named github-pages ».
+  build:
     # Après un passage hebdomadaire : seulement s'il a réussi (garde licence comprise).
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-22.04
     timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       # Actions épinglées par empreinte de commit, toutes en Node 24.
       - name: Checkout repository
@@ -37,6 +37,15 @@ jobs:
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
