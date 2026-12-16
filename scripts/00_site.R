@@ -291,46 +291,16 @@ rs_site_donnees <- function(dir_db = RS_DB_DIR, j = NULL, validations = rs_valid
     pre_rsi = pre_rsi, volatilite = vol, meteo = meteo, actualites = actualites, catalogue = catalogue)
 }
 
-# CSV public, lignes APROMAC (mêmes colonnes) : même règle que le terminal.
-#   - mois non confirmé : valeur vide, statut_qc « non_confirme » ;
-#   - source : mention publique (média, date ; confirmation), jamais le texte de saisie ;
-#   - methode : type « a confirmer » remplacé par « type non précisé ».
-rs_site_apromac_csv <- function(pub, rsci) {
-  i <- which(pub$serie_id == "APROMAC")
-  if (length(i) == 0) return(pub)
-  h  <- rsci$historique %||% list()
-  hm <- vapply(h, function(x) x$mois, character(1))
-  nc <- unlist(rsci$mois_non_confirmes %||% list())
-  for (k in i) {
-    m <- pub$date_valeur[k]; j <- match(m, hm)
-    if (!is.na(j)) {
-      x <- h[[j]]
-      mention <- x$source; conf <- x$confirmation %||% "non confirme"; par <- x$source_confirmee_par %||% NA
-    } else {
-      sp <- rs_apromac_source_publique(pub$source[k], pub$url_source[k], pub$date_source[k])
-      mention <- sp$mention; conf <- "non confirme"; par <- sp$confirmee_par
-    }
-    pub$source[k] <- paste0(mention, if (!is.na(par)) paste0(" ; confirmé par ", par) else "",
-                            " ; confirmation : ", rs_apromac_confirmation_libelle(conf, "fr"))
-    pub$methode[k] <- gsub("(a confirmer)", "(type non précisé)", pub$methode[k], fixed = TRUE)
-    if (m %in% nc || (is.na(j) && !isFALSE(rsci$exige_confirmation))) {
-      pub$valeur[k] <- NA; pub$statut_qc[k] <- "non_confirme"
-    }
-  }
-  pub
-}
-
-# Écrit site/data/terminal.json, terminal.js (lisible sans serveur) et le CSV public
-rs_site_ecrire <- function(d, dir_out = RS_SITE_DIR, dir_db = RS_DB_DIR) {
+# Écrit site/data/terminal.json et terminal.js (lisible sans serveur), rien d'autre.
+# Vitrine (option B, 16/12/2026) : plus d'export CSV de la base. Le site publie ce
+# que le terminal affiche (terminal.json) ; la base complète et son historique de
+# révisions restent dans data/db/ (dépôt privé après la bascule).
+rs_site_ecrire <- function(d, dir_out = RS_SITE_DIR) {
   dir.create(dir_out, recursive = TRUE, showWarnings = FALSE)
   txt <- jsonlite::toJSON(d, auto_unbox = TRUE, na = "null", null = "null", digits = NA, pretty = TRUE)
   ecrire <- function(x, f) { con <- file(f, open = "wb"); on.exit(close(con)); writeBin(charToRaw(enc2utf8(x)), con) }
   ecrire(paste0(txt, "\n"), file.path(dir_out, "terminal.json"))
   ecrire(paste0("window.RS_DATA = ", txt, ";\n"), file.path(dir_out, "terminal.js"))
-  series <- rs_db_lire_series(dir_db); obs <- rs_db_lire_obs(dir_db)
-  pub <- obs[obs$serie_id %in% series$serie_id[series$publiable == "oui"], , drop = FALSE]
-  pub <- rs_site_apromac_csv(pub, d$rsci)
-  con <- file(file.path(dir_out, "observations_publiques.csv"), open = "wb")
-  utils::write.csv(pub, con, row.names = FALSE, na = "", fileEncoding = "UTF-8"); close(con)
-  invisible(list(n_series = length(d$catalogue), n_obs = nrow(pub)))
+  invisible(list(n_series = length(d$catalogue),
+                 n_points = sum(vapply(d$catalogue, function(s) as.numeric(s$n), numeric(1)))))
 }

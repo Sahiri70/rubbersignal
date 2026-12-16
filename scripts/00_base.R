@@ -57,9 +57,12 @@ RS_DB_CATALOGUE <- do.call(rbind, c(
           "Global price of rubber, IMF (FRED PRUBBUSDM), converted to USD/kg", "mensuelle", "USD/kg", "T",
           "FMI, Global price of Rubber (FRED, serie PRUBBUSDM)", "https://fred.stlouisfed.org/series/PRUBBUSDM",
           "Références mensuelles v1", "USD", "Monde", "marché international", "non précisé (à vérifier)"),
+    # Source publique (16/12/2026) : plus de chemin vers le fichier de saisie, qui
+    # sera privé après la bascule ; la source de chaque mois (média, date, lien,
+    # confirmation) est publiée dans l'historique RSCI du terminal.
     .rs_s("APROMAC", "APROMAC", "Prix officiel APROMAC du mois (Côte d'Ivoire)",
           "APROMAC official monthly price (Côte d'Ivoire)", "mensuelle", "FCFA/kg", "O",
-          "APROMAC (saisie datée data/reference/prix_apromac.csv, puis presse)", "data/reference/prix_apromac.csv",
+          "APROMAC (communiqués relayés par la presse)", "",
           "APROMAC v1", "XOF", "CI", "carreau usine (depuis le 01/05/2026)", "caoutchouc humide (fonds de tasse)"),
     .rs_s("RSCI", "RSCI", "RSCI : part du prix TSR20 reçue par le planteur (valeur publiée à la date de collecte)",
           "RSCI: farmer share of the TSR20 price (value published on the collection date)", "hebdomadaire (calcul)", "%", "E",

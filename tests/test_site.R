@@ -74,8 +74,11 @@ test_that("Export : séries publiables seulement, aucune valeur sous licence", {
   # 18/11/2026 : une série publiable sans aucune valeur n'est pas comptée (APROMAC est vide ici)
   expect_false("APROMAC" %in% ids)
   expect_true(all(vapply(d$catalogue, function(s) s$n > 0, logical(1))))
-  out <- file.path(tempfile(), "site"); r <- rs_site_ecrire(d, out, dir)
-  for (f in c("terminal.json", "terminal.js", "observations_publiques.csv")) {
+  out <- file.path(tempfile(), "site"); r <- rs_site_ecrire(d, out)
+  expect_setequal(list.files(out, recursive = TRUE), c("terminal.json", "terminal.js"))   # plus de CSV (16/12/2026)
+  expect_equal(r$n_series, length(d$catalogue))
+  expect_equal(r$n_points, sum(vapply(d$catalogue, function(s) s$n, numeric(1))))
+  for (f in c("terminal.json", "terminal.js")) {
     txt <- paste(readLines(file.path(out, f), warn = FALSE, encoding = "UTF-8"), collapse = "\n")
     expect_false(grepl("9\\.876", txt), info = f)
     expect_false(grepl("MRB_SMR20", txt), info = f)

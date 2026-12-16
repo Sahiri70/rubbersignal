@@ -6,7 +6,7 @@
 #   2. sources APROMAC publiées sous forme de mention publique (média, date, lien,
 #      statut de confirmation), jamais le texte de saisie ;
 #   3. règle RS_RSCI_EXIGE_CONFIRMATION : un mois non confirmé n'est publié ni en
-#      prix ni en RSCI (terminal, catalogue, CSV public) ;
+#      prix ni en RSCI (terminal, catalogue ; plus de CSV public depuis le 16/12/2026) ;
 #   4. compatibilité de terminal.json (relu par la note mensuelle) : champs ajoutés
 #      seulement.
 # Usage (depuis la racine) : Rscript -e "testthat::test_file('tests/test_publication_apromac.R')"
@@ -164,21 +164,18 @@ test_that("Échec bruyant : fichier de saisie absent, sans colonne confirmation,
   expect_error(rs_apromac_confirmations_lire(f), "double")
 })
 
-test_that("Fichiers publics écrits : JSON null pour les mois non confirmés, CSV masqué et sources propres", {
+test_that("Fichiers publics écrits : JSON null pour les mois non confirmés, sources propres, aucun CSV", {
   dir <- base_test(); d <- donnees(dir)
-  out <- file.path(tempfile(), "site"); rs_site_ecrire(d, out, dir)
+  out <- file.path(tempfile(), "site"); rs_site_ecrire(d, out)
   j <- jsonlite::fromJSON(file.path(out, "terminal.json"), simplifyVector = FALSE)
   h <- par_mois(j$rsci$historique)
   expect_null(h[["2026-07"]]$rsci_pct); expect_null(h[["2026-07"]]$apromac_fcfa)
   expect_equal(h[["2026-09"]]$rsci_pct, d$rsci$historique[[3]]$rsci_pct)
-  o <- utils::read.csv(file.path(out, "observations_publiques.csv"), stringsAsFactors = FALSE)
-  a <- o[o$serie_id == "APROMAC", ]; a <- a[order(a$date_valeur), ]
-  expect_equal(a$date_valeur, c("2026-07", "2026-08", "2026-09", "2026-10"))
-  expect_equal(is.na(a$valeur), c(TRUE, TRUE, FALSE, FALSE))
-  expect_equal(a$statut_qc, c("non_confirme", "non_confirme", "ok", "ok"))
-  expect_equal(a$source[3], "Presse, 02/09/2026 ; confirmé par Journal B ; confirmation : 2 sources")
-  expect_equal(a$source[4], "KOACI, 02/11/2026 ; confirmation : exception documentée")
-  for (f in c("terminal.json", "terminal.js", "observations_publiques.csv"))
+  expect_equal(h[["2026-09"]]$source, "Presse, 02/09/2026"); expect_equal(h[["2026-09"]]$source_confirmee_par, "Journal B")
+  expect_equal(h[["2026-10"]]$source, "KOACI, 02/11/2026"); expect_equal(h[["2026-10"]]$confirmation, "exception documentee")
+  # Vitrine, option B (16/12/2026) : le CSV complet de la base n'est plus écrit
+  expect_setequal(list.files(out, recursive = TRUE), c("terminal.json", "terminal.js"))
+  for (f in c("terminal.json", "terminal.js"))
     expect_false(grepl(INTERNES, lire(file.path(out, f)), ignore.case = TRUE), info = f)
 })
 

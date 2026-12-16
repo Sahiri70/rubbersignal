@@ -1,0 +1,147 @@
+name: Publier le site (dépôt public)
+
+# Étape 4 de la bascule en deux dépôts (guide du 10/12/2026, préparé le 16/12/2026).
+# Copie le dossier site/ construit vers le dépôt PUBLIC Sahiri70/rubbersignal-site
+# (dossier site/ de ce dépôt-là), qui publie ensuite lui-même sur GitHub Pages
+# avec son propre pages.yml. Le pages.yml de CE dépôt reste en place jusqu'à
+# l'étape 7 : l'ancien site continue de tourner.
+#
+# Quand : après chaque passage RÉUSSI du pipeline hebdomadaire sur master (tests
+# et garde licence compris), ou à la main depuis master.
+#
+# Secret requis (ce dépôt → Settings → Secrets and variables → Actions) :
+#   SITE_DEPLOY_TOKEN : jeton fine-grained, dépôt Sahiri70/rubbersignal-site SEULEMENT,
+#   permission « Contents : Read and write » (Metadata : read, imposée), rien d'autre.
+# Secret absent : passage VERT avec le message « publication vers le dépôt public
+#   non configurée » ; seul le contrôle de site/ tourne, à blanc (avertissement
+#   sans échec). Rien n'est envoyé nulle part.
+# Secret présent mais jeton expiré, ou dépôt public absent : passage ROUGE, rien
+#   n'est publié, le site en ligne reste tel quel.
+# Le jeton n'est jamais écrit dans la configuration git : il n'est donné qu'à la
+#   commande « git push », en mémoire.
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["RubberSignal Weekly Pipeline"]
+    types: [completed]
+    branches: [master]
+
+# Le jeton automatique de ce dépôt ne sert qu'à le lire.
+permissions:
+  contents: read
+
+# Une publication à la fois, dans l'ordre.
+concurrency:
+  group: publier-site
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    # Après un passage hebdomadaire : seulement s'il a réussi.
+    # À la main : seulement depuis master.
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master') ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'master')
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      # Présence du secret, sans jamais lire ni afficher sa valeur (vrai / faux seulement).
+      - name: Publication configurée ?
+        id: config
+        env:
+          SECRET_PRESENT: ${{ secrets.SITE_DEPLOY_TOKEN != '' }}
+        run: |
+          if [ "$SECRET_PRESENT" = "true" ]; then
+            echo "configure=true" >> "$GITHUB_OUTPUT"
+            echo "Secret SITE_DEPLOY_TOKEN présent : publication vers Sahiri70/rubbersignal-site."
+          else
+            echo "configure=false" >> "$GITHUB_OUTPUT"
+            msg="Publication vers le dépôt public non configurée (secret SITE_DEPLOY_TOKEN absent) : rien n'est publié. Contrôle du dossier site/ à blanc seulement."
+            echo "::notice title=Publication non configurée::$msg"
+            echo "$msg" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      # Actions épinglées par empreinte de commit (mêmes versions que les workflows actuels).
+      - name: Checkout du dépôt privé
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: prive
+          persist-credentials: false
+
+      # Seuls des fichiers de site partent vers le dépôt public : aucune donnée brute,
+      # aucun CSV (vitrine, option B du 16/12/2026), aucun script R, aucun fichier
+      # caché, aucun lien symbolique. Publication configurée : arrêt en rouge, rien
+      # n'est publié. Non configurée : avertissement seulement (contrôle à blanc).
+      - name: Contrôle du dossier site/
+        env:
+          CONFIGURE: ${{ steps.config.outputs.configure }}
+        run: |
+          set -euo pipefail
+          cd prive/site
+          probleme=0
+          for f in index.html terminal.html methode.html a-propos.html data/terminal.json data/terminal.js; do
+            if [ ! -f "$f" ]; then echo "Manquant : site/$f"; probleme=1; fi
+          done
+          inattendus=$(find . \( -path '*/.*' -o ! -type f ! -type d -o -type f ! -regex '.*\.\(html\|css\|js\|json\|svg\|jpg\|jpeg\|png\|ico\|txt\|xml\|pdf\|webmanifest\)$' \) -print)
+          if [ -n "$inattendus" ]; then
+            echo "Fichiers inattendus dans site/ :"
+            echo "$inattendus"
+            probleme=1
+          fi
+          echo "Fichiers à publier : $(find . -type f | wc -l)"
+          if [ "$probleme" -eq 0 ]; then
+            echo "Contrôle du dossier site/ : conforme."
+          elif [ "$CONFIGURE" = "true" ]; then
+            echo "::error::Contrôle du dossier site/ en échec : rien n'est publié."
+            exit 1
+          else
+            echo "::warning::Contrôle à blanc du dossier site/ : la publication serait refusée (voir le journal de cette étape)."
+          fi
+
+      - name: Checkout du dépôt public
+        if: steps.config.outputs.configure == 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: Sahiri70/rubbersignal-site
+          ref: main
+          token: ${{ secrets.SITE_DEPLOY_TOKEN }}
+          path: public
+          persist-credentials: false
+
+      # Le dossier site/ du dépôt public est remplacé en entier (un fichier retiré
+      # du site privé disparaît aussi du site public). README et .github/ intacts.
+      - name: Copier le site construit
+        if: steps.config.outputs.configure == 'true'
+        run: |
+          set -euo pipefail
+          rm -rf public/site
+          mkdir -p public/site
+          cp -R prive/site/. public/site/
+
+      # Le jeton n'est donné qu'à « git push », par un assistant d'identification
+      # lu en mémoire (-c) : rien n'est écrit dans .git/config, rien n'est affiché.
+      - name: Publier (commit et push vers le dépôt public)
+        if: steps.config.outputs.configure == 'true'
+        working-directory: public
+        env:
+          JETON: ${{ secrets.SITE_DEPLOY_TOKEN }}
+          GIT_TERMINAL_PROMPT: "0"
+        run: |
+          set -euo pipefail
+          git config user.name "RubberSignal Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A site
+          if git diff --staged --quiet; then
+            echo "Site inchangé : rien à publier." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          source_sha=$(git -C ../prive rev-parse --short HEAD)
+          git commit -q -m "Site : publication du $(date -u +'%Y-%m-%d')" -m "Copie du dossier site/ (dépôt privé, commit ${source_sha})."
+          git -c credential.helper= \
+              -c credential.helper='!f() { if [ "$1" = get ]; then echo username=x-access-token; echo "password=${JETON}"; fi; }; f' \
+              push origin HEAD:main
+          echo "Site publié vers Sahiri70/rubbersignal-site (branche main), commit source ${source_sha}." | tee -a "$GITHUB_STEP_SUMMARY"

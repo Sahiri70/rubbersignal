@@ -1,12 +1,14 @@
 # ============================================================
 # RUBBERSIGNAL — Script 08 : données publiques du site et du terminal
 # ============================================================
-# Role    : après le rapport (03), écrire site/data/terminal.json, terminal.js
-#           et observations_publiques.csv à partir de la base et du JSON de la
-#           semaine. Séries publiables seulement ; la garde licence (07) passe
-#           ensuite sur site/ comme sur data/ et output/.
+# Role    : après le rapport (03), écrire site/data/terminal.json et terminal.js
+#           à partir de la base et du JSON de la semaine. Séries publiables
+#           seulement ; la garde licence (07) passe ensuite sur site/ comme sur
+#           data/ et output/.
+#           Depuis le 16/12/2026 (vitrine, option B) : plus de CSV complet de la
+#           base dans site/data/ ; le site publie ce que le terminal affiche.
 # Usage   : Rscript scripts/08_export_site.R        (depuis la racine)
-# Version : 1.0 — 16/11/2026
+# Version : 1.1 — 16/12/2026 (1.0 — 16/11/2026)
 # ============================================================
 
 suppressPackageStartupMessages(library(jsonlite))
@@ -29,9 +31,9 @@ cat("   JSON de passage :", f_sem, "\n")
 
 d <- rs_site_donnees(j = fromJSON(f_sem, simplifyVector = FALSE))
 r <- rs_site_ecrire(d)
-cat("   Séries publiables :", r$n_series, "| observations :", r$n_obs, "\n")
+cat("   Séries publiables :", r$n_series, "| points publiés (catalogue) :", r$n_points, "\n")
 cat("   RAPI-CI :", length(d$rapi$mois), "mois | RSCI :", length(d$rsci$historique), "mois | validation :", d$meta$validation$statut, "\n")
 nc <- unlist(d$rsci$mois_non_confirmes)
 cat(paste0("   APROMAC/RSCI non confirmés, publiés sans valeur", if (isTRUE(d$rsci$exige_confirmation)) "" else " (RÈGLE DÉSACTIVÉE)",
            " : ", length(nc), if (length(nc)) paste0(" (", paste(nc, collapse = ", "), ")") else "", "\n"))
-cat("Écrit : site/data/terminal.json, terminal.js, observations_publiques.csv\n")
+cat("Écrit : site/data/terminal.json, terminal.js\n")
