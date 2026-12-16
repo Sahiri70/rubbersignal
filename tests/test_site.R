@@ -224,3 +224,25 @@ test_that("Simulateur de budget v1 : script chargé, sans réseau, méthode au j
   expect_match(js, "-0.5 * sig * sig * dt", fixed = TRUE)
   expect_match(m, "Simulateur de budget v1</span>", fixed = TRUE)
 })
+
+test_that("Indicateur EUDR « nouvel hévéa sur forêt 2020 » : jamais présenté comme une mesure du risque", {
+  # Formulations retirées le 15/12/2026 (journal des corrections) : elles ne doivent pas revenir.
+  fichiers <- file.path(racine, c("site/terminal.html", "site/methode.html", "site/assets/rs-terminal.js"))
+  for (f in fichiers) {
+    t <- paste(readLines(f, warn = FALSE, encoding = "UTF-8"), collapse = "\n")
+    expect_false(grepl("plantation probable (établie )?sur une forêt", t), info = f)
+    expect_false(grepl("probable plant(ing|ation)( established)? on forest", t), info = f)
+    expect_false(grepl("ne classe pas les plantations|does not class rubber plantations", t), info = f)
+  }
+  h <- paste(readLines(file.path(racine, "site/terminal.html"), warn = FALSE, encoding = "UTF-8"), collapse = "\n")
+  js <- paste(readLines(file.path(racine, "site/assets/rs-terminal.js"), warn = FALSE, encoding = "UTF-8"), collapse = "\n")
+  m <- paste(readLines(file.path(racine, "site/methode.html"), warn = FALSE, encoding = "UTF-8"), collapse = "\n")
+  expect_false(grepl("mesure la plus directe|most direct measure", h))
+  expect_false(grepl("mesure la plus directe|most direct measure", js))
+  # Dans la page méthode, l'ancienne formule ne subsiste qu'une fois par langue :
+  # comme citation de l'erreur, dans le journal des corrections.
+  expect_equal(lengths(regmatches(m, gregexpr("mesure la plus directe", m, fixed = TRUE))), 1L)
+  expect_equal(lengths(regmatches(m, gregexpr("most direct measure", m, fixed = TRUE))), 1L)
+  expect_match(m, "n'est plus présenté comme « la mesure la plus directe", fixed = TRUE)
+  expect_match(m, "is no longer presented as \"the most direct measure", fixed = TRUE)
+})

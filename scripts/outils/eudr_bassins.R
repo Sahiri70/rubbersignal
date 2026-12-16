@@ -26,8 +26,8 @@
 #   indicateur EUDR = forêt 2020 ET perte après 2020 (surface en ha) ;
 #   perte après 2020 hors forêt 2020 = plantations, cultures, jachères (rotation) ;
 #   hévéa = probabilité FDP >= 0,5 (seuil choisi par RubberSignal : le catalogue
-#   n'en recommande aucun) ; nouvel hévéa sur forêt 2020 = forêt 2020 ET hévéa
-#   en 2024 ET pas hévéa en 2020 (plantation probable sur forêt après la date EUDR).
+#   n'en impose aucun) ; nouvel hévéa sur forêt 2020 = forêt 2020 ET hévéa
+#   en 2024 ET pas hévéa en 2020 (ne prouve pas une plantation nouvelle : voir la méthode).
 # Limites : une perte de couvert n'est pas une preuve de déforestation (coupe
 # sanitaire, chablis, erreur de classification) ; résolutions différentes
 # (10 m / 30 m) ; l'emprise est un carré autour du bassin, pas une exploitation.

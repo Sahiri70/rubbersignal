@@ -420,7 +420,7 @@
       kpi(k, t('Hévéa en 2024', 'Rubber in 2024'), RS.int(eb.hevea_2024_ha), 'ha',
         RS.pct(eb.part_hevea_2024_pct, 1) + t(' du carré ; ', ' of the square; ') + RS.int(eb.hevea_2020_ha) + t(' ha en 2020 (FDP)', ' ha in 2020 (FDP)'), 'E');
       kpi(k, t('Nouvel hévéa sur forêt 2020', 'New rubber on 2020 forest'), RS.num(eb.hevea_nouveau_sur_foret_2020_ha, 1), 'ha',
-        t('plantation probable sur une forêt après la date de référence EUDR', 'probable planting on forest after the EUDR cut-off date'), 'E');
+        t('classé forêt en 2020 (JRC) et hévéa en 2024 (FDP) ; ne prouve pas une plantation nouvelle', 'classed forest in 2020 (JRC) and rubber in 2024 (FDP); does not prove new planting'), 'E');
     }
     var ans = Object.keys(eb.perte_par_an);
     C.bars($('eudr-bars'), {
