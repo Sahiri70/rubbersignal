@@ -78,6 +78,12 @@
       fact(bk, t('Pays d’origine suivis', 'Origin countries tracked'), RS.int(nAf + nAs),
         nAf > 1 ? RS.int(nAf) + t(' origines africaines et ', ' African origins and ') + RS.int(nAs) + t(' asiatiques pour la comparaison', ' Asian ones for comparison')
           : t('Côte d’Ivoire et ', 'Côte d’Ivoire and ') + RS.int(nAs) + t(' origines asiatiques', ' Asian origins'));
+      // Date des compteurs : celle des données publiées (une preuve se date)
+      var bd = $('base-date');
+      if (bd && D.meta && D.meta.date_collecte) {
+        bd.textContent = t('Chiffres au ', 'Figures as of ') + RS.date(D.meta.date_collecte) +
+          t(', recalculés à chaque mise à jour hebdomadaire des données.', ', recalculated at each weekly data update.');
+      }
     }
 
     // Graphique : 12 derniers mois

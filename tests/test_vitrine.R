@@ -106,3 +106,68 @@ test_that("Note n° 0 : ni date, ni gratuité, ni envoi sur demande tant qu'elle
   a <- lire(file.path(racine, "site", "a-propos.html"))
   expect_match(a, '<span lang="fr">En préparation · Note mensuelle</span><span lang="en">In preparation · Monthly note</span>', fixed = TRUE)
 })
+
+# « La plus grande base de données » (16/12/2026, décision de Martial Sahiri) :
+# c'est un objectif, pas un fait. Il reste écrit comme tel (« Notre objectif »,
+# « Objectif : », « avec l'objectif d'en faire ») ; jamais au présent seul, en
+# particulier dans la description reprise par les moteurs de recherche, lue hors
+# de la page. La preuve est au présent, chiffrée et datée : les compteurs de la
+# base portent la date des données publiées.
+test_that("« Plus grande base » : toujours un objectif, jamais un fait ; compteurs datés", {
+  pages <- list.files(file.path(racine, "site"), "\\.(html|js)$", recursive = TRUE, full.names = TRUE)
+  pages <- pages[!grepl("/site/data/", pages)]
+  expect_gt(length(pages), 8)
+  for (x in pages) {
+    h <- lire(x)
+    expect_false(grepl("construi(t|sons) la plus grande|is building the largest|builds the largest", h, ignore.case = TRUE), info = x)
+    for (motif in c("plus grande base", "largest database")) {
+      pos <- gregexpr(motif, h, fixed = TRUE)[[1]]
+      if (pos[1] < 0) next
+      for (p in pos) {
+        avant <- substr(h, max(1, p - 250), p)
+        expect_true(grepl("objectif|goal", avant, ignore.case = TRUE),
+                    info = paste(basename(x), motif, "position", p))
+      }
+    }
+  }
+  i <- lire(file.path(racine, "site", "index.html"))
+  meta <- regmatches(i, regexpr('<meta name="description" content="[^"]*"', i))
+  expect_length(meta, 1)
+  expect_match(meta, "avec l'objectif d'en faire la plus grande", fixed = TRUE)
+  expect_match(i, "RubberSignal Technologies la construit, brique par brique :", fixed = TRUE)
+  expect_match(i, "RubberSignal Technologies is building it, brick by brick:", fixed = TRUE)
+  expect_match(i, '<p class="note" id="base-date"></p>', fixed = TRUE)
+  s <- lire(file.path(racine, "site", "assets", "rs-site.js"))
+  expect_match(s, "$('base-date')", fixed = TRUE)
+  expect_match(s, "D.meta.date_collecte", fixed = TRUE)
+  expect_match(s, "Chiffres au ", fixed = TRUE)
+  expect_match(s, "Figures as of ", fixed = TRUE)
+})
+
+# Paragraphe « Notre objectif » (16/12/2026, accord de Martial Sahiri) : la place
+# de l'Afrique de l'Ouest porte sa source et son année, et l'absence de base de
+# référence est dite « à notre connaissance ». Le classement est recalculé ici
+# sur l'extrait FAOSTAT du dépôt (production 2024, pays suivis) : l'Afrique de
+# l'Ouest doit rester derrière l'Asie du Sud-Est et devant la Chine, l'Inde et
+# l'ensemble Amériques + Océanie (monde moins Asie moins Afrique).
+test_that("Accueil : « deuxième zone de production » sourcée et datée, vérifiée sur FAOSTAT 2024", {
+  i <- lire(file.path(racine, "site", "index.html"))
+  expect_match(i, "deuxième zone de production mondiale, après l'Asie du Sud-Est (FAOSTAT, données 2024), et n'a pas, à notre connaissance, de base de données de référence.", fixed = TRUE)
+  expect_match(i, "second-largest producing region after South-East Asia (FAOSTAT, 2024 data) and has, to our knowledge, no reference database.", fixed = TRUE)
+  expect_false(grepl("mondiale, sans base de données de référence|region, with no reference database", i))
+
+  f <- sort(list.files(file.path(racine, "data", "raw"), "^faostat_caoutchouc_\\d{8}\\.csv$", full.names = TRUE))
+  expect_gt(length(f), 0)
+  x <- utils::read.csv(f[length(f)], stringsAsFactors = FALSE)
+  x <- x[x$element == "PROD" & x$annee == 2024, ]
+  v <- function(codes) sum(x$valeur[x$code %in% codes])
+  ouest <- v(c("CI", "GH", "LR", "NG", "GW", "GN"))
+  sud_est <- v(c("TH", "ID", "VN", "KH", "MY", "PH", "LA", "MM"))
+  ameriques_oceanie <- v("WLD") - v("ASI") - v("AFR")
+  expect_true(all(c("CI", "TH", "CN", "IN", "WLD", "ASI", "AFR") %in% x$code))
+  expect_gt(sud_est, ouest)
+  expect_gt(ouest, v("CN"))
+  expect_gt(ouest, v("IN"))
+  expect_gt(ouest, ameriques_oceanie)
+  expect_gt(ouest, v("AFR") - ouest)            # le reste de l'Afrique
+})
